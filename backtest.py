@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Backtest de l'historique du bot NBA.
+"""Backtest des sélections individuelles de l'historique du bot NBA.
 
-Lit historique_nba.json et calcule, par ticket et par marché :
-  - nombre de picks tranchés (gagnés/perdus) et hit-rate réel ;
-  - proba moyenne annoncée (dérive de calibration : annonce - réel) ;
-  - Brier score (qualité des probas, 0 = parfait) ;
-  - ROI à mise fixe (1 unité par pick, gain = cote - 1 si gagné).
+Les pronostics solides sont lus dans ``picks`` et les jambes safe/fun dans
+``tickets[].legs``. Les statistiques portent sur des sélections individuelles,
+avec une mise théorique fixe d'une unité par sélection. Elles ne mesurent pas
+les tickets combinés ni leur ROI : le bilan d'un combiné exige notamment une
+cote effectivement jouée et un résultat de ticket fiables.
 
 Usage :
   python backtest.py [--fichier historique_nba.json] [--min 20] [--json]
@@ -21,6 +21,35 @@ TICKETS = ("solide", "safe", "fun")
 
 def picks_tranches(picks):
     return [p for p in picks if p.get("res") in ("gagne", "perdu")]
+
+
+def cle_selection(p):
+    """Identité stable d'une sélection pour neutraliser les doublons de source."""
+    return tuple(p.get(k) for k in ("date", "ticket", "eid", "aid", "m", "k"))
+
+
+def selections_historique(historique):
+    """Retourne les sélections distinctes, provenant de picks et tickets[].legs."""
+    selections = []
+    vus = set()
+    for pick in historique.get("picks", []):
+        cle = cle_selection(pick)
+        if cle not in vus:
+            selections.append(pick)
+            vus.add(cle)
+
+    for ticket in historique.get("tickets", []):
+        type_ticket = ticket.get("type")
+        for leg in ticket.get("legs", []):
+            leg = dict(leg)
+            # Le type du ticket est la source d'autorité si la jambe n'a pas ce champ.
+            leg.setdefault("ticket", type_ticket)
+            cle = cle_selection(leg)
+            if cle in vus:
+                continue
+            selections.append(leg)
+            vus.add(cle)
+    return selections
 
 
 def bilan(picks):
@@ -52,33 +81,37 @@ def affiche(titre, b):
              der * 100, b["brier"], b["roi"] * 100, b["profit"]))
 
 
+def calcul_groupes(selections):
+    groupes = {"global": selections}
+    for t in TICKETS:
+        groupes["ticket:" + t] = [p for p in selections if p.get("ticket") == t]
+    par_m = defaultdict(list)
+    for p in selections:
+        par_m[p.get("m", "?")].append(p)
+    for m, ps in par_m.items():
+        groupes["marche:" + str(m)] = ps
+    par_tm = defaultdict(list)
+    for p in selections:
+        par_tm[(p.get("ticket"), p.get("m"))].append(p)
+    for (t, m), ps in sorted(par_tm.items()):
+        groupes["%s/%s" % (t, m)] = ps
+    return groupes
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--fichier", default="historique_nba.json")
-    ap.add_argument("--min", type=int, default=20, help="picks tranchés min pour afficher un groupe")
+    ap.add_argument("--min", type=int, default=20, help="sélections tranchées min pour afficher un groupe")
     ap.add_argument("--json", action="store_true", help="sortie JSON")
     args = ap.parse_args()
 
     try:
         with open(args.fichier, encoding="utf-8") as f:
-            picks = picks_tranches(json.load(f)["picks"])
+            selections = picks_tranches(selections_historique(json.load(f)))
     except Exception as e:
         sys.exit("Impossible de lire %s : %s" % (args.fichier, e))
 
-    groupes = {"global": picks}
-    for t in TICKETS:
-        groupes["ticket:" + t] = [p for p in picks if p.get("ticket") == t]
-    par_m = defaultdict(list)
-    for p in picks:
-        par_m[p.get("m", "?")].append(p)
-    for m, ps in par_m.items():
-        groupes["marche:" + str(m)] = ps
-    par_tm = defaultdict(list)
-    for p in picks:
-        par_tm[(p.get("ticket"), p.get("m"))].append(p)
-    for (t, m), ps in sorted(par_tm.items()):
-        groupes["%s/%s" % (t, m)] = ps
-
+    groupes = calcul_groupes(selections)
     resultats = {k: bilan(v) for k, v in groupes.items()}
     resultats = {k: v for k, v in resultats.items() if v and v["n"] >= args.min}
 
@@ -86,13 +119,14 @@ def main():
         print(json.dumps(resultats, indent=1, ensure_ascii=False))
     else:
         print("")
-        print("%d picks tranches au total (fichier %s, minimum %d par groupe)"
-              % (len(picks), args.fichier, args.min))
+        print("%d sélections tranchées au total (solides + jambes safe/fun ; fichier %s, minimum %d par groupe)"
+              % (len(selections), args.fichier, args.min))
         print("")
         for k in sorted(resultats, key=lambda k: -resultats[k]["n"]):
             affiche(k, resultats[k])
         print("")
         print("'derive' = proba annoncee - hit reel : positif = le bot est trop confiant.")
+        print("ROI/P-L : sélections individuelles à mise fixe, pas combinés (résultat/ROI des tickets combinés non calculés).")
         print("")
 
 

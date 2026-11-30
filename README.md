@@ -1,47 +1,18 @@
-# 🏀 Nba-bot — pronos de props NBA
+# NBA bot
 
-Bot qui construit chaque soir des pronos de props joueurs NBA (points, rebonds, passes, PRA, paniers à 3 pts)
-à partir de sources **100 % gratuites** (API ESPN + rapport officiel des blessures NBA), puis publie :
-
-- des **pronos solides** (6 max, proba >= 0.62)
-- un **ticket safe** (1 à 3 sélections très sûres)
-- un **combiné fun** (cote visée >= 30, sélections à 50 %+)
-
-## Fonctionnement
-
-1. `Nba_bot.py` (cron GitHub Actions, 22 h UTC) :
-   - recharge les box scores de la saison (cache `data_nba/box_nba.json`) ;
-   - lit les props DraftKings via l'API publique ESPN ;
-   - croise avec le rapport officiel des blessures NBA (PDF, toutes les 15 min) ;
-   - calcule les probas (binomiale négative, calibration 0.92, mix modèle/marché 65/35) ;
-   - applique les filtres de rôle (minutes L5, stabilité, titulaire, hit-rate L10, blowout) ;
-   - publie les tickets sur Telegram et journalise chaque sélection dans `historique_nba.json`.
-
-## Secrets requis
-
-| Secret | Rôle |
-|---|---|
-| `TELEGRAM_TOKEN` | token du bot Telegram |
-| `TELEGRAM_CHAT_ID` (ou `CHAT_ID`) | canal de publication |
-
-## Lancer en local
-
-```bash
-pip install -r requirements.txt
-export TELEGRAM_TOKEN=... TELEGRAM_CHAT_ID=...
-python Nba_bot.py
-```
+Bot de pronostics NBA : analyses et sélections publiées sur Telegram/X.
 
 ## Mesurer les performances
 
 ```bash
 python backtest.py                     # bilan global + par ticket + par marché
-python backtest.py --min 30            # minimum de picks tranchés par groupe analysé
+python backtest.py --min 30            # minimum de sélections tranchées par groupe
 python backtest.py --json              # sortie JSON (pour un suivi automatisé)
 ```
 
-Le backtest lit `historique_nba.json` et calcule, par ticket et par marché :
-hit-rate réel, proba moyenne annoncée (dérive de calibration), ROI à mise fixe et Brier score.
+Le backtest lit les pronostics solides dans `historique_nba.json['picks']` et ajoute séparément les jambes des tickets safe/fun depuis `historique_nba.json['tickets'][].legs`. Les groupes global, par ticket et par marché portent sur ces **sélections individuelles**; chaque sélection n'est comptée qu'une fois, même si elle apparaît dans les deux sources. Le hit-rate, la calibration, le Brier score et le ROI à mise fixe sont donc des métriques de jambes/sélections, pas de combinés.
+
+Le résultat d'un combiné et son ROI ne sont pas calculés. Un backtest fiable de combinés doit exploiter les résultats observés du ticket et les cotes réellement jouées, et ne peut pas être déduit du simple bilan de ses jambes. Si ces données ne sont pas disponibles ou suffisantes, aucun ROI de combinaison n'est rapporté.
 
 ## Roadmap
 
@@ -53,4 +24,3 @@ hit-rate réel, proba moyenne annoncée (dérive de calibration), ROI à mise fi
 ## Avertissement
 
 Outil d'aide à la décision à but statistique et personnel. Les paris comportent des risques :
-jouez de manière responsable, jamais plus que ce que vous pouvez vous permettre de perdre.
