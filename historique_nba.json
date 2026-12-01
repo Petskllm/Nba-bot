@@ -798,7 +798,7 @@
    "cote": 1.75,
    "estim": false,
    "p": 0.699,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 44.37,
    "minutes_projetees": 36.5,
    "minutes_l5": 34.8,
@@ -821,7 +821,8 @@
     "minutes boostées (absents)",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.782
+   "proba_modele": 0.782,
+   "val": 29
   },
   {
    "date": "2026-11-30",
@@ -835,7 +836,7 @@
    "cote": 1.8,
    "estim": false,
    "p": 0.673,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 11.83,
    "minutes_projetees": 32.9,
    "minutes_l5": 33.4,
@@ -850,7 +851,8 @@
    "notes_projection": [
     "back-to-back"
    ],
-   "proba_modele": 0.751
+   "proba_modele": 0.751,
+   "val": 12
   },
   {
    "date": "2026-11-30",
@@ -864,7 +866,7 @@
    "cote": 1.49,
    "estim": false,
    "p": 0.746,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 3.37,
    "minutes_projetees": 34.5,
    "minutes_l5": 33.4,
@@ -895,7 +897,8 @@
     "défense adverse faible",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.804
+   "proba_modele": 0.804,
+   "val": 5
   },
   {
    "date": "2026-11-30",
@@ -909,7 +912,7 @@
    "cote": 1.37,
    "estim": false,
    "p": 0.785,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 21.62,
    "minutes_projetees": 37.1,
    "minutes_l5": 38.4,
@@ -922,7 +925,8 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.833
+   "proba_modele": 0.833,
+   "val": 16
   },
   {
    "date": "2026-11-30",
@@ -936,7 +940,7 @@
    "cote": 1.31,
    "estim": false,
    "p": 0.807,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 12.61,
    "minutes_projetees": 30.1,
    "minutes_l5": 30.0,
@@ -951,7 +955,8 @@
    "notes_projection": [
     "back-to-back"
    ],
-   "proba_modele": 0.851
+   "proba_modele": 0.851,
+   "val": 6
   },
   {
    "date": "2026-11-30",
@@ -965,7 +970,7 @@
    "cote": 1.44,
    "estim": false,
    "p": 0.757,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 13.62,
    "minutes_projetees": 29.1,
    "minutes_l5": 27.8,
@@ -978,7 +983,192 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.808
+   "proba_modele": 0.808,
+   "val": 3
+  },
+  {
+   "date": "2026-12-01",
+   "ticket": "solide",
+   "eid": "401910070",
+   "aid": "4278053",
+   "nom": "Davion Mitchell",
+   "eq": "MIA",
+   "m": "pra",
+   "k": 25,
+   "cote": 1.76,
+   "estim": false,
+   "p": 0.699,
+   "res": null,
+   "projection_moyenne": 31.44,
+   "minutes_projetees": 37.8,
+   "minutes_l5": 36.6,
+   "minutes_std_l5": 2.0,
+   "minutes_min_l5": 34.0,
+   "titulaire": true,
+   "adversaire": "ATL",
+   "adversaire_id": "1",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.784
+  },
+  {
+   "date": "2026-12-01",
+   "ticket": "solide",
+   "eid": "401910072",
+   "aid": "4871144",
+   "nom": "Alperen Sengun",
+   "eq": "HOU",
+   "m": "pts",
+   "k": 20,
+   "cote": 1.91,
+   "estim": false,
+   "p": 0.658,
+   "res": null,
+   "projection_moyenne": 25.54,
+   "minutes_projetees": 33.8,
+   "minutes_l5": 33.2,
+   "minutes_std_l5": 2.3,
+   "minutes_min_l5": 31.0,
+   "titulaire": true,
+   "adversaire": "TOR",
+   "adversaire_id": "28",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "2991230",
+     "nom": "Fred VanVleet",
+     "statut": "Out",
+     "commentaire": "VanVleet (rest) is out for Tuesday's game against Toronto."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "back-to-back",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.744
+  },
+  {
+   "date": "2026-12-01",
+   "ticket": "solide",
+   "eid": "401910069",
+   "aid": "5124612",
+   "nom": "VJ Edgecombe",
+   "eq": "PHI",
+   "m": "ast",
+   "k": 4,
+   "cote": 1.53,
+   "estim": false,
+   "p": 0.736,
+   "res": null,
+   "projection_moyenne": 5.49,
+   "minutes_projetees": 35.8,
+   "minutes_l5": 34.4,
+   "minutes_std_l5": 2.6,
+   "minutes_min_l5": 31.0,
+   "titulaire": true,
+   "adversaire": "MEM",
+   "adversaire_id": "29",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.797
+  },
+  {
+   "date": "2026-12-01",
+   "ticket": "solide",
+   "eid": "401910068",
+   "aid": "4395712",
+   "nom": "Andrew Nembhard",
+   "eq": "IND",
+   "m": "ast",
+   "k": 6,
+   "cote": 1.57,
+   "estim": false,
+   "p": 0.716,
+   "res": null,
+   "projection_moyenne": 8.39,
+   "minutes_projetees": 33.9,
+   "minutes_l5": 32.0,
+   "minutes_std_l5": 5.4,
+   "minutes_min_l5": 26.0,
+   "titulaire": true,
+   "adversaire": "CLE",
+   "adversaire_id": "5",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [
+    "défense adverse faible"
+   ],
+   "proba_modele": 0.775
+  },
+  {
+   "date": "2026-12-01",
+   "ticket": "solide",
+   "eid": "401910071",
+   "aid": "3914044",
+   "nom": "Landry Shamet",
+   "eq": "NY",
+   "m": "pts",
+   "k": 10,
+   "cote": 1.56,
+   "estim": false,
+   "p": 0.715,
+   "res": null,
+   "projection_moyenne": 14.68,
+   "minutes_projetees": 32.8,
+   "minutes_l5": 32.8,
+   "minutes_std_l5": 3.7,
+   "minutes_min_l5": 28.0,
+   "titulaire": true,
+   "adversaire": "CHI",
+   "adversaire_id": "4",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "3062679",
+     "nom": "Josh Hart",
+     "statut": "Out",
+     "commentaire": "Hart (calf) is out for Tuesday's game against the Bulls."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)"
+   ],
+   "proba_modele": 0.771
+  },
+  {
+   "date": "2026-12-01",
+   "ticket": "solide",
+   "eid": "401910068",
+   "aid": "3149673",
+   "nom": "Pascal Siakam",
+   "eq": "IND",
+   "m": "pts",
+   "k": 18,
+   "cote": 1.44,
+   "estim": false,
+   "p": 0.755,
+   "res": null,
+   "projection_moyenne": 23.58,
+   "minutes_projetees": 32.6,
+   "minutes_l5": 30.6,
+   "minutes_std_l5": 3.4,
+   "minutes_min_l5": 25.0,
+   "titulaire": true,
+   "adversaire": "CLE",
+   "adversaire_id": "5",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.806
   }
  ],
  "tickets": [
@@ -2058,7 +2248,7 @@
      "cote": 1.84,
      "estim": false,
      "p": 0.58,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 7.47,
      "minutes_projetees": 37.6,
      "minutes_l5": 37.0,
@@ -2073,7 +2263,8 @@
      "notes_projection": [
       "défense adverse solide"
      ],
-     "proba_modele": 0.614
+     "proba_modele": 0.614,
+     "val": 6
     },
     {
      "date": "2026-11-30",
@@ -2087,7 +2278,7 @@
      "cote": 1.85,
      "estim": false,
      "p": 0.58,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 27.79,
      "minutes_projetees": 32.1,
      "minutes_l5": 29.4,
@@ -2100,7 +2291,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.616
+     "proba_modele": 0.616,
+     "val": 30
     },
     {
      "date": "2026-11-30",
@@ -2114,7 +2306,7 @@
      "cote": 1.75,
      "estim": false,
      "p": 0.638,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 2.47,
      "minutes_projetees": 25.8,
      "minutes_l5": 26.2,
@@ -2137,7 +2329,8 @@
       "minutes boostées (absents)",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.688
+     "proba_modele": 0.688,
+     "val": 3
     },
     {
      "date": "2026-11-30",
@@ -2151,7 +2344,7 @@
      "cote": 2.4,
      "estim": false,
      "p": 0.538,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 9.88,
      "minutes_projetees": 34.5,
      "minutes_l5": 33.4,
@@ -2181,7 +2374,8 @@
       "back-to-back",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.615
+     "proba_modele": 0.615,
+     "val": 8
     },
     {
      "date": "2026-11-30",
@@ -2195,7 +2389,7 @@
      "cote": 2.19,
      "estim": false,
      "p": 0.567,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 6.75,
      "minutes_projetees": 36.1,
      "minutes_l5": 33.0,
@@ -2231,10 +2425,11 @@
       "back-to-back",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.638
+     "proba_modele": 0.638,
+     "val": 3
     }
    ],
-   "res": null
+   "res": "perdu"
   },
   {
    "date": "2026-11-30",
@@ -2253,7 +2448,7 @@
      "cote": 1.24,
      "estim": false,
      "p": 0.854,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 35.76,
      "minutes_projetees": 36.7,
      "minutes_l5": 36.2,
@@ -2268,7 +2463,8 @@
      "notes_projection": [
       "back-to-back"
      ],
-     "proba_modele": 0.901
+     "proba_modele": 0.901,
+     "val": 26
     },
     {
      "date": "2026-11-30",
@@ -2282,7 +2478,7 @@
      "cote": 1.22,
      "estim": false,
      "p": 0.851,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 13.84,
      "minutes_projetees": 30.4,
      "minutes_l5": 30.8,
@@ -2297,7 +2493,8 @@
      "notes_projection": [
       "back-to-back"
      ],
-     "proba_modele": 0.888
+     "proba_modele": 0.888,
+     "val": 18
     },
     {
      "date": "2026-11-30",
@@ -2311,7 +2508,7 @@
      "cote": 1.24,
      "estim": false,
      "p": 0.846,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 23.49,
      "minutes_projetees": 34.3,
      "minutes_l5": 35.8,
@@ -2326,7 +2523,273 @@
      "notes_projection": [
       "risque blowout"
      ],
-     "proba_modele": 0.889
+     "proba_modele": 0.889,
+     "val": 20
+    }
+   ],
+   "res": "gagne",
+   "cote_reelle": 1.88
+  },
+  {
+   "date": "2026-12-01",
+   "type": "fun",
+   "cote": 30.34,
+   "legs": [
+    {
+     "date": "2026-12-01",
+     "ticket": "fun",
+     "eid": "401910070",
+     "aid": "4869342",
+     "nom": "Dyson Daniels",
+     "eq": "ATL",
+     "m": "reb",
+     "k": 9,
+     "cote": 2.25,
+     "estim": false,
+     "p": 0.527,
+     "res": null,
+     "projection_moyenne": 9.46,
+     "minutes_projetees": 35.3,
+     "minutes_l5": 35.4,
+     "minutes_std_l5": 3.4,
+     "minutes_min_l5": 29.0,
+     "titulaire": true,
+     "adversaire": "MIA",
+     "adversaire_id": "14",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [],
+     "proba_modele": 0.583
+    },
+    {
+     "date": "2026-12-01",
+     "ticket": "fun",
+     "eid": "401910071",
+     "aid": "3934672",
+     "nom": "Jalen Brunson",
+     "eq": "NY",
+     "m": "pts",
+     "k": 27,
+     "cote": 1.89,
+     "estim": false,
+     "p": 0.617,
+     "res": null,
+     "projection_moyenne": 30.44,
+     "minutes_projetees": 37.5,
+     "minutes_l5": 35.0,
+     "minutes_std_l5": 3.2,
+     "minutes_min_l5": 31.0,
+     "titulaire": true,
+     "adversaire": "CHI",
+     "adversaire_id": "4",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "3062679",
+       "nom": "Josh Hart",
+       "statut": "Out",
+       "commentaire": "Hart (calf) is out for Tuesday's game against the Bulls."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.678
+    },
+    {
+     "date": "2026-12-01",
+     "ticket": "fun",
+     "eid": "401910072",
+     "aid": "3202",
+     "nom": "Kevin Durant",
+     "eq": "HOU",
+     "m": "pts",
+     "k": 20,
+     "cote": 1.65,
+     "estim": false,
+     "p": 0.635,
+     "res": null,
+     "projection_moyenne": 22.29,
+     "minutes_projetees": 33.2,
+     "minutes_l5": 31.6,
+     "minutes_std_l5": 3.4,
+     "minutes_min_l5": 25.0,
+     "titulaire": true,
+     "adversaire": "TOR",
+     "adversaire_id": "28",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "2991230",
+       "nom": "Fred VanVleet",
+       "statut": "Out",
+       "commentaire": "VanVleet (rest) is out for Tuesday's game against Toronto."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "back-to-back",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.666
+    },
+    {
+     "date": "2026-12-01",
+     "ticket": "fun",
+     "eid": "401910073",
+     "aid": "4066648",
+     "nom": "Rui Hachimura",
+     "eq": "LAC",
+     "m": "pra",
+     "k": 22,
+     "cote": 1.88,
+     "estim": false,
+     "p": 0.586,
+     "res": null,
+     "projection_moyenne": 24.49,
+     "minutes_projetees": 32.8,
+     "minutes_l5": 33.2,
+     "minutes_std_l5": 3.8,
+     "minutes_min_l5": 29.0,
+     "titulaire": true,
+     "adversaire": "PHX",
+     "adversaire_id": "21",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [],
+     "proba_modele": 0.628
+    },
+    {
+     "date": "2026-12-01",
+     "ticket": "fun",
+     "eid": "401910075",
+     "aid": "4433627",
+     "nom": "Keyonte George",
+     "eq": "UTAH",
+     "m": "ast",
+     "k": 7,
+     "cote": 2.3,
+     "estim": false,
+     "p": 0.546,
+     "res": null,
+     "projection_moyenne": 7.85,
+     "minutes_projetees": 36.9,
+     "minutes_l5": 34.4,
+     "minutes_std_l5": 4.7,
+     "minutes_min_l5": 26.0,
+     "titulaire": true,
+     "adversaire": "GS",
+     "adversaire_id": "9",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "3133602",
+       "nom": "Svi Mykhailiuk",
+       "statut": "Out",
+       "commentaire": "Mykhailiuk (calf) has been ruled out for Tuesday's game against Golden State."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "défense adverse faible",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.617
+    }
+   ],
+   "res": null
+  },
+  {
+   "date": "2026-12-01",
+   "type": "safe",
+   "cote": 1.81,
+   "legs": [
+    {
+     "date": "2026-12-01",
+     "ticket": "safe",
+     "eid": "401910070",
+     "aid": "4278053",
+     "nom": "Davion Mitchell",
+     "eq": "MIA",
+     "m": "pts",
+     "k": 10,
+     "cote": 1.25,
+     "estim": false,
+     "p": 0.879,
+     "res": null,
+     "projection_moyenne": 18.64,
+     "minutes_projetees": 37.8,
+     "minutes_l5": 36.6,
+     "minutes_std_l5": 2.0,
+     "minutes_min_l5": 34.0,
+     "titulaire": true,
+     "adversaire": "ATL",
+     "adversaire_id": "1",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [],
+     "proba_modele": 0.943
+    },
+    {
+     "date": "2026-12-01",
+     "ticket": "safe",
+     "eid": "401910068",
+     "aid": "3149673",
+     "nom": "Pascal Siakam",
+     "eq": "IND",
+     "m": "pts",
+     "k": 15,
+     "cote": 1.2,
+     "estim": false,
+     "p": 0.851,
+     "res": null,
+     "projection_moyenne": 23.58,
+     "minutes_projetees": 32.6,
+     "minutes_l5": 30.6,
+     "minutes_std_l5": 3.4,
+     "minutes_min_l5": 25.0,
+     "titulaire": true,
+     "adversaire": "CLE",
+     "adversaire_id": "5",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [],
+     "proba_modele": 0.882
+    },
+    {
+     "date": "2026-12-01",
+     "ticket": "safe",
+     "eid": "401910069",
+     "aid": "5124612",
+     "nom": "VJ Edgecombe",
+     "eq": "PHI",
+     "m": "ast",
+     "k": 3,
+     "cote": 1.21,
+     "estim": false,
+     "p": 0.85,
+     "res": null,
+     "projection_moyenne": 5.49,
+     "minutes_projetees": 35.8,
+     "minutes_l5": 34.4,
+     "minutes_std_l5": 2.6,
+     "minutes_min_l5": 31.0,
+     "titulaire": true,
+     "adversaire": "MEM",
+     "adversaire_id": "29",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [],
+     "proba_modele": 0.884
     }
    ],
    "res": null
