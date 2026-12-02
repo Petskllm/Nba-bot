@@ -998,7 +998,7 @@
    "cote": 1.76,
    "estim": false,
    "p": 0.699,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 31.44,
    "minutes_projetees": 37.8,
    "minutes_l5": 36.6,
@@ -1011,7 +1011,8 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.784
+   "proba_modele": 0.784,
+   "val": 27
   },
   {
    "date": "2026-12-01",
@@ -1025,7 +1026,7 @@
    "cote": 1.91,
    "estim": false,
    "p": 0.658,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 25.54,
    "minutes_projetees": 33.8,
    "minutes_l5": 33.2,
@@ -1049,7 +1050,8 @@
     "back-to-back",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.744
+   "proba_modele": 0.744,
+   "val": 19
   },
   {
    "date": "2026-12-01",
@@ -1063,7 +1065,7 @@
    "cote": 1.53,
    "estim": false,
    "p": 0.736,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 5.49,
    "minutes_projetees": 35.8,
    "minutes_l5": 34.4,
@@ -1076,7 +1078,8 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.797
+   "proba_modele": 0.797,
+   "val": 6
   },
   {
    "date": "2026-12-01",
@@ -1090,7 +1093,7 @@
    "cote": 1.57,
    "estim": false,
    "p": 0.716,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 8.39,
    "minutes_projetees": 33.9,
    "minutes_l5": 32.0,
@@ -1105,7 +1108,8 @@
    "notes_projection": [
     "défense adverse faible"
    ],
-   "proba_modele": 0.775
+   "proba_modele": 0.775,
+   "val": 5
   },
   {
    "date": "2026-12-01",
@@ -1119,7 +1123,7 @@
    "cote": 1.56,
    "estim": false,
    "p": 0.715,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 14.68,
    "minutes_projetees": 32.8,
    "minutes_l5": 32.8,
@@ -1141,7 +1145,8 @@
    "notes_projection": [
     "minutes boostées (absents)"
    ],
-   "proba_modele": 0.771
+   "proba_modele": 0.771,
+   "val": 7
   },
   {
    "date": "2026-12-01",
@@ -1155,7 +1160,7 @@
    "cote": 1.44,
    "estim": false,
    "p": 0.755,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 23.58,
    "minutes_projetees": 32.6,
    "minutes_l5": 30.6,
@@ -1168,7 +1173,200 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.806
+   "proba_modele": 0.806,
+   "val": 38
+  },
+  {
+   "date": "2026-12-02",
+   "ticket": "solide",
+   "eid": "401910080",
+   "aid": "3914044",
+   "nom": "Landry Shamet",
+   "eq": "NY",
+   "m": "pra",
+   "k": 13,
+   "cote": 1.93,
+   "estim": false,
+   "p": 0.642,
+   "res": null,
+   "projection_moyenne": 16.81,
+   "minutes_projetees": 30.1,
+   "minutes_l5": 31.2,
+   "minutes_std_l5": 3.7,
+   "minutes_min_l5": 28.0,
+   "titulaire": true,
+   "adversaire": "MIL",
+   "adversaire_id": "15",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [
+    "back-to-back"
+   ],
+   "proba_modele": 0.722
+  },
+  {
+   "date": "2026-12-02",
+   "ticket": "solide",
+   "eid": "401910077",
+   "aid": "5124612",
+   "nom": "VJ Edgecombe",
+   "eq": "PHI",
+   "m": "ast",
+   "k": 6,
+   "cote": 1.95,
+   "estim": false,
+   "p": 0.626,
+   "res": null,
+   "projection_moyenne": 7.08,
+   "minutes_projetees": 37.5,
+   "minutes_l5": 33.6,
+   "minutes_std_l5": 1.9,
+   "minutes_min_l5": 31.0,
+   "titulaire": true,
+   "adversaire": "DEN",
+   "adversaire_id": "7",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "1966",
+     "nom": "LeBron James",
+     "statut": "Out",
+     "commentaire": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports."
+    },
+    {
+     "aid": "3059318",
+     "nom": "Joel Embiid",
+     "statut": "Out",
+     "commentaire": "Embiid (foot) is listed as out for Wednesday's game versus Denver."
+    },
+    {
+     "aid": "4870562",
+     "nom": "Dominick Barlow",
+     "statut": "Out",
+     "commentaire": "Barlow (back) is out for Wednesday's game against the Nuggets, Austin Krell of Vertical 76 reports."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "back-to-back",
+    "défense adverse faible",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.7
+  },
+  {
+   "date": "2026-12-02",
+   "ticket": "solide",
+   "eid": "401910079",
+   "aid": "4432165",
+   "nom": "Jalen Suggs",
+   "eq": "ORL",
+   "m": "reb",
+   "k": 4,
+   "cote": 1.52,
+   "estim": false,
+   "p": 0.744,
+   "res": null,
+   "projection_moyenne": 6.11,
+   "minutes_projetees": 30.4,
+   "minutes_l5": 29.2,
+   "minutes_std_l5": 4.1,
+   "minutes_min_l5": 22.0,
+   "titulaire": true,
+   "adversaire": "DAL",
+   "adversaire_id": "6",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.808
+  },
+  {
+   "date": "2026-12-02",
+   "ticket": "solide",
+   "eid": "401910077",
+   "aid": "3138196",
+   "nom": "Cameron Johnson",
+   "eq": "DEN",
+   "m": "pts",
+   "k": 12,
+   "cote": 1.69,
+   "estim": false,
+   "p": 0.69,
+   "res": null,
+   "projection_moyenne": 16.28,
+   "minutes_projetees": 32.2,
+   "minutes_l5": 32.2,
+   "minutes_std_l5": 3.9,
+   "minutes_min_l5": 27.0,
+   "titulaire": true,
+   "adversaire": "PHI",
+   "adversaire_id": "20",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.758
+  },
+  {
+   "date": "2026-12-02",
+   "ticket": "solide",
+   "eid": "401910078",
+   "aid": "4397424",
+   "nom": "Neemias Queta",
+   "eq": "BOS",
+   "m": "pra",
+   "k": 18,
+   "cote": 1.8,
+   "estim": false,
+   "p": 0.653,
+   "res": null,
+   "projection_moyenne": 22.23,
+   "minutes_projetees": 26.3,
+   "minutes_l5": 26.0,
+   "minutes_std_l5": 4.8,
+   "minutes_min_l5": 21.0,
+   "titulaire": true,
+   "adversaire": "CHA",
+   "adversaire_id": "30",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [
+    "défense adverse solide"
+   ],
+   "proba_modele": 0.72
+  },
+  {
+   "date": "2026-12-02",
+   "ticket": "solide",
+   "eid": "401910082",
+   "aid": "3064514",
+   "nom": "Julius Randle",
+   "eq": "BKN",
+   "m": "pts",
+   "k": 15,
+   "cote": 1.31,
+   "estim": false,
+   "p": 0.815,
+   "res": null,
+   "projection_moyenne": 21.22,
+   "minutes_projetees": 33.0,
+   "minutes_l5": 35.0,
+   "minutes_std_l5": 2.5,
+   "minutes_min_l5": 31.0,
+   "titulaire": true,
+   "adversaire": "OKC",
+   "adversaire_id": "25",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [
+    "risque blowout"
+   ],
+   "proba_modele": 0.862
   }
  ],
  "tickets": [
@@ -2547,7 +2745,7 @@
      "cote": 2.25,
      "estim": false,
      "p": 0.527,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 9.46,
      "minutes_projetees": 35.3,
      "minutes_l5": 35.4,
@@ -2560,7 +2758,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.583
+     "proba_modele": 0.583,
+     "val": 10
     },
     {
      "date": "2026-12-01",
@@ -2574,7 +2773,7 @@
      "cote": 1.89,
      "estim": false,
      "p": 0.617,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 30.44,
      "minutes_projetees": 37.5,
      "minutes_l5": 35.0,
@@ -2597,7 +2796,8 @@
       "minutes boostées (absents)",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.678
+     "proba_modele": 0.678,
+     "val": 27
     },
     {
      "date": "2026-12-01",
@@ -2611,7 +2811,7 @@
      "cote": 1.65,
      "estim": false,
      "p": 0.635,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 22.29,
      "minutes_projetees": 33.2,
      "minutes_l5": 31.6,
@@ -2635,7 +2835,8 @@
       "back-to-back",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.666
+     "proba_modele": 0.666,
+     "val": 23
     },
     {
      "date": "2026-12-01",
@@ -2649,7 +2850,7 @@
      "cote": 1.88,
      "estim": false,
      "p": 0.586,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 24.49,
      "minutes_projetees": 32.8,
      "minutes_l5": 33.2,
@@ -2662,7 +2863,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.628
+     "proba_modele": 0.628,
+     "val": 20
     },
     {
      "date": "2026-12-01",
@@ -2676,7 +2878,7 @@
      "cote": 2.3,
      "estim": false,
      "p": 0.546,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 7.85,
      "minutes_projetees": 36.9,
      "minutes_l5": 34.4,
@@ -2700,10 +2902,11 @@
       "défense adverse faible",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.617
+     "proba_modele": 0.617,
+     "val": 5
     }
    ],
-   "res": null
+   "res": "perdu"
   },
   {
    "date": "2026-12-01",
@@ -2722,7 +2925,7 @@
      "cote": 1.25,
      "estim": false,
      "p": 0.879,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 18.64,
      "minutes_projetees": 37.8,
      "minutes_l5": 36.6,
@@ -2735,7 +2938,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.943
+     "proba_modele": 0.943,
+     "val": 16
     },
     {
      "date": "2026-12-01",
@@ -2749,7 +2953,7 @@
      "cote": 1.2,
      "estim": false,
      "p": 0.851,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 23.58,
      "minutes_projetees": 32.6,
      "minutes_l5": 30.6,
@@ -2762,7 +2966,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.882
+     "proba_modele": 0.882,
+     "val": 38
     },
     {
      "date": "2026-12-01",
@@ -2776,7 +2981,7 @@
      "cote": 1.21,
      "estim": false,
      "p": 0.85,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 5.49,
      "minutes_projetees": 35.8,
      "minutes_l5": 34.4,
@@ -2789,7 +2994,283 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.884
+     "proba_modele": 0.884,
+     "val": 6
+    }
+   ],
+   "res": "gagne",
+   "cote_reelle": 1.81
+  },
+  {
+   "date": "2026-12-02",
+   "type": "fun",
+   "cote": 30.32,
+   "legs": [
+    {
+     "date": "2026-12-02",
+     "ticket": "fun",
+     "eid": "401910076",
+     "aid": "4903027",
+     "nom": "Cedric Coward",
+     "eq": "MEM",
+     "m": "pts",
+     "k": 15,
+     "cote": 1.65,
+     "estim": false,
+     "p": 0.655,
+     "res": null,
+     "projection_moyenne": 17.41,
+     "minutes_projetees": 29.2,
+     "minutes_l5": 28.8,
+     "minutes_std_l5": 1.7,
+     "minutes_min_l5": 26.0,
+     "titulaire": true,
+     "adversaire": "DET",
+     "adversaire_id": "8",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "back-to-back"
+     ],
+     "proba_modele": 0.697
+    },
+    {
+     "date": "2026-12-02",
+     "ticket": "fun",
+     "eid": "401910081",
+     "aid": "5144091",
+     "nom": "Jeremiah Fears",
+     "eq": "NO",
+     "m": "reb",
+     "k": 5,
+     "cote": 2.24,
+     "estim": false,
+     "p": 0.558,
+     "res": null,
+     "projection_moyenne": 5.69,
+     "minutes_projetees": 36.3,
+     "minutes_l5": 35.2,
+     "minutes_std_l5": 4.1,
+     "minutes_min_l5": 28.0,
+     "titulaire": true,
+     "adversaire": "LAL",
+     "adversaire_id": "13",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "4277813",
+       "nom": "Herbert Jones",
+       "statut": "Out",
+       "commentaire": "Jones (knee) is out for Wednesday's game against the Lakers."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.63
+    },
+    {
+     "date": "2026-12-02",
+     "ticket": "fun",
+     "eid": "401910082",
+     "aid": "4222252",
+     "nom": "Isaiah Hartenstein",
+     "eq": "OKC",
+     "m": "reb",
+     "k": 11,
+     "cote": 2.0,
+     "estim": false,
+     "p": 0.559,
+     "res": null,
+     "projection_moyenne": 11.65,
+     "minutes_projetees": 27.6,
+     "minutes_l5": 29.8,
+     "minutes_std_l5": 3.5,
+     "minutes_min_l5": 23.0,
+     "titulaire": true,
+     "adversaire": "BKN",
+     "adversaire_id": "17",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "risque blowout"
+     ],
+     "proba_modele": 0.603
+    },
+    {
+     "date": "2026-12-02",
+     "ticket": "fun",
+     "eid": "401910079",
+     "aid": "4066320",
+     "nom": "Desmond Bane",
+     "eq": "ORL",
+     "m": "tpm",
+     "k": 4,
+     "cote": 2.17,
+     "estim": false,
+     "p": 0.554,
+     "res": null,
+     "projection_moyenne": 4.22,
+     "minutes_projetees": 34.7,
+     "minutes_l5": 32.2,
+     "minutes_std_l5": 1.9,
+     "minutes_min_l5": 29.0,
+     "titulaire": true,
+     "adversaire": "DAL",
+     "adversaire_id": "6",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [],
+     "proba_modele": 0.615
+    },
+    {
+     "date": "2026-12-02",
+     "ticket": "fun",
+     "eid": "401910083",
+     "aid": "4601023",
+     "nom": "Oso Ighodaro",
+     "eq": "PHX",
+     "m": "ast",
+     "k": 3,
+     "cote": 1.89,
+     "estim": false,
+     "p": 0.598,
+     "res": null,
+     "projection_moyenne": 3.71,
+     "minutes_projetees": 26.5,
+     "minutes_l5": 27.2,
+     "minutes_std_l5": 4.4,
+     "minutes_min_l5": 20.0,
+     "titulaire": true,
+     "adversaire": "SAC",
+     "adversaire_id": "23",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "back-to-back"
+     ],
+     "proba_modele": 0.649
+    }
+   ],
+   "res": null
+  },
+  {
+   "date": "2026-12-02",
+   "type": "safe",
+   "cote": 1.8,
+   "legs": [
+    {
+     "date": "2026-12-02",
+     "ticket": "safe",
+     "eid": "401910079",
+     "aid": "4566434",
+     "nom": "Franz Wagner",
+     "eq": "ORL",
+     "m": "pra",
+     "k": 30,
+     "cote": 1.2,
+     "estim": false,
+     "p": 0.864,
+     "res": null,
+     "projection_moyenne": 41.57,
+     "minutes_projetees": 36.8,
+     "minutes_l5": 34.6,
+     "minutes_std_l5": 3.1,
+     "minutes_min_l5": 30.0,
+     "titulaire": true,
+     "adversaire": "DAL",
+     "adversaire_id": "6",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [],
+     "proba_modele": 0.902
+    },
+    {
+     "date": "2026-12-02",
+     "ticket": "safe",
+     "eid": "401910085",
+     "aid": "4278039",
+     "nom": "Nickeil Alexander-Walker",
+     "eq": "ATL",
+     "m": "pra",
+     "k": 20,
+     "cote": 1.2,
+     "estim": false,
+     "p": 0.85,
+     "res": null,
+     "projection_moyenne": 27.78,
+     "minutes_projetees": 31.2,
+     "minutes_l5": 30.0,
+     "minutes_std_l5": 2.1,
+     "minutes_min_l5": 27.0,
+     "titulaire": true,
+     "adversaire": "IND",
+     "adversaire_id": "11",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "back-to-back"
+     ],
+     "proba_modele": 0.881
+    },
+    {
+     "date": "2026-12-02",
+     "ticket": "safe",
+     "eid": "401910077",
+     "aid": "5124612",
+     "nom": "VJ Edgecombe",
+     "eq": "PHI",
+     "m": "ast",
+     "k": 4,
+     "cote": 1.25,
+     "estim": false,
+     "p": 0.848,
+     "res": null,
+     "projection_moyenne": 7.08,
+     "minutes_projetees": 37.5,
+     "minutes_l5": 33.6,
+     "minutes_std_l5": 1.9,
+     "minutes_min_l5": 31.0,
+     "titulaire": true,
+     "adversaire": "DEN",
+     "adversaire_id": "7",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "1966",
+       "nom": "LeBron James",
+       "statut": "Out",
+       "commentaire": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports."
+      },
+      {
+       "aid": "3059318",
+       "nom": "Joel Embiid",
+       "statut": "Out",
+       "commentaire": "Embiid (foot) is listed as out for Wednesday's game versus Denver."
+      },
+      {
+       "aid": "4870562",
+       "nom": "Dominick Barlow",
+       "statut": "Out",
+       "commentaire": "Barlow (back) is out for Wednesday's game against the Nuggets, Austin Krell of Vertical 76 reports."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "back-to-back",
+      "défense adverse faible",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.895
     }
    ],
    "res": null
