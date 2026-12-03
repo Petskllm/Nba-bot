@@ -1188,7 +1188,7 @@
    "cote": 1.93,
    "estim": false,
    "p": 0.642,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 16.81,
    "minutes_projetees": 30.1,
    "minutes_l5": 31.2,
@@ -1203,7 +1203,8 @@
    "notes_projection": [
     "back-to-back"
    ],
-   "proba_modele": 0.722
+   "proba_modele": 0.722,
+   "val": 17
   },
   {
    "date": "2026-12-02",
@@ -1217,7 +1218,7 @@
    "cote": 1.95,
    "estim": false,
    "p": 0.626,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 7.08,
    "minutes_projetees": 37.5,
    "minutes_l5": 33.6,
@@ -1254,7 +1255,8 @@
     "défense adverse faible",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.7
+   "proba_modele": 0.7,
+   "val": 4
   },
   {
    "date": "2026-12-02",
@@ -1268,7 +1270,7 @@
    "cote": 1.52,
    "estim": false,
    "p": 0.744,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 6.11,
    "minutes_projetees": 30.4,
    "minutes_l5": 29.2,
@@ -1281,7 +1283,8 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.808
+   "proba_modele": 0.808,
+   "val": 3
   },
   {
    "date": "2026-12-02",
@@ -1295,7 +1298,7 @@
    "cote": 1.69,
    "estim": false,
    "p": 0.69,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 16.28,
    "minutes_projetees": 32.2,
    "minutes_l5": 32.2,
@@ -1308,7 +1311,8 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.758
+   "proba_modele": 0.758,
+   "val": 11
   },
   {
    "date": "2026-12-02",
@@ -1322,7 +1326,7 @@
    "cote": 1.8,
    "estim": false,
    "p": 0.653,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 22.23,
    "minutes_projetees": 26.3,
    "minutes_l5": 26.0,
@@ -1337,7 +1341,8 @@
    "notes_projection": [
     "défense adverse solide"
    ],
-   "proba_modele": 0.72
+   "proba_modele": 0.72,
+   "val": 17
   },
   {
    "date": "2026-12-02",
@@ -1351,7 +1356,7 @@
    "cote": 1.31,
    "estim": false,
    "p": 0.815,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 21.22,
    "minutes_projetees": 33.0,
    "minutes_l5": 35.0,
@@ -1366,7 +1371,64 @@
    "notes_projection": [
     "risque blowout"
    ],
-   "proba_modele": 0.862
+   "proba_modele": 0.862,
+   "val": 18
+  },
+  {
+   "date": "2026-12-03",
+   "ticket": "solide",
+   "eid": "401910086",
+   "aid": "4278053",
+   "nom": "Davion Mitchell",
+   "eq": "MIA",
+   "m": "pra",
+   "k": 26,
+   "cote": 1.89,
+   "estim": false,
+   "p": 0.66,
+   "res": null,
+   "projection_moyenne": 31.01,
+   "minutes_projetees": 36.3,
+   "minutes_l5": 36.8,
+   "minutes_std_l5": 1.9,
+   "minutes_min_l5": 34.0,
+   "titulaire": true,
+   "adversaire": "WSH",
+   "adversaire_id": "27",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [
+    "risque blowout"
+   ],
+   "proba_modele": 0.743
+  },
+  {
+   "date": "2026-12-03",
+   "ticket": "solide",
+   "eid": "401910086",
+   "aid": "4601025",
+   "nom": "Pelle Larsson",
+   "eq": "MIA",
+   "m": "pts",
+   "k": 8,
+   "cote": 1.31,
+   "estim": false,
+   "p": 0.783,
+   "res": null,
+   "projection_moyenne": 12.59,
+   "minutes_projetees": 29.9,
+   "minutes_l5": 29.4,
+   "minutes_std_l5": 0.8,
+   "minutes_min_l5": 28.0,
+   "titulaire": true,
+   "adversaire": "WSH",
+   "adversaire_id": "27",
+   "statut_blessure": "Available",
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.813
   }
  ],
  "tickets": [
@@ -3018,7 +3080,7 @@
      "cote": 1.65,
      "estim": false,
      "p": 0.655,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 17.41,
      "minutes_projetees": 29.2,
      "minutes_l5": 28.8,
@@ -3033,7 +3095,8 @@
      "notes_projection": [
       "back-to-back"
      ],
-     "proba_modele": 0.697
+     "proba_modele": 0.697,
+     "val": 12
     },
     {
      "date": "2026-12-02",
@@ -3047,7 +3110,7 @@
      "cote": 2.24,
      "estim": false,
      "p": 0.558,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 5.69,
      "minutes_projetees": 36.3,
      "minutes_l5": 35.2,
@@ -3070,7 +3133,8 @@
       "minutes boostées (absents)",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.63
+     "proba_modele": 0.63,
+     "val": 7
     },
     {
      "date": "2026-12-02",
@@ -3084,7 +3148,7 @@
      "cote": 2.0,
      "estim": false,
      "p": 0.559,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 11.65,
      "minutes_projetees": 27.6,
      "minutes_l5": 29.8,
@@ -3099,7 +3163,8 @@
      "notes_projection": [
       "risque blowout"
      ],
-     "proba_modele": 0.603
+     "proba_modele": 0.603,
+     "val": 11
     },
     {
      "date": "2026-12-02",
@@ -3113,7 +3178,7 @@
      "cote": 2.17,
      "estim": false,
      "p": 0.554,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 4.22,
      "minutes_projetees": 34.7,
      "minutes_l5": 32.2,
@@ -3126,7 +3191,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.615
+     "proba_modele": 0.615,
+     "val": 7
     },
     {
      "date": "2026-12-02",
@@ -3140,7 +3206,7 @@
      "cote": 1.89,
      "estim": false,
      "p": 0.598,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 3.71,
      "minutes_projetees": 26.5,
      "minutes_l5": 27.2,
@@ -3155,10 +3221,11 @@
      "notes_projection": [
       "back-to-back"
      ],
-     "proba_modele": 0.649
+     "proba_modele": 0.649,
+     "val": 3
     }
    ],
-   "res": null
+   "res": "perdu"
   },
   {
    "date": "2026-12-02",
@@ -3177,7 +3244,7 @@
      "cote": 1.2,
      "estim": false,
      "p": 0.864,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 41.57,
      "minutes_projetees": 36.8,
      "minutes_l5": 34.6,
@@ -3190,7 +3257,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.902
+     "proba_modele": 0.902,
+     "val": 44
     },
     {
      "date": "2026-12-02",
@@ -3204,7 +3272,7 @@
      "cote": 1.2,
      "estim": false,
      "p": 0.85,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 27.78,
      "minutes_projetees": 31.2,
      "minutes_l5": 30.0,
@@ -3219,7 +3287,8 @@
      "notes_projection": [
       "back-to-back"
      ],
-     "proba_modele": 0.881
+     "proba_modele": 0.881,
+     "val": 14
     },
     {
      "date": "2026-12-02",
@@ -3233,7 +3302,7 @@
      "cote": 1.25,
      "estim": false,
      "p": 0.848,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 7.08,
      "minutes_projetees": 37.5,
      "minutes_l5": 33.6,
@@ -3270,7 +3339,72 @@
       "défense adverse faible",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.895
+     "proba_modele": 0.895,
+     "val": 4
+    }
+   ],
+   "res": "perdu"
+  },
+  {
+   "date": "2026-12-03",
+   "type": "safe",
+   "cote": 1.46,
+   "legs": [
+    {
+     "date": "2026-12-03",
+     "ticket": "safe",
+     "eid": "401910086",
+     "aid": "5142718",
+     "nom": "AJ Dybantsa",
+     "eq": "WSH",
+     "m": "pts",
+     "k": 12,
+     "cote": 1.22,
+     "estim": false,
+     "p": 0.819,
+     "res": null,
+     "projection_moyenne": 17.01,
+     "minutes_projetees": 35.5,
+     "minutes_l5": 36.0,
+     "minutes_std_l5": 3.0,
+     "minutes_min_l5": 33.0,
+     "titulaire": true,
+     "adversaire": "MIA",
+     "adversaire_id": "14",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "risque blowout"
+     ],
+     "proba_modele": 0.84
+    },
+    {
+     "date": "2026-12-03",
+     "ticket": "safe",
+     "eid": "401910087",
+     "aid": "4711294",
+     "nom": "Matas Buzelis",
+     "eq": "CHI",
+     "m": "pra",
+     "k": 20,
+     "cote": 1.2,
+     "estim": false,
+     "p": 0.805,
+     "res": null,
+     "projection_moyenne": 27.05,
+     "minutes_projetees": 32.7,
+     "minutes_l5": 33.2,
+     "minutes_std_l5": 3.7,
+     "minutes_min_l5": 27.0,
+     "titulaire": true,
+     "adversaire": "CLE",
+     "adversaire_id": "5",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [],
+     "proba_modele": 0.81
     }
    ],
    "res": null
