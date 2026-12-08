@@ -1741,7 +1741,7 @@
    "cote": 1.44,
    "estim": false,
    "p": 0.814,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 17.76,
    "minutes_projetees": 38.1,
    "minutes_l5": 37.4,
@@ -1754,7 +1754,8 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.896
+   "proba_modele": 0.896,
+   "val": 11
   },
   {
    "date": "2026-12-07",
@@ -1768,7 +1769,7 @@
    "cote": 1.63,
    "estim": false,
    "p": 0.696,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 8.72,
    "minutes_projetees": 34.0,
    "minutes_l5": 33.4,
@@ -1783,7 +1784,8 @@
    "notes_projection": [
     "défense adverse faible"
    ],
-   "proba_modele": 0.756
+   "proba_modele": 0.756,
+   "val": 9
   },
   {
    "date": "2026-12-07",
@@ -1797,7 +1799,7 @@
    "cote": 1.57,
    "estim": false,
    "p": 0.706,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 8.18,
    "minutes_projetees": 34.0,
    "minutes_l5": 32.8,
@@ -1810,7 +1812,8 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.76
+   "proba_modele": 0.76,
+   "val": 6
   },
   {
    "date": "2026-12-07",
@@ -1824,7 +1827,7 @@
    "cote": 1.31,
    "estim": false,
    "p": 0.798,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 17.54,
    "minutes_projetees": 35.2,
    "minutes_l5": 34.4,
@@ -1837,7 +1840,8 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.836
+   "proba_modele": 0.836,
+   "val": 24
   },
   {
    "date": "2026-12-07",
@@ -1851,7 +1855,7 @@
    "cote": 1.62,
    "estim": false,
    "p": 0.676,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 4.24,
    "minutes_projetees": 26.2,
    "minutes_l5": 27.0,
@@ -1864,7 +1868,8 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.724
+   "proba_modele": 0.724,
+   "val": 3
   },
   {
    "date": "2026-12-07",
@@ -1878,7 +1883,7 @@
    "cote": 1.44,
    "estim": false,
    "p": 0.725,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 24.68,
    "minutes_projetees": 36.0,
    "minutes_l5": 35.4,
@@ -1891,7 +1896,111 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.76
+   "proba_modele": 0.76,
+   "val": 24
+  },
+  {
+   "date": "2026-12-08",
+   "ticket": "solide",
+   "eid": "401937080",
+   "aid": "4592479",
+   "nom": "Julian Champagnie",
+   "eq": "SA",
+   "m": "pra",
+   "k": 14,
+   "cote": 1.91,
+   "estim": false,
+   "p": 0.641,
+   "res": null,
+   "projection_moyenne": 18.48,
+   "minutes_projetees": 28.8,
+   "minutes_l5": 29.0,
+   "minutes_std_l5": 4.6,
+   "minutes_min_l5": 21.0,
+   "titulaire": true,
+   "adversaire": "MEM",
+   "adversaire_id": "29",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [
+    "risque blowout"
+   ],
+   "proba_modele": 0.718
+  },
+  {
+   "date": "2026-12-08",
+   "ticket": "solide",
+   "eid": "401937079",
+   "aid": "4869342",
+   "nom": "Dyson Daniels",
+   "eq": "ATL",
+   "m": "reb",
+   "k": 7,
+   "cote": 1.43,
+   "estim": false,
+   "p": 0.751,
+   "res": null,
+   "projection_moyenne": 9.75,
+   "minutes_projetees": 36.8,
+   "minutes_l5": 35.0,
+   "minutes_std_l5": 3.2,
+   "minutes_min_l5": 29.0,
+   "titulaire": true,
+   "adversaire": "BOS",
+   "adversaire_id": "2",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "4397020",
+     "nom": "Luguentz Dort",
+     "statut": "Out",
+     "commentaire": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.796
+  },
+  {
+   "date": "2026-12-08",
+   "ticket": "solide",
+   "eid": "401937079",
+   "aid": "4701230",
+   "nom": "Jalen Johnson",
+   "eq": "ATL",
+   "m": "reb",
+   "k": 8,
+   "cote": 1.35,
+   "estim": false,
+   "p": 0.777,
+   "res": null,
+   "projection_moyenne": 10.61,
+   "minutes_projetees": 36.6,
+   "minutes_l5": 34.0,
+   "minutes_std_l5": 2.8,
+   "minutes_min_l5": 29.0,
+   "titulaire": true,
+   "adversaire": "BOS",
+   "adversaire_id": "2",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "4397020",
+     "nom": "Luguentz Dort",
+     "statut": "Out",
+     "commentaire": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.816
   }
  ],
  "tickets": [
@@ -4147,7 +4256,7 @@
      "cote": 1.9,
      "estim": false,
      "p": 0.522,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 11.31,
      "minutes_projetees": 27.2,
      "minutes_l5": 26.6,
@@ -4160,7 +4269,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.533
+     "proba_modele": 0.533,
+     "val": 12
     },
     {
      "date": "2026-12-07",
@@ -4174,7 +4284,7 @@
      "cote": 1.96,
      "estim": false,
      "p": 0.517,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 7.89,
      "minutes_projetees": 28.9,
      "minutes_l5": 29.6,
@@ -4189,7 +4299,8 @@
      "notes_projection": [
       "défense adverse solide"
      ],
-     "proba_modele": 0.533
+     "proba_modele": 0.533,
+     "val": 10
     },
     {
      "date": "2026-12-07",
@@ -4203,7 +4314,7 @@
      "cote": 2.04,
      "estim": false,
      "p": 0.545,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 2.97,
      "minutes_projetees": 35.0,
      "minutes_l5": 35.0,
@@ -4216,7 +4327,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.587
+     "proba_modele": 0.587,
+     "val": 3
     },
     {
      "date": "2026-12-07",
@@ -4230,7 +4342,7 @@
      "cote": 1.81,
      "estim": false,
      "p": 0.543,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 19.76,
      "minutes_projetees": 32.0,
      "minutes_l5": 31.6,
@@ -4243,10 +4355,11 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.551
+     "proba_modele": 0.551,
+     "val": 8
     }
    ],
-   "res": null
+   "res": "perdu"
   },
   {
    "date": "2026-12-07",
@@ -4265,7 +4378,7 @@
      "cote": 1.24,
      "estim": false,
      "p": 0.878,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 17.76,
      "minutes_projetees": 38.1,
      "minutes_l5": 37.4,
@@ -4278,7 +4391,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.938
+     "proba_modele": 0.938,
+     "val": 11
     },
     {
      "date": "2026-12-07",
@@ -4292,7 +4406,7 @@
      "cote": 1.22,
      "estim": false,
      "p": 0.822,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 5.45,
      "minutes_projetees": 35.3,
      "minutes_l5": 35.2,
@@ -4305,7 +4419,83 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.844
+     "proba_modele": 0.844,
+     "val": 4
+    }
+   ],
+   "res": "gagne",
+   "cote_reelle": 1.51
+  },
+  {
+   "date": "2026-12-08",
+   "type": "safe",
+   "cote": 1.57,
+   "legs": [
+    {
+     "date": "2026-12-08",
+     "ticket": "safe",
+     "eid": "401937079",
+     "aid": "4869342",
+     "nom": "Dyson Daniels",
+     "eq": "ATL",
+     "m": "reb",
+     "k": 6,
+     "cote": 1.23,
+     "estim": false,
+     "p": 0.838,
+     "res": null,
+     "projection_moyenne": 9.75,
+     "minutes_projetees": 36.8,
+     "minutes_l5": 35.0,
+     "minutes_std_l5": 3.2,
+     "minutes_min_l5": 29.0,
+     "titulaire": true,
+     "adversaire": "BOS",
+     "adversaire_id": "2",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "4397020",
+       "nom": "Luguentz Dort",
+       "statut": "Out",
+       "commentaire": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.872
+    },
+    {
+     "date": "2026-12-08",
+     "ticket": "safe",
+     "eid": "401937080",
+     "aid": "4592479",
+     "nom": "Julian Champagnie",
+     "eq": "SA",
+     "m": "pra",
+     "k": 10,
+     "cote": 1.28,
+     "estim": false,
+     "p": 0.824,
+     "res": null,
+     "projection_moyenne": 18.48,
+     "minutes_projetees": 28.8,
+     "minutes_l5": 29.0,
+     "minutes_std_l5": 4.6,
+     "minutes_min_l5": 21.0,
+     "titulaire": true,
+     "adversaire": "MEM",
+     "adversaire_id": "29",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "risque blowout"
+     ],
+     "proba_modele": 0.866
     }
    ],
    "res": null
