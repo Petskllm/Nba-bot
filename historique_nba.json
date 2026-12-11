@@ -2017,7 +2017,7 @@
    "cote": 1.44,
    "estim": false,
    "p": 0.807,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 18.15,
    "minutes_projetees": 37.4,
    "minutes_l5": 36.2,
@@ -2030,7 +2030,8 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.885
+   "proba_modele": 0.885,
+   "val": 7
   },
   {
    "date": "2026-12-10",
@@ -2044,7 +2045,7 @@
    "cote": 1.8,
    "estim": false,
    "p": 0.689,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 42.6,
    "minutes_projetees": 37.4,
    "minutes_l5": 35.6,
@@ -2067,7 +2068,8 @@
     "minutes boostées (absents)",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.775
+   "proba_modele": 0.775,
+   "val": 28
   },
   {
    "date": "2026-12-10",
@@ -2081,7 +2083,7 @@
    "cote": 1.74,
    "estim": false,
    "p": 0.702,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 8.55,
    "minutes_projetees": 32.6,
    "minutes_l5": 30.6,
@@ -2096,7 +2098,8 @@
    "notes_projection": [
     "défense adverse faible"
    ],
-   "proba_modele": 0.785
+   "proba_modele": 0.785,
+   "val": 4
   },
   {
    "date": "2026-12-10",
@@ -2110,7 +2113,7 @@
    "cote": 1.78,
    "estim": false,
    "p": 0.689,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 20.08,
    "minutes_projetees": 32.0,
    "minutes_l5": 30.4,
@@ -2132,7 +2135,8 @@
    "notes_projection": [
     "minutes boostées (absents)"
    ],
-   "proba_modele": 0.771
+   "proba_modele": 0.771,
+   "val": 10
   },
   {
    "date": "2026-12-10",
@@ -2146,7 +2150,7 @@
    "cote": 1.83,
    "estim": false,
    "p": 0.674,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 35.75,
    "minutes_projetees": 37.3,
    "minutes_l5": 36.4,
@@ -2159,7 +2163,8 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.756
+   "proba_modele": 0.756,
+   "val": 25
   },
   {
    "date": "2026-12-10",
@@ -2173,7 +2178,7 @@
    "cote": 1.81,
    "estim": false,
    "p": 0.668,
-   "res": null,
+   "res": "annule",
    "projection_moyenne": 4.43,
    "minutes_projetees": 25.7,
    "minutes_l5": 26.0,
@@ -2186,7 +2191,35 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.745
+   "proba_modele": 0.745,
+   "val": null
+  },
+  {
+   "date": "2026-12-11",
+   "ticket": "solide",
+   "eid": "401909456",
+   "aid": "4065648",
+   "nom": "Jayson Tatum",
+   "eq": "BOS",
+   "m": "reb",
+   "k": 7,
+   "cote": 1.49,
+   "estim": false,
+   "p": 0.689,
+   "res": null,
+   "projection_moyenne": 8.27,
+   "minutes_projetees": 36.8,
+   "minutes_l5": 35.2,
+   "minutes_std_l5": 2.7,
+   "minutes_min_l5": 31.0,
+   "titulaire": true,
+   "adversaire": "SA",
+   "adversaire_id": "24",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.715
   }
  ],
  "tickets": [
@@ -4706,7 +4739,7 @@
      "cote": 1.78,
      "estim": false,
      "p": 0.642,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 8.91,
      "minutes_projetees": 37.3,
      "minutes_l5": 35.8,
@@ -4721,7 +4754,8 @@
      "notes_projection": [
       "défense adverse faible"
      ],
-     "proba_modele": 0.699
+     "proba_modele": 0.699,
+     "val": 7
     },
     {
      "date": "2026-12-10",
@@ -4735,7 +4769,7 @@
      "cote": 2.25,
      "estim": false,
      "p": 0.554,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 5.24,
      "minutes_projetees": 35.2,
      "minutes_l5": 33.0,
@@ -4748,7 +4782,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.624
+     "proba_modele": 0.624,
+     "val": 3
     },
     {
      "date": "2026-12-10",
@@ -4762,7 +4797,7 @@
      "cote": 1.65,
      "estim": false,
      "p": 0.678,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 16.73,
      "minutes_projetees": 33.1,
      "minutes_l5": 32.2,
@@ -4785,7 +4820,8 @@
       "minutes boostées (absents)",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.732
+     "proba_modele": 0.732,
+     "val": 7
     },
     {
      "date": "2026-12-10",
@@ -4799,7 +4835,7 @@
      "cote": 1.99,
      "estim": false,
      "p": 0.613,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 4.78,
      "minutes_projetees": 29.3,
      "minutes_l5": 28.0,
@@ -4822,7 +4858,8 @@
       "minutes boostées (absents)",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.686
+     "proba_modele": 0.686,
+     "val": 2
     },
     {
      "date": "2026-12-10",
@@ -4836,7 +4873,7 @@
      "cote": 2.35,
      "estim": false,
      "p": 0.532,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 19.0,
      "minutes_projetees": 32.9,
      "minutes_l5": 33.6,
@@ -4851,10 +4888,11 @@
      "notes_projection": [
       "risque blowout"
      ],
-     "proba_modele": 0.6
+     "proba_modele": 0.6,
+     "val": 12
     }
    ],
-   "res": null
+   "res": "perdu"
   },
   {
    "date": "2026-12-10",
@@ -4873,7 +4911,7 @@
      "cote": 1.24,
      "estim": false,
      "p": 0.88,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 18.15,
      "minutes_projetees": 37.4,
      "minutes_l5": 36.2,
@@ -4886,7 +4924,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.94
+     "proba_modele": 0.94,
+     "val": 7
     },
     {
      "date": "2026-12-10",
@@ -4900,7 +4939,7 @@
      "cote": 1.21,
      "estim": false,
      "p": 0.861,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 32.4,
      "minutes_projetees": 32.5,
      "minutes_l5": 32.2,
@@ -4923,7 +4962,8 @@
       "minutes boostées (absents)",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.901
+     "proba_modele": 0.901,
+     "val": 19
     },
     {
      "date": "2026-12-10",
@@ -4937,7 +4977,7 @@
      "cote": 1.24,
      "estim": false,
      "p": 0.853,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 35.75,
      "minutes_projetees": 37.3,
      "minutes_l5": 36.4,
@@ -4950,10 +4990,11 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.899
+     "proba_modele": 0.899,
+     "val": 25
     }
    ],
-   "res": null
+   "res": "perdu"
   }
  ]
 }
