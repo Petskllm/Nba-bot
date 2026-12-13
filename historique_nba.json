@@ -2426,43 +2426,6 @@
   {
    "date": "2026-12-13",
    "ticket": "solide",
-   "eid": "401910099",
-   "aid": "4278073",
-   "nom": "Shai Gilgeous-Alexander",
-   "eq": "OKC",
-   "m": "pra",
-   "k": 40,
-   "cote": 1.63,
-   "estim": false,
-   "p": 0.719,
-   "res": null,
-   "projection_moyenne": 47.88,
-   "minutes_projetees": 37.8,
-   "minutes_l5": 35.6,
-   "minutes_std_l5": 1.6,
-   "minutes_min_l5": 33.0,
-   "titulaire": true,
-   "adversaire": "TOR",
-   "adversaire_id": "28",
-   "statut_blessure": null,
-   "commentaire_blessure": null,
-   "absents_coequipiers": [
-    {
-     "aid": "4222252",
-     "nom": "Isaiah Hartenstein",
-     "statut": "Out",
-     "commentaire": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors."
-    }
-   ],
-   "notes_projection": [
-    "minutes boostées (absents)",
-    "coéquipier(s) absent(s)"
-   ],
-   "proba_modele": 0.791
-  },
-  {
-   "date": "2026-12-13",
-   "ticket": "solide",
    "eid": "401910100",
    "aid": "4684742",
    "nom": "Ausar Thompson",
@@ -2471,9 +2434,9 @@
    "k": 10,
    "cote": 1.52,
    "estim": false,
-   "p": 0.753,
+   "p": 0.754,
    "res": null,
-   "projection_moyenne": 13.8,
+   "projection_moyenne": 13.84,
    "minutes_projetees": 34.0,
    "minutes_l5": 32.4,
    "minutes_std_l5": 2.9,
@@ -2495,34 +2458,7 @@
     "minutes boostées (absents)",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.822
-  },
-  {
-   "date": "2026-12-13",
-   "ticket": "solide",
-   "eid": "401910098",
-   "aid": "3064514",
-   "nom": "Julius Randle",
-   "eq": "BKN",
-   "m": "pts",
-   "k": 18,
-   "cote": 1.51,
-   "estim": false,
-   "p": 0.749,
-   "res": null,
-   "projection_moyenne": 23.51,
-   "minutes_projetees": 36.6,
-   "minutes_l5": 36.0,
-   "minutes_std_l5": 3.6,
-   "minutes_min_l5": 31.0,
-   "titulaire": true,
-   "adversaire": "BOS",
-   "adversaire_id": "2",
-   "statut_blessure": null,
-   "commentaire_blessure": null,
-   "absents_coequipiers": [],
-   "notes_projection": [],
-   "proba_modele": 0.812
+   "proba_modele": 0.823
   },
   {
    "date": "2026-12-13",
@@ -2533,9 +2469,9 @@
    "eq": "HOU",
    "m": "pts",
    "k": 12,
-   "cote": 1.49,
+   "cote": 1.48,
    "estim": false,
-   "p": 0.749,
+   "p": 0.751,
    "res": null,
    "projection_moyenne": 16.41,
    "minutes_projetees": 30.9,
@@ -2556,88 +2492,68 @@
   {
    "date": "2026-12-13",
    "ticket": "solide",
-   "eid": "401910098",
-   "aid": "4065648",
-   "nom": "Jayson Tatum",
-   "eq": "BOS",
-   "m": "ast",
-   "k": 6,
-   "cote": 1.46,
+   "eid": "401910100",
+   "aid": "3149673",
+   "nom": "Pascal Siakam",
+   "eq": "IND",
+   "m": "pts",
+   "k": 20,
+   "cote": 1.63,
    "estim": false,
-   "p": 0.757,
+   "p": 0.696,
    "res": null,
-   "projection_moyenne": 8.85,
-   "minutes_projetees": 41.4,
-   "minutes_l5": 37.2,
-   "minutes_std_l5": 2.6,
-   "minutes_min_l5": 33.0,
+   "projection_moyenne": 24.54,
+   "minutes_projetees": 32.6,
+   "minutes_l5": 29.8,
+   "minutes_std_l5": 3.1,
+   "minutes_min_l5": 25.0,
    "titulaire": true,
-   "adversaire": "BKN",
-   "adversaire_id": "17",
+   "adversaire": "DET",
+   "adversaire_id": "8",
    "statut_blessure": null,
    "commentaire_blessure": null,
    "absents_coequipiers": [
     {
-     "aid": "4251",
-     "nom": "Paul George",
+     "aid": "4396993",
+     "nom": "Tyrese Haliburton",
      "statut": "Out",
-     "commentaire": "George (rest) is listed as out for Sunday's game versus the Nets."
-    },
-    {
-     "aid": "4397424",
-     "nom": "Neemias Queta",
-     "statut": "Out",
-     "commentaire": "Queta (rest) is listed as out for Sunday's game versus the Nets."
-    },
-    {
-     "aid": "4066354",
-     "nom": "Payton Pritchard",
-     "statut": "Out",
-     "commentaire": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn."
+     "commentaire": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports."
     }
    ],
    "notes_projection": [
     "minutes boostées (absents)",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.814
+   "proba_modele": 0.757
   },
   {
    "date": "2026-12-13",
    "ticket": "solide",
-   "eid": "401910099",
-   "aid": "4900671",
-   "nom": "Ajay Mitchell",
-   "eq": "OKC",
-   "m": "ast",
-   "k": 3,
-   "cote": 1.3,
+   "eid": "401910101",
+   "aid": "4684740",
+   "nom": "Amen Thompson",
+   "eq": "HOU",
+   "m": "pts",
+   "k": 15,
+   "cote": 1.48,
    "estim": false,
-   "p": 0.811,
+   "p": 0.727,
    "res": null,
-   "projection_moyenne": 4.88,
-   "minutes_projetees": 34.3,
-   "minutes_l5": 33.4,
-   "minutes_std_l5": 1.9,
-   "minutes_min_l5": 31.0,
+   "projection_moyenne": 19.0,
+   "minutes_projetees": 31.6,
+   "minutes_l5": 31.8,
+   "minutes_std_l5": 5.0,
+   "minutes_min_l5": 26.0,
    "titulaire": true,
-   "adversaire": "TOR",
-   "adversaire_id": "28",
+   "adversaire": "CHI",
+   "adversaire_id": "4",
    "statut_blessure": null,
    "commentaire_blessure": null,
-   "absents_coequipiers": [
-    {
-     "aid": "4222252",
-     "nom": "Isaiah Hartenstein",
-     "statut": "Out",
-     "commentaire": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors."
-    }
-   ],
+   "absents_coequipiers": [],
    "notes_projection": [
-    "minutes boostées (absents)",
-    "coéquipier(s) absent(s)"
+    "risque blowout"
    ],
-   "proba_modele": 0.854
+   "proba_modele": 0.772
   }
  ],
  "tickets": [
@@ -5699,44 +5615,8 @@
   {
    "date": "2026-12-13",
    "type": "fun",
-   "cote": 32.66,
+   "cote": 13.74,
    "legs": [
-    {
-     "date": "2026-12-13",
-     "ticket": "fun",
-     "eid": "401910099",
-     "aid": "4684272",
-     "nom": "Ja'Kobe Walter",
-     "eq": "TOR",
-     "m": "ast",
-     "k": 2,
-     "cote": 1.95,
-     "estim": false,
-     "p": 0.586,
-     "res": null,
-     "projection_moyenne": 2.27,
-     "minutes_projetees": 33.3,
-     "minutes_l5": 30.6,
-     "minutes_std_l5": 5.6,
-     "minutes_min_l5": 20.0,
-     "titulaire": true,
-     "adversaire": "OKC",
-     "adversaire_id": "25",
-     "statut_blessure": null,
-     "commentaire_blessure": null,
-     "absents_coequipiers": [
-      {
-       "aid": "5093267",
-       "nom": "Collin Murray-Boyles",
-       "statut": "Out",
-       "commentaire": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports."
-      }
-     ],
-     "notes_projection": [
-      "minutes boostées (absents)"
-     ],
-     "proba_modele": 0.638
-    },
     {
      "date": "2026-12-13",
      "ticket": "fun",
@@ -5746,9 +5626,9 @@
      "eq": "DET",
      "m": "reb",
      "k": 4,
-     "cote": 2.31,
+     "cote": 2.21,
      "estim": false,
-     "p": 0.537,
+     "p": 0.544,
      "res": null,
      "projection_moyenne": 4.35,
      "minutes_projetees": 35.5,
@@ -5778,20 +5658,20 @@
      "date": "2026-12-13",
      "ticket": "fun",
      "eid": "401910101",
-     "aid": "4684740",
-     "nom": "Amen Thompson",
+     "aid": "4871144",
+     "nom": "Alperen Sengun",
      "eq": "HOU",
-     "m": "pts",
-     "k": 18,
-     "cote": 2.21,
+     "m": "tpm",
+     "k": 1,
+     "cote": 1.9,
      "estim": false,
-     "p": 0.541,
+     "p": 0.585,
      "res": null,
-     "projection_moyenne": 19.0,
-     "minutes_projetees": 31.6,
-     "minutes_l5": 31.8,
-     "minutes_std_l5": 5.0,
-     "minutes_min_l5": 26.0,
+     "projection_moyenne": 0.99,
+     "minutes_projetees": 33.7,
+     "minutes_l5": 35.2,
+     "minutes_std_l5": 2.9,
+     "minutes_min_l5": 31.0,
      "titulaire": true,
      "adversaire": "CHI",
      "adversaire_id": "4",
@@ -5799,9 +5679,10 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [
-      "risque blowout"
+      "risque blowout",
+      "défense adverse solide"
      ],
-     "proba_modele": 0.6
+     "proba_modele": 0.63
     },
     {
      "date": "2026-12-13",
@@ -5812,11 +5693,11 @@
      "eq": "LAC",
      "m": "pts",
      "k": 8,
-     "cote": 1.7,
+     "cote": 1.67,
      "estim": false,
-     "p": 0.612,
+     "p": 0.617,
      "res": null,
-     "projection_moyenne": 9.92,
+     "projection_moyenne": 9.95,
      "minutes_projetees": 29.0,
      "minutes_l5": 28.4,
      "minutes_std_l5": 2.9,
@@ -5830,7 +5711,7 @@
      "notes_projection": [
       "défense adverse solide"
      ],
-     "proba_modele": 0.64
+     "proba_modele": 0.642
     },
     {
      "date": "2026-12-13",
@@ -5841,11 +5722,11 @@
      "eq": "NO",
      "m": "pra",
      "k": 25,
-     "cote": 1.93,
+     "cote": 1.96,
      "estim": false,
-     "p": 0.543,
+     "p": 0.539,
      "res": null,
-     "projection_moyenne": 26.95,
+     "projection_moyenne": 26.88,
      "minutes_projetees": 32.9,
      "minutes_l5": 31.4,
      "minutes_std_l5": 5.7,
@@ -5857,7 +5738,7 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.57
+     "proba_modele": 0.568
     }
    ],
    "res": null
@@ -5865,72 +5746,8 @@
   {
    "date": "2026-12-13",
    "type": "safe",
-   "cote": 1.88,
+   "cote": 1.5,
    "legs": [
-    {
-     "date": "2026-12-13",
-     "ticket": "safe",
-     "eid": "401910099",
-     "aid": "4278073",
-     "nom": "Shai Gilgeous-Alexander",
-     "eq": "OKC",
-     "m": "pra",
-     "k": 35,
-     "cote": 1.24,
-     "estim": false,
-     "p": 0.863,
-     "res": null,
-     "projection_moyenne": 47.88,
-     "minutes_projetees": 37.8,
-     "minutes_l5": 35.6,
-     "minutes_std_l5": 1.6,
-     "minutes_min_l5": 33.0,
-     "titulaire": true,
-     "adversaire": "TOR",
-     "adversaire_id": "28",
-     "statut_blessure": null,
-     "commentaire_blessure": null,
-     "absents_coequipiers": [
-      {
-       "aid": "4222252",
-       "nom": "Isaiah Hartenstein",
-       "statut": "Out",
-       "commentaire": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors."
-      }
-     ],
-     "notes_projection": [
-      "minutes boostées (absents)",
-      "coéquipier(s) absent(s)"
-     ],
-     "proba_modele": 0.914
-    },
-    {
-     "date": "2026-12-13",
-     "ticket": "safe",
-     "eid": "401910098",
-     "aid": "3064514",
-     "nom": "Julius Randle",
-     "eq": "BKN",
-     "m": "pts",
-     "k": 15,
-     "cote": 1.24,
-     "estim": false,
-     "p": 0.86,
-     "res": null,
-     "projection_moyenne": 23.51,
-     "minutes_projetees": 36.6,
-     "minutes_l5": 36.0,
-     "minutes_std_l5": 3.6,
-     "minutes_min_l5": 31.0,
-     "titulaire": true,
-     "adversaire": "BOS",
-     "adversaire_id": "2",
-     "statut_blessure": null,
-     "commentaire_blessure": null,
-     "absents_coequipiers": [],
-     "notes_projection": [],
-     "proba_modele": 0.909
-    },
     {
      "date": "2026-12-13",
      "ticket": "safe",
@@ -5942,9 +5759,9 @@
      "k": 20,
      "cote": 1.22,
      "estim": false,
-     "p": 0.852,
+     "p": 0.853,
      "res": null,
-     "projection_moyenne": 30.56,
+     "projection_moyenne": 30.65,
      "minutes_projetees": 34.0,
      "minutes_l5": 32.4,
      "minutes_std_l5": 2.9,
@@ -5966,7 +5783,44 @@
       "minutes boostées (absents)",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.891
+     "proba_modele": 0.892
+    },
+    {
+     "date": "2026-12-13",
+     "ticket": "safe",
+     "eid": "401910103",
+     "aid": "5142620",
+     "nom": "Darius Acuff Jr.",
+     "eq": "SAC",
+     "m": "pra",
+     "k": 30,
+     "cote": 1.23,
+     "estim": false,
+     "p": 0.846,
+     "res": null,
+     "projection_moyenne": 42.73,
+     "minutes_projetees": 40.1,
+     "minutes_l5": 38.0,
+     "minutes_std_l5": 2.4,
+     "minutes_min_l5": 34.0,
+     "titulaire": true,
+     "adversaire": "NO",
+     "adversaire_id": "3",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "4594327",
+       "nom": "Keegan Murray",
+       "statut": "Out",
+       "commentaire": "Murray (ankle) is listed as out for Sunday's game versus New Orleans."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.884
     }
    ],
    "res": null
