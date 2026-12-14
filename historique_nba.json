@@ -2435,7 +2435,7 @@
    "cote": 1.52,
    "estim": false,
    "p": 0.754,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 13.84,
    "minutes_projetees": 34.0,
    "minutes_l5": 32.4,
@@ -2458,7 +2458,8 @@
     "minutes boostées (absents)",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.823
+   "proba_modele": 0.823,
+   "val": 9
   },
   {
    "date": "2026-12-13",
@@ -2472,7 +2473,7 @@
    "cote": 1.48,
    "estim": false,
    "p": 0.751,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 16.41,
    "minutes_projetees": 30.9,
    "minutes_l5": 30.6,
@@ -2487,7 +2488,8 @@
    "notes_projection": [
     "risque blowout"
    ],
-   "proba_modele": 0.808
+   "proba_modele": 0.808,
+   "val": 9
   },
   {
    "date": "2026-12-13",
@@ -2501,7 +2503,7 @@
    "cote": 1.63,
    "estim": false,
    "p": 0.696,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 24.54,
    "minutes_projetees": 32.6,
    "minutes_l5": 29.8,
@@ -2524,7 +2526,8 @@
     "minutes boostées (absents)",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.757
+   "proba_modele": 0.757,
+   "val": 19
   },
   {
    "date": "2026-12-13",
@@ -2538,7 +2541,7 @@
    "cote": 1.48,
    "estim": false,
    "p": 0.727,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 19.0,
    "minutes_projetees": 31.6,
    "minutes_l5": 31.8,
@@ -2553,7 +2556,227 @@
    "notes_projection": [
     "risque blowout"
    ],
-   "proba_modele": 0.772
+   "proba_modele": 0.772,
+   "val": 31
+  },
+  {
+   "date": "2026-12-14",
+   "ticket": "solide",
+   "eid": "401910106",
+   "aid": "4277847",
+   "nom": "Wendell Carter Jr.",
+   "eq": "ORL",
+   "m": "reb",
+   "k": 8,
+   "cote": 1.76,
+   "estim": false,
+   "p": 0.696,
+   "res": null,
+   "projection_moyenne": 10.59,
+   "minutes_projetees": 34.5,
+   "minutes_l5": 32.4,
+   "minutes_std_l5": 3.8,
+   "minutes_min_l5": 27.0,
+   "titulaire": true,
+   "adversaire": "PHI",
+   "adversaire_id": "20",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "4566434",
+     "nom": "Franz Wagner",
+     "statut": "Out",
+     "commentaire": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.779
+  },
+  {
+   "date": "2026-12-14",
+   "ticket": "solide",
+   "eid": "401910106",
+   "aid": "4432165",
+   "nom": "Jalen Suggs",
+   "eq": "ORL",
+   "m": "reb",
+   "k": 5,
+   "cote": 1.88,
+   "estim": false,
+   "p": 0.651,
+   "res": null,
+   "projection_moyenne": 6.36,
+   "minutes_projetees": 29.0,
+   "minutes_l5": 26.2,
+   "minutes_std_l5": 4.1,
+   "minutes_min_l5": 21.0,
+   "titulaire": true,
+   "adversaire": "PHI",
+   "adversaire_id": "20",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "4566434",
+     "nom": "Franz Wagner",
+     "statut": "Out",
+     "commentaire": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "défense adverse faible",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.729
+  },
+  {
+   "date": "2026-12-14",
+   "ticket": "solide",
+   "eid": "401910114",
+   "aid": "4395628",
+   "nom": "Zion Williamson",
+   "eq": "NO",
+   "m": "pts",
+   "k": 18,
+   "cote": 1.37,
+   "estim": false,
+   "p": 0.804,
+   "res": null,
+   "projection_moyenne": 24.39,
+   "minutes_projetees": 35.1,
+   "minutes_l5": 35.8,
+   "minutes_std_l5": 2.5,
+   "minutes_min_l5": 32.0,
+   "titulaire": true,
+   "adversaire": "LAL",
+   "adversaire_id": "13",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [
+    "back-to-back"
+   ],
+   "proba_modele": 0.862
+  },
+  {
+   "date": "2026-12-14",
+   "ticket": "solide",
+   "eid": "401910104",
+   "aid": "3134908",
+   "nom": "Jakob Poeltl",
+   "eq": "TOR",
+   "m": "reb",
+   "k": 7,
+   "cote": 1.41,
+   "estim": false,
+   "p": 0.786,
+   "res": null,
+   "projection_moyenne": 10.0,
+   "minutes_projetees": 30.8,
+   "minutes_l5": 29.6,
+   "minutes_std_l5": 3.9,
+   "minutes_min_l5": 23.0,
+   "titulaire": true,
+   "adversaire": "CHA",
+   "adversaire_id": "30",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "4395625",
+     "nom": "RJ Barrett",
+     "statut": "Out",
+     "commentaire": "Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports."
+    },
+    {
+     "aid": "5093267",
+     "nom": "Collin Murray-Boyles",
+     "statut": "Out",
+     "commentaire": "Murray-Boyles (leg) has been ruled out for Monday's game against the Hornets, Sam Perley of the Hornets' official site reports."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "back-to-back",
+    "défense adverse solide",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.845
+  },
+  {
+   "date": "2026-12-14",
+   "ticket": "solide",
+   "eid": "401910107",
+   "aid": "5142718",
+   "nom": "AJ Dybantsa",
+   "eq": "WSH",
+   "m": "reb",
+   "k": 6,
+   "cote": 1.33,
+   "estim": false,
+   "p": 0.814,
+   "res": null,
+   "projection_moyenne": 9.14,
+   "minutes_projetees": 36.3,
+   "minutes_l5": 34.6,
+   "minutes_std_l5": 0.8,
+   "minutes_min_l5": 33.0,
+   "titulaire": true,
+   "adversaire": "BOS",
+   "adversaire_id": "2",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.867
+  },
+  {
+   "date": "2026-12-14",
+   "ticket": "solide",
+   "eid": "401910109",
+   "aid": "4395725",
+   "nom": "Tyler Herro",
+   "eq": "MIL",
+   "m": "tpm",
+   "k": 3,
+   "cote": 1.62,
+   "estim": false,
+   "p": 0.71,
+   "res": null,
+   "projection_moyenne": 4.28,
+   "minutes_projetees": 36.9,
+   "minutes_l5": 33.4,
+   "minutes_std_l5": 2.8,
+   "minutes_min_l5": 30.0,
+   "titulaire": true,
+   "adversaire": "DAL",
+   "adversaire_id": "6",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "3134907",
+     "nom": "Kyle Kuzma",
+     "statut": "Out",
+     "commentaire": "Kuzma (adductor) has been ruled out for Monday's game at Dallas."
+    },
+    {
+     "aid": "4432848",
+     "nom": "Jaime Jaquez Jr.",
+     "statut": "Out",
+     "commentaire": "Jaquez (ankle) has been ruled out for Monday's game against the Mavericks."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.776
   }
  ],
  "tickets": [
@@ -5629,7 +5852,7 @@
      "cote": 2.21,
      "estim": false,
      "p": 0.544,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 4.35,
      "minutes_projetees": 35.5,
      "minutes_l5": 33.4,
@@ -5652,7 +5875,8 @@
       "minutes boostées (absents)",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.605
+     "proba_modele": 0.605,
+     "val": 2
     },
     {
      "date": "2026-12-13",
@@ -5666,7 +5890,7 @@
      "cote": 1.9,
      "estim": false,
      "p": 0.585,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 0.99,
      "minutes_projetees": 33.7,
      "minutes_l5": 35.2,
@@ -5682,7 +5906,8 @@
       "risque blowout",
       "défense adverse solide"
      ],
-     "proba_modele": 0.63
+     "proba_modele": 0.63,
+     "val": 0
     },
     {
      "date": "2026-12-13",
@@ -5696,7 +5921,7 @@
      "cote": 1.67,
      "estim": false,
      "p": 0.617,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 9.95,
      "minutes_projetees": 29.0,
      "minutes_l5": 28.4,
@@ -5711,7 +5936,8 @@
      "notes_projection": [
       "défense adverse solide"
      ],
-     "proba_modele": 0.642
+     "proba_modele": 0.642,
+     "val": 16
     },
     {
      "date": "2026-12-13",
@@ -5725,7 +5951,7 @@
      "cote": 1.96,
      "estim": false,
      "p": 0.539,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 26.88,
      "minutes_projetees": 32.9,
      "minutes_l5": 31.4,
@@ -5738,10 +5964,11 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.568
+     "proba_modele": 0.568,
+     "val": 21
     }
    ],
-   "res": null
+   "res": "perdu"
   },
   {
    "date": "2026-12-13",
@@ -5760,7 +5987,7 @@
      "cote": 1.22,
      "estim": false,
      "p": 0.853,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 30.65,
      "minutes_projetees": 34.0,
      "minutes_l5": 32.4,
@@ -5783,7 +6010,8 @@
       "minutes boostées (absents)",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.892
+     "proba_modele": 0.892,
+     "val": 19
     },
     {
      "date": "2026-12-13",
@@ -5797,7 +6025,7 @@
      "cote": 1.23,
      "estim": false,
      "p": 0.846,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 42.73,
      "minutes_projetees": 40.1,
      "minutes_l5": 38.0,
@@ -5818,6 +6046,289 @@
      ],
      "notes_projection": [
       "minutes boostées (absents)",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.884,
+     "val": 46
+    }
+   ],
+   "res": "perdu"
+  },
+  {
+   "date": "2026-12-14",
+   "type": "fun",
+   "cote": 30.51,
+   "legs": [
+    {
+     "date": "2026-12-14",
+     "ticket": "fun",
+     "eid": "401910104",
+     "aid": "4433249",
+     "nom": "Moussa Diabate",
+     "eq": "CHA",
+     "m": "pts",
+     "k": 10,
+     "cote": 2.06,
+     "estim": false,
+     "p": 0.559,
+     "res": null,
+     "projection_moyenne": 10.88,
+     "minutes_projetees": 32.9,
+     "minutes_l5": 31.6,
+     "minutes_std_l5": 2.2,
+     "minutes_min_l5": 30.0,
+     "titulaire": true,
+     "adversaire": "TOR",
+     "adversaire_id": "28",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [],
+     "proba_modele": 0.612
+    },
+    {
+     "date": "2026-12-14",
+     "ticket": "fun",
+     "eid": "401910107",
+     "aid": "6583",
+     "nom": "Anthony Davis",
+     "eq": "WSH",
+     "m": "reb",
+     "k": 11,
+     "cote": 2.04,
+     "estim": false,
+     "p": 0.587,
+     "res": null,
+     "projection_moyenne": 12.16,
+     "minutes_projetees": 36.9,
+     "minutes_l5": 36.0,
+     "minutes_std_l5": 3.0,
+     "minutes_min_l5": 32.0,
+     "titulaire": true,
+     "adversaire": "BOS",
+     "adversaire_id": "2",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [],
+     "proba_modele": 0.651
+    },
+    {
+     "date": "2026-12-14",
+     "ticket": "fun",
+     "eid": "401910108",
+     "aid": "4278053",
+     "nom": "Davion Mitchell",
+     "eq": "MIA",
+     "m": "pts",
+     "k": 14,
+     "cote": 1.78,
+     "estim": false,
+     "p": 0.644,
+     "res": null,
+     "projection_moyenne": 16.58,
+     "minutes_projetees": 36.1,
+     "minutes_l5": 34.0,
+     "minutes_std_l5": 5.2,
+     "minutes_min_l5": 24.0,
+     "titulaire": true,
+     "adversaire": "CHI",
+     "adversaire_id": "4",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [],
+     "proba_modele": 0.703
+    },
+    {
+     "date": "2026-12-14",
+     "ticket": "fun",
+     "eid": "401910110",
+     "aid": "4903027",
+     "nom": "Cedric Coward",
+     "eq": "MEM",
+     "m": "reb",
+     "k": 8,
+     "cote": 2.06,
+     "estim": false,
+     "p": 0.582,
+     "res": null,
+     "projection_moyenne": 8.86,
+     "minutes_projetees": 31.2,
+     "minutes_l5": 30.6,
+     "minutes_std_l5": 2.2,
+     "minutes_min_l5": 28.0,
+     "titulaire": true,
+     "adversaire": "GS",
+     "adversaire_id": "9",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [],
+     "proba_modele": 0.647
+    },
+    {
+     "date": "2026-12-14",
+     "ticket": "fun",
+     "eid": "401910113",
+     "aid": "4397002",
+     "nom": "Ayo Dosunmu",
+     "eq": "MIN",
+     "m": "pts",
+     "k": 18,
+     "cote": 1.98,
+     "estim": false,
+     "p": 0.627,
+     "res": null,
+     "projection_moyenne": 23.42,
+     "minutes_projetees": 36.3,
+     "minutes_l5": 34.2,
+     "minutes_std_l5": 2.8,
+     "minutes_min_l5": 29.0,
+     "titulaire": true,
+     "adversaire": "UTAH",
+     "adversaire_id": "26",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "4432847",
+       "nom": "Terrence Shannon Jr.",
+       "statut": "Out",
+       "commentaire": "Shannon (wrist) has been ruled out for Monday's game against Utah."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "défense adverse faible",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.706
+    }
+   ],
+   "res": null
+  },
+  {
+   "date": "2026-12-14",
+   "type": "safe",
+   "cote": 1.83,
+   "legs": [
+    {
+     "date": "2026-12-14",
+     "ticket": "safe",
+     "eid": "401910106",
+     "aid": "4277847",
+     "nom": "Wendell Carter Jr.",
+     "eq": "ORL",
+     "m": "reb",
+     "k": 6,
+     "cote": 1.25,
+     "estim": false,
+     "p": 0.868,
+     "res": null,
+     "projection_moyenne": 10.59,
+     "minutes_projetees": 34.5,
+     "minutes_l5": 32.4,
+     "minutes_std_l5": 3.8,
+     "minutes_min_l5": 27.0,
+     "titulaire": true,
+     "adversaire": "PHI",
+     "adversaire_id": "20",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "4566434",
+       "nom": "Franz Wagner",
+       "statut": "Out",
+       "commentaire": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.924
+    },
+    {
+     "date": "2026-12-14",
+     "ticket": "safe",
+     "eid": "401910104",
+     "aid": "3134908",
+     "nom": "Jakob Poeltl",
+     "eq": "TOR",
+     "m": "reb",
+     "k": 6,
+     "cote": 1.22,
+     "estim": false,
+     "p": 0.856,
+     "res": null,
+     "projection_moyenne": 10.0,
+     "minutes_projetees": 30.8,
+     "minutes_l5": 29.6,
+     "minutes_std_l5": 3.9,
+     "minutes_min_l5": 23.0,
+     "titulaire": true,
+     "adversaire": "CHA",
+     "adversaire_id": "30",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "4395625",
+       "nom": "RJ Barrett",
+       "statut": "Out",
+       "commentaire": "Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports."
+      },
+      {
+       "aid": "5093267",
+       "nom": "Collin Murray-Boyles",
+       "statut": "Out",
+       "commentaire": "Murray-Boyles (leg) has been ruled out for Monday's game against the Hornets, Sam Perley of the Hornets' official site reports."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "back-to-back",
+      "défense adverse solide",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.896
+    },
+    {
+     "date": "2026-12-14",
+     "ticket": "safe",
+     "eid": "401910111",
+     "aid": "4432639",
+     "nom": "Jabari Smith Jr.",
+     "eq": "HOU",
+     "m": "pts",
+     "k": 10,
+     "cote": 1.2,
+     "estim": false,
+     "p": 0.852,
+     "res": null,
+     "projection_moyenne": 17.45,
+     "minutes_projetees": 32.9,
+     "minutes_l5": 32.0,
+     "minutes_std_l5": 4.6,
+     "minutes_min_l5": 24.0,
+     "titulaire": true,
+     "adversaire": "NY",
+     "adversaire_id": "18",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "2991230",
+       "nom": "Fred VanVleet",
+       "statut": "Out",
+       "commentaire": "VanVleet (knee) has been ruled out for Monday's game against the Knicks."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "back-to-back",
       "coéquipier(s) absent(s)"
      ],
      "proba_modele": 0.884
