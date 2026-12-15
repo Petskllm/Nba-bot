@@ -2571,7 +2571,7 @@
    "cote": 1.76,
    "estim": false,
    "p": 0.696,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 10.59,
    "minutes_projetees": 34.5,
    "minutes_l5": 32.4,
@@ -2594,7 +2594,8 @@
     "minutes boostées (absents)",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.779
+   "proba_modele": 0.779,
+   "val": 7
   },
   {
    "date": "2026-12-14",
@@ -2608,7 +2609,7 @@
    "cote": 1.88,
    "estim": false,
    "p": 0.651,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 6.36,
    "minutes_projetees": 29.0,
    "minutes_l5": 26.2,
@@ -2632,7 +2633,8 @@
     "défense adverse faible",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.729
+   "proba_modele": 0.729,
+   "val": 10
   },
   {
    "date": "2026-12-14",
@@ -2646,7 +2648,7 @@
    "cote": 1.37,
    "estim": false,
    "p": 0.804,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 24.39,
    "minutes_projetees": 35.1,
    "minutes_l5": 35.8,
@@ -2661,7 +2663,8 @@
    "notes_projection": [
     "back-to-back"
    ],
-   "proba_modele": 0.862
+   "proba_modele": 0.862,
+   "val": 24
   },
   {
    "date": "2026-12-14",
@@ -2675,7 +2678,7 @@
    "cote": 1.41,
    "estim": false,
    "p": 0.786,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 10.0,
    "minutes_projetees": 30.8,
    "minutes_l5": 29.6,
@@ -2706,7 +2709,8 @@
     "défense adverse solide",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.845
+   "proba_modele": 0.845,
+   "val": 1
   },
   {
    "date": "2026-12-14",
@@ -2720,7 +2724,7 @@
    "cote": 1.33,
    "estim": false,
    "p": 0.814,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 9.14,
    "minutes_projetees": 36.3,
    "minutes_l5": 34.6,
@@ -2733,7 +2737,8 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.867
+   "proba_modele": 0.867,
+   "val": 4
   },
   {
    "date": "2026-12-14",
@@ -2747,7 +2752,7 @@
    "cote": 1.62,
    "estim": false,
    "p": 0.71,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 4.28,
    "minutes_projetees": 36.9,
    "minutes_l5": 33.4,
@@ -2776,7 +2781,109 @@
     "minutes boostées (absents)",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.776
+   "proba_modele": 0.776,
+   "val": 2
+  },
+  {
+   "date": "2026-12-15",
+   "ticket": "solide",
+   "eid": "401910115",
+   "aid": "5104157",
+   "nom": "Victor Wembanyama",
+   "eq": "SA",
+   "m": "pra",
+   "k": 45,
+   "cote": 1.43,
+   "estim": false,
+   "p": 0.798,
+   "res": null,
+   "projection_moyenne": 61.24,
+   "minutes_projetees": 37.6,
+   "minutes_l5": 36.8,
+   "minutes_std_l5": 1.8,
+   "minutes_min_l5": 35.0,
+   "titulaire": true,
+   "adversaire": "CLE",
+   "adversaire_id": "5",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "4066259",
+     "nom": "De'Aaron Fox",
+     "statut": "Out",
+     "commentaire": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.868
+  },
+  {
+   "date": "2026-12-15",
+   "ticket": "solide",
+   "eid": "401910115",
+   "aid": "4395630",
+   "nom": "Devin Vassell",
+   "eq": "SA",
+   "m": "pts",
+   "k": 10,
+   "cote": 1.35,
+   "estim": false,
+   "p": 0.772,
+   "res": null,
+   "projection_moyenne": 15.38,
+   "minutes_projetees": 35.5,
+   "minutes_l5": 33.8,
+   "minutes_std_l5": 2.4,
+   "minutes_min_l5": 32.0,
+   "titulaire": true,
+   "adversaire": "CLE",
+   "adversaire_id": "5",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "4066259",
+     "nom": "De'Aaron Fox",
+     "statut": "Out",
+     "commentaire": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.808
+  },
+  {
+   "date": "2026-12-15",
+   "ticket": "solide",
+   "eid": "401910116",
+   "aid": "4683021",
+   "nom": "Deni Avdija",
+   "eq": "POR",
+   "m": "pra",
+   "k": 35,
+   "cote": 1.32,
+   "estim": false,
+   "p": 0.775,
+   "res": null,
+   "projection_moyenne": 43.19,
+   "minutes_projetees": 35.1,
+   "minutes_l5": 35.0,
+   "minutes_std_l5": 2.2,
+   "minutes_min_l5": 33.0,
+   "titulaire": true,
+   "adversaire": "DEN",
+   "adversaire_id": "7",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.804
   }
  ],
  "tickets": [
@@ -6071,7 +6178,7 @@
      "cote": 2.06,
      "estim": false,
      "p": 0.559,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 10.88,
      "minutes_projetees": 32.9,
      "minutes_l5": 31.6,
@@ -6084,7 +6191,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.612
+     "proba_modele": 0.612,
+     "val": 10
     },
     {
      "date": "2026-12-14",
@@ -6098,7 +6206,7 @@
      "cote": 2.04,
      "estim": false,
      "p": 0.587,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 12.16,
      "minutes_projetees": 36.9,
      "minutes_l5": 36.0,
@@ -6111,7 +6219,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.651
+     "proba_modele": 0.651,
+     "val": 13
     },
     {
      "date": "2026-12-14",
@@ -6125,7 +6234,7 @@
      "cote": 1.78,
      "estim": false,
      "p": 0.644,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 16.58,
      "minutes_projetees": 36.1,
      "minutes_l5": 34.0,
@@ -6138,7 +6247,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.703
+     "proba_modele": 0.703,
+     "val": 10
     },
     {
      "date": "2026-12-14",
@@ -6152,7 +6262,7 @@
      "cote": 2.06,
      "estim": false,
      "p": 0.582,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 8.86,
      "minutes_projetees": 31.2,
      "minutes_l5": 30.6,
@@ -6165,7 +6275,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.647
+     "proba_modele": 0.647,
+     "val": 6
     },
     {
      "date": "2026-12-14",
@@ -6179,7 +6290,7 @@
      "cote": 1.98,
      "estim": false,
      "p": 0.627,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 23.42,
      "minutes_projetees": 36.3,
      "minutes_l5": 34.2,
@@ -6203,10 +6314,11 @@
       "défense adverse faible",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.706
+     "proba_modele": 0.706,
+     "val": 18
     }
    ],
-   "res": null
+   "res": "perdu"
   },
   {
    "date": "2026-12-14",
@@ -6225,7 +6337,7 @@
      "cote": 1.25,
      "estim": false,
      "p": 0.868,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 10.59,
      "minutes_projetees": 34.5,
      "minutes_l5": 32.4,
@@ -6248,7 +6360,8 @@
       "minutes boostées (absents)",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.924
+     "proba_modele": 0.924,
+     "val": 7
     },
     {
      "date": "2026-12-14",
@@ -6262,7 +6375,7 @@
      "cote": 1.22,
      "estim": false,
      "p": 0.856,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 10.0,
      "minutes_projetees": 30.8,
      "minutes_l5": 29.6,
@@ -6293,7 +6406,8 @@
       "défense adverse solide",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.896
+     "proba_modele": 0.896,
+     "val": 1
     },
     {
      "date": "2026-12-14",
@@ -6307,7 +6421,7 @@
      "cote": 1.2,
      "estim": false,
      "p": 0.852,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 17.45,
      "minutes_projetees": 32.9,
      "minutes_l5": 32.0,
@@ -6331,7 +6445,82 @@
       "back-to-back",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.884
+     "proba_modele": 0.884,
+     "val": 17
+    }
+   ],
+   "res": "perdu"
+  },
+  {
+   "date": "2026-12-15",
+   "type": "safe",
+   "cote": 1.5,
+   "legs": [
+    {
+     "date": "2026-12-15",
+     "ticket": "safe",
+     "eid": "401910115",
+     "aid": "5104157",
+     "nom": "Victor Wembanyama",
+     "eq": "SA",
+     "m": "pts",
+     "k": 25,
+     "cote": 1.21,
+     "estim": false,
+     "p": 0.883,
+     "res": null,
+     "projection_moyenne": 43.59,
+     "minutes_projetees": 37.6,
+     "minutes_l5": 36.8,
+     "minutes_std_l5": 1.8,
+     "minutes_min_l5": 35.0,
+     "titulaire": true,
+     "adversaire": "CLE",
+     "adversaire_id": "5",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "4066259",
+       "nom": "De'Aaron Fox",
+       "statut": "Out",
+       "commentaire": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.934
+    },
+    {
+     "date": "2026-12-15",
+     "ticket": "safe",
+     "eid": "401910116",
+     "aid": "4683021",
+     "nom": "Deni Avdija",
+     "eq": "POR",
+     "m": "pts",
+     "k": 20,
+     "cote": 1.24,
+     "estim": false,
+     "p": 0.826,
+     "res": null,
+     "projection_moyenne": 27.11,
+     "minutes_projetees": 35.1,
+     "minutes_l5": 35.0,
+     "minutes_std_l5": 2.2,
+     "minutes_min_l5": 33.0,
+     "titulaire": true,
+     "adversaire": "DEN",
+     "adversaire_id": "7",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "défense adverse faible"
+     ],
+     "proba_modele": 0.857
     }
    ],
    "res": null
