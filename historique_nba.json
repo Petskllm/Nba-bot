@@ -2900,7 +2900,7 @@
    "cote": 1.38,
    "estim": false,
    "p": 0.815,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 24.4,
    "minutes_projetees": 36.1,
    "minutes_l5": 35.0,
@@ -2913,7 +2913,8 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.883
+   "proba_modele": 0.883,
+   "val": 28
   },
   {
    "date": "2026-12-16",
@@ -2927,7 +2928,7 @@
    "cote": 1.32,
    "estim": false,
    "p": 0.836,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 26.25,
    "minutes_projetees": 36.3,
    "minutes_l5": 35.4,
@@ -2940,7 +2941,8 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.898
+   "proba_modele": 0.898,
+   "val": 28
   },
   {
    "date": "2026-12-16",
@@ -2954,7 +2956,7 @@
    "cote": 1.64,
    "estim": false,
    "p": 0.72,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 25.92,
    "minutes_projetees": 38.3,
    "minutes_l5": 36.4,
@@ -2977,7 +2979,8 @@
     "minutes boostées (absents)",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.795
+   "proba_modele": 0.795,
+   "val": 17
   },
   {
    "date": "2026-12-16",
@@ -2991,7 +2994,7 @@
    "cote": 1.54,
    "estim": false,
    "p": 0.75,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 9.23,
    "minutes_projetees": 34.7,
    "minutes_l5": 32.4,
@@ -3014,7 +3017,8 @@
     "minutes boostées (absents)",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.822
+   "proba_modele": 0.822,
+   "val": 5
   },
   {
    "date": "2026-12-16",
@@ -3028,7 +3032,7 @@
    "cote": 1.37,
    "estim": false,
    "p": 0.809,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 10.58,
    "minutes_projetees": 33.1,
    "minutes_l5": 30.0,
@@ -3051,7 +3055,8 @@
     "minutes boostées (absents)",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.87
+   "proba_modele": 0.87,
+   "val": 8
   },
   {
    "date": "2026-12-16",
@@ -3065,7 +3070,7 @@
    "cote": 1.36,
    "estim": false,
    "p": 0.802,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 3.48,
    "minutes_projetees": 33.6,
    "minutes_l5": 32.4,
@@ -3095,7 +3100,170 @@
     "risque blowout",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.857
+   "proba_modele": 0.857,
+   "val": 3
+  },
+  {
+   "date": "2026-12-17",
+   "ticket": "solide",
+   "eid": "401910131",
+   "aid": "5041939",
+   "nom": "Cooper Flagg",
+   "eq": "DAL",
+   "m": "pts",
+   "k": 25,
+   "cote": 1.56,
+   "estim": false,
+   "p": 0.737,
+   "res": null,
+   "projection_moyenne": 34.11,
+   "minutes_projetees": 40.1,
+   "minutes_l5": 39.4,
+   "minutes_std_l5": 1.6,
+   "minutes_min_l5": 37.0,
+   "titulaire": true,
+   "adversaire": "PHI",
+   "adversaire_id": "20",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "4278078",
+     "nom": "P.J. Washington",
+     "statut": "Out",
+     "commentaire": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports."
+    },
+    {
+     "aid": "6442",
+     "nom": "Kyrie Irving",
+     "statut": "Out",
+     "commentaire": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "back-to-back",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.805
+  },
+  {
+   "date": "2026-12-17",
+   "ticket": "solide",
+   "eid": "401910131",
+   "aid": "5124612",
+   "nom": "VJ Edgecombe",
+   "eq": "PHI",
+   "m": "ast",
+   "k": 4,
+   "cote": 1.55,
+   "estim": false,
+   "p": 0.735,
+   "res": null,
+   "projection_moyenne": 5.59,
+   "minutes_projetees": 35.3,
+   "minutes_l5": 34.0,
+   "minutes_std_l5": 2.8,
+   "minutes_min_l5": 30.0,
+   "titulaire": true,
+   "adversaire": "DAL",
+   "adversaire_id": "6",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.8
+  },
+  {
+   "date": "2026-12-17",
+   "ticket": "solide",
+   "eid": "401910132",
+   "aid": "4869342",
+   "nom": "Dyson Daniels",
+   "eq": "ATL",
+   "m": "reb",
+   "k": 8,
+   "cote": 1.51,
+   "estim": false,
+   "p": 0.715,
+   "res": null,
+   "projection_moyenne": 11.06,
+   "minutes_projetees": 35.7,
+   "minutes_l5": 33.4,
+   "minutes_std_l5": 4.2,
+   "minutes_min_l5": 27.0,
+   "titulaire": true,
+   "adversaire": "DEN",
+   "adversaire_id": "7",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "4701230",
+     "nom": "Jalen Johnson",
+     "statut": "Out",
+     "commentaire": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.761
+  },
+  {
+   "date": "2026-12-17",
+   "ticket": "solide",
+   "eid": "401910130",
+   "aid": "4683021",
+   "nom": "Deni Avdija",
+   "eq": "POR",
+   "m": "pra",
+   "k": 35,
+   "cote": 1.37,
+   "estim": false,
+   "p": 0.749,
+   "res": null,
+   "projection_moyenne": 41.92,
+   "minutes_projetees": 35.4,
+   "minutes_l5": 35.4,
+   "minutes_std_l5": 2.3,
+   "minutes_min_l5": 33.0,
+   "titulaire": true,
+   "adversaire": "IND",
+   "adversaire_id": "11",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.778
+  },
+  {
+   "date": "2026-12-17",
+   "ticket": "solide",
+   "eid": "401910130",
+   "aid": "4431736",
+   "nom": "Toumani Camara",
+   "eq": "POR",
+   "m": "reb",
+   "k": 4,
+   "cote": 1.39,
+   "estim": false,
+   "p": 0.737,
+   "res": null,
+   "projection_moyenne": 5.12,
+   "minutes_projetees": 35.1,
+   "minutes_l5": 35.0,
+   "minutes_std_l5": 1.9,
+   "minutes_min_l5": 32.0,
+   "titulaire": true,
+   "adversaire": "IND",
+   "adversaire_id": "11",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.765
   }
  ],
  "tickets": [
@@ -6757,7 +6925,7 @@
      "cote": 2.38,
      "estim": false,
      "p": 0.515,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 2.99,
      "minutes_projetees": 32.5,
      "minutes_l5": 32.6,
@@ -6770,7 +6938,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.576
+     "proba_modele": 0.576,
+     "val": 2
     },
     {
      "date": "2026-12-16",
@@ -6784,7 +6953,7 @@
      "cote": 2.07,
      "estim": false,
      "p": 0.565,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 37.43,
      "minutes_projetees": 34.9,
      "minutes_l5": 35.0,
@@ -6799,7 +6968,8 @@
      "notes_projection": [
       "risque blowout"
      ],
-     "proba_modele": 0.622
+     "proba_modele": 0.622,
+     "val": 53
     },
     {
      "date": "2026-12-16",
@@ -6813,7 +6983,7 @@
      "cote": 1.8,
      "estim": false,
      "p": 0.672,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 25.92,
      "minutes_projetees": 38.3,
      "minutes_l5": 36.4,
@@ -6836,7 +7006,8 @@
       "minutes boostées (absents)",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.75
+     "proba_modele": 0.75,
+     "val": 17
     },
     {
      "date": "2026-12-16",
@@ -6850,7 +7021,7 @@
      "cote": 1.85,
      "estim": false,
      "p": 0.629,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 24.65,
      "minutes_projetees": 35.1,
      "minutes_l5": 35.6,
@@ -6863,7 +7034,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.691
+     "proba_modele": 0.691,
+     "val": 9
     },
     {
      "date": "2026-12-16",
@@ -6877,7 +7049,7 @@
      "cote": 1.86,
      "estim": false,
      "p": 0.63,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 9.43,
      "minutes_projetees": 32.1,
      "minutes_l5": 32.0,
@@ -6892,10 +7064,11 @@
      "notes_projection": [
       "défense adverse faible"
      ],
-     "proba_modele": 0.694
+     "proba_modele": 0.694,
+     "val": 10
     }
    ],
-   "res": null
+   "res": "perdu"
   },
   {
    "date": "2026-12-16",
@@ -6914,7 +7087,7 @@
      "cote": 1.2,
      "estim": false,
      "p": 0.879,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 10.58,
      "minutes_projetees": 33.1,
      "minutes_l5": 30.0,
@@ -6937,7 +7110,8 @@
       "minutes boostées (absents)",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.924
+     "proba_modele": 0.924,
+     "val": 8
     },
     {
      "date": "2026-12-16",
@@ -6951,7 +7125,7 @@
      "cote": 1.2,
      "estim": false,
      "p": 0.854,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 21.08,
      "minutes_projetees": 33.6,
      "minutes_l5": 32.2,
@@ -6974,7 +7148,8 @@
       "minutes boostées (absents)",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.886
+     "proba_modele": 0.886,
+     "val": 28
     },
     {
      "date": "2026-12-16",
@@ -6988,7 +7163,7 @@
      "cote": 1.21,
      "estim": false,
      "p": 0.852,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 29.88,
      "minutes_projetees": 36.6,
      "minutes_l5": 34.6,
@@ -7011,7 +7186,210 @@
       "minutes boostées (absents)",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.887
+     "proba_modele": 0.887,
+     "val": 34
+    }
+   ],
+   "res": "gagne",
+   "cote_reelle": 1.74
+  },
+  {
+   "date": "2026-12-17",
+   "type": "fun",
+   "cote": 9.04,
+   "legs": [
+    {
+     "date": "2026-12-17",
+     "ticket": "fun",
+     "eid": "401910131",
+     "aid": "4278049",
+     "nom": "Daniel Gafford",
+     "eq": "DAL",
+     "m": "ast",
+     "k": 3,
+     "cote": 2.57,
+     "estim": false,
+     "p": 0.503,
+     "res": null,
+     "projection_moyenne": 3.01,
+     "minutes_projetees": 30.4,
+     "minutes_l5": 31.2,
+     "minutes_std_l5": 1.6,
+     "minutes_min_l5": 29.0,
+     "titulaire": true,
+     "adversaire": "PHI",
+     "adversaire_id": "20",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "4278078",
+       "nom": "P.J. Washington",
+       "statut": "Out",
+       "commentaire": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports."
+      },
+      {
+       "aid": "6442",
+       "nom": "Kyrie Irving",
+       "statut": "Out",
+       "commentaire": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "back-to-back",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.574
+    },
+    {
+     "date": "2026-12-17",
+     "ticket": "fun",
+     "eid": "401910130",
+     "aid": "3149673",
+     "nom": "Pascal Siakam",
+     "eq": "IND",
+     "m": "tpm",
+     "k": 2,
+     "cote": 1.75,
+     "estim": false,
+     "p": 0.6,
+     "res": null,
+     "projection_moyenne": 2.13,
+     "minutes_projetees": 30.3,
+     "minutes_l5": 27.8,
+     "minutes_std_l5": 3.5,
+     "minutes_min_l5": 23.0,
+     "titulaire": true,
+     "adversaire": "POR",
+     "adversaire_id": "22",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "4396993",
+       "nom": "Tyrese Haliburton",
+       "statut": "Out",
+       "commentaire": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "back-to-back",
+      "défense adverse solide",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.63
+    },
+    {
+     "date": "2026-12-17",
+     "ticket": "fun",
+     "eid": "401910132",
+     "aid": "4431767",
+     "nom": "Christian Braun",
+     "eq": "DEN",
+     "m": "ast",
+     "k": 3,
+     "cote": 2.01,
+     "estim": false,
+     "p": 0.565,
+     "res": null,
+     "projection_moyenne": 3.24,
+     "minutes_projetees": 34.4,
+     "minutes_l5": 31.8,
+     "minutes_std_l5": 2.0,
+     "minutes_min_l5": 29.0,
+     "titulaire": true,
+     "adversaire": "ATL",
+     "adversaire_id": "1",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "3064290",
+       "nom": "Aaron Gordon",
+       "statut": "Out",
+       "commentaire": "The Nuggets are trading Gordon to the Los Angeles Clippers for Rui Hachimura, Derrick Jones and Kris Dunn, Shams Charania of ESPN reports."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.614
+    }
+   ],
+   "res": null
+  },
+  {
+   "date": "2026-12-17",
+   "type": "safe",
+   "cote": 1.46,
+   "legs": [
+    {
+     "date": "2026-12-17",
+     "ticket": "safe",
+     "eid": "401910131",
+     "aid": "5124612",
+     "nom": "VJ Edgecombe",
+     "eq": "PHI",
+     "m": "ast",
+     "k": 3,
+     "cote": 1.22,
+     "estim": false,
+     "p": 0.857,
+     "res": null,
+     "projection_moyenne": 5.59,
+     "minutes_projetees": 35.3,
+     "minutes_l5": 34.0,
+     "minutes_std_l5": 2.8,
+     "minutes_min_l5": 30.0,
+     "titulaire": true,
+     "adversaire": "DAL",
+     "adversaire_id": "6",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [],
+     "proba_modele": 0.899
+    },
+    {
+     "date": "2026-12-17",
+     "ticket": "safe",
+     "eid": "401910132",
+     "aid": "4431680",
+     "nom": "Onyeka Okongwu",
+     "eq": "ATL",
+     "m": "pts",
+     "k": 10,
+     "cote": 1.2,
+     "estim": false,
+     "p": 0.824,
+     "res": null,
+     "projection_moyenne": 17.04,
+     "minutes_projetees": 32.4,
+     "minutes_l5": 29.8,
+     "minutes_std_l5": 4.1,
+     "minutes_min_l5": 25.0,
+     "titulaire": true,
+     "adversaire": "DEN",
+     "adversaire_id": "7",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "4701230",
+       "nom": "Jalen Johnson",
+       "statut": "Out",
+       "commentaire": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "défense adverse faible",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.841
     }
    ],
    "res": null
