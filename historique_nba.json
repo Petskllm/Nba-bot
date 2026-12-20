@@ -3282,7 +3282,7 @@
    "cote": 1.47,
    "estim": false,
    "p": 0.766,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 11.94,
    "minutes_projetees": 40.2,
    "minutes_l5": 39.2,
@@ -3306,7 +3306,8 @@
     "défense adverse faible",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.83
+   "proba_modele": 0.83,
+   "val": 8
   },
   {
    "date": "2026-12-19",
@@ -3320,7 +3321,7 @@
    "cote": 1.36,
    "estim": false,
    "p": 0.805,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 14.02,
    "minutes_projetees": 34.3,
    "minutes_l5": 33.2,
@@ -3344,7 +3345,8 @@
     "back-to-back",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.862
+   "proba_modele": 0.862,
+   "val": 13
   },
   {
    "date": "2026-12-19",
@@ -3358,7 +3360,7 @@
    "cote": 1.32,
    "estim": false,
    "p": 0.792,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 25.83,
    "minutes_projetees": 35.9,
    "minutes_l5": 36.0,
@@ -3371,7 +3373,8 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.831
+   "proba_modele": 0.831,
+   "val": 16
   },
   {
    "date": "2026-12-19",
@@ -3385,7 +3388,7 @@
    "cote": 1.65,
    "estim": false,
    "p": 0.672,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 3.78,
    "minutes_projetees": 30.3,
    "minutes_l5": 30.2,
@@ -3401,7 +3404,8 @@
     "back-to-back",
     "défense adverse faible"
    ],
-   "proba_modele": 0.722
+   "proba_modele": 0.722,
+   "val": 3
   },
   {
    "date": "2026-12-19",
@@ -3415,7 +3419,7 @@
    "cote": 1.3,
    "estim": false,
    "p": 0.787,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 22.38,
    "minutes_projetees": 34.4,
    "minutes_l5": 31.6,
@@ -3438,7 +3442,8 @@
     "minutes boostées (absents)",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.816
+   "proba_modele": 0.816,
+   "val": 18
   },
   {
    "date": "2026-12-19",
@@ -3452,7 +3457,7 @@
    "cote": 1.54,
    "estim": false,
    "p": 0.663,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 9.75,
    "minutes_projetees": 35.7,
    "minutes_l5": 33.2,
@@ -3475,7 +3480,216 @@
     "minutes boostées (absents)",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.686
+   "proba_modele": 0.686,
+   "val": 9
+  },
+  {
+   "date": "2026-12-20",
+   "ticket": "solide",
+   "eid": "401910155",
+   "aid": "5104157",
+   "nom": "Victor Wembanyama",
+   "eq": "SA",
+   "m": "pra",
+   "k": 45,
+   "cote": 1.67,
+   "estim": false,
+   "p": 0.712,
+   "res": null,
+   "projection_moyenne": 55.82,
+   "minutes_projetees": 34.5,
+   "minutes_l5": 34.0,
+   "minutes_std_l5": 4.6,
+   "minutes_min_l5": 27.0,
+   "titulaire": true,
+   "adversaire": "NO",
+   "adversaire_id": "3",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "6440",
+     "nom": "Tobias Harris",
+     "statut": "Out",
+     "commentaire": "Harris (calf) has been ruled out for Sunday's game against the Pelicans, Carolina Teague reports."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "risque blowout",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.789
+  },
+  {
+   "date": "2026-12-20",
+   "ticket": "solide",
+   "eid": "401910155",
+   "aid": "4845367",
+   "nom": "Stephon Castle",
+   "eq": "SA",
+   "m": "pts",
+   "k": 15,
+   "cote": 1.48,
+   "estim": false,
+   "p": 0.774,
+   "res": null,
+   "projection_moyenne": 22.36,
+   "minutes_projetees": 35.1,
+   "minutes_l5": 35.2,
+   "minutes_std_l5": 3.9,
+   "minutes_min_l5": 28.0,
+   "titulaire": true,
+   "adversaire": "NO",
+   "adversaire_id": "3",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "6440",
+     "nom": "Tobias Harris",
+     "statut": "Out",
+     "commentaire": "Harris (calf) has been ruled out for Sunday's game against the Pelicans, Carolina Teague reports."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "risque blowout",
+    "défense adverse faible",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.845
+  },
+  {
+   "date": "2026-12-20",
+   "ticket": "solide",
+   "eid": "401910152",
+   "aid": "3908809",
+   "nom": "Donovan Mitchell",
+   "eq": "CLE",
+   "m": "pra",
+   "k": 30,
+   "cote": 1.31,
+   "estim": false,
+   "p": 0.816,
+   "res": null,
+   "projection_moyenne": 40.82,
+   "minutes_projetees": 35.7,
+   "minutes_l5": 34.2,
+   "minutes_std_l5": 2.8,
+   "minutes_min_l5": 29.0,
+   "titulaire": true,
+   "adversaire": "UTAH",
+   "adversaire_id": "26",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.864
+  },
+  {
+   "date": "2026-12-20",
+   "ticket": "solide",
+   "eid": "401910157",
+   "aid": "4709138",
+   "nom": "Brandin Podziemski",
+   "eq": "GS",
+   "m": "tpm",
+   "k": 2,
+   "cote": 1.34,
+   "estim": false,
+   "p": 0.78,
+   "res": null,
+   "projection_moyenne": 3.23,
+   "minutes_projetees": 36.1,
+   "minutes_l5": 33.6,
+   "minutes_std_l5": 2.9,
+   "minutes_min_l5": 30.0,
+   "titulaire": true,
+   "adversaire": "MIL",
+   "adversaire_id": "15",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "6589",
+     "nom": "Draymond Green",
+     "statut": "Out",
+     "commentaire": "Green (abdomen) has been ruled out for Sunday's game against the Bucks."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "défense adverse faible",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.818
+  },
+  {
+   "date": "2026-12-20",
+   "ticket": "solide",
+   "eid": "401910157",
+   "aid": "5175737",
+   "nom": "Yaxel Lendeborg",
+   "eq": "GS",
+   "m": "reb",
+   "k": 7,
+   "cote": 1.6,
+   "estim": false,
+   "p": 0.687,
+   "res": null,
+   "projection_moyenne": 8.67,
+   "minutes_projetees": 34.2,
+   "minutes_l5": 32.0,
+   "minutes_std_l5": 2.7,
+   "minutes_min_l5": 29.0,
+   "titulaire": true,
+   "adversaire": "MIL",
+   "adversaire_id": "15",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "6589",
+     "nom": "Draymond Green",
+     "statut": "Out",
+     "commentaire": "Green (abdomen) has been ruled out for Sunday's game against the Bucks."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.736
+  },
+  {
+   "date": "2026-12-20",
+   "ticket": "solide",
+   "eid": "401910153",
+   "aid": "3032977",
+   "nom": "Giannis Antetokounmpo",
+   "eq": "MIA",
+   "m": "pra",
+   "k": 40,
+   "cote": 1.38,
+   "estim": false,
+   "p": 0.754,
+   "res": null,
+   "projection_moyenne": 47.4,
+   "minutes_projetees": 31.1,
+   "minutes_l5": 31.8,
+   "minutes_std_l5": 2.5,
+   "minutes_min_l5": 27.0,
+   "titulaire": true,
+   "adversaire": "SAC",
+   "adversaire_id": "23",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [
+    "risque blowout"
+   ],
+   "proba_modele": 0.789
   }
  ],
  "tickets": [
@@ -7629,7 +7843,7 @@
      "cote": 1.92,
      "estim": false,
      "p": 0.548,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 8.17,
      "minutes_projetees": 33.9,
      "minutes_l5": 33.8,
@@ -7644,7 +7858,8 @@
      "notes_projection": [
       "back-to-back"
      ],
-     "proba_modele": 0.576
+     "proba_modele": 0.576,
+     "val": 8
     },
     {
      "date": "2026-12-19",
@@ -7658,7 +7873,7 @@
      "cote": 1.9,
      "estim": false,
      "p": 0.522,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 3.66,
      "minutes_projetees": 33.8,
      "minutes_l5": 33.2,
@@ -7674,7 +7889,8 @@
       "back-to-back",
       "défense adverse solide"
      ],
-     "proba_modele": 0.534
+     "proba_modele": 0.534,
+     "val": 5
     },
     {
      "date": "2026-12-19",
@@ -7688,7 +7904,7 @@
      "cote": 1.95,
      "estim": false,
      "p": 0.541,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 8.63,
      "minutes_projetees": 30.6,
      "minutes_l5": 29.4,
@@ -7712,7 +7928,8 @@
       "back-to-back",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.57
+     "proba_modele": 0.57,
+     "val": 4
     },
     {
      "date": "2026-12-19",
@@ -7726,7 +7943,7 @@
      "cote": 2.15,
      "estim": false,
      "p": 0.558,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 3.28,
      "minutes_projetees": 34.4,
      "minutes_l5": 31.6,
@@ -7749,10 +7966,11 @@
       "minutes boostées (absents)",
       "défense adverse faible"
      ],
-     "proba_modele": 0.619
+     "proba_modele": 0.619,
+     "val": 4
     }
    ],
-   "res": null
+   "res": "perdu"
   },
   {
    "date": "2026-12-19",
@@ -7771,7 +7989,7 @@
      "cote": 1.22,
      "estim": false,
      "p": 0.856,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 14.02,
      "minutes_projetees": 34.3,
      "minutes_l5": 33.2,
@@ -7795,7 +8013,8 @@
       "back-to-back",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.897
+     "proba_modele": 0.897,
+     "val": 13
     },
     {
      "date": "2026-12-19",
@@ -7809,7 +8028,7 @@
      "cote": 1.2,
      "estim": false,
      "p": 0.852,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 25.83,
      "minutes_projetees": 35.9,
      "minutes_l5": 36.0,
@@ -7822,7 +8041,319 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.883
+     "proba_modele": 0.883,
+     "val": 16
+    }
+   ],
+   "res": "perdu"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "fun",
+   "cote": 31.87,
+   "legs": [
+    {
+     "date": "2026-12-20",
+     "ticket": "fun",
+     "eid": "401910152",
+     "aid": "4066336",
+     "nom": "Lauri Markkanen",
+     "eq": "UTAH",
+     "m": "tpm",
+     "k": 3,
+     "cote": 1.71,
+     "estim": false,
+     "p": 0.617,
+     "res": null,
+     "projection_moyenne": 3.58,
+     "minutes_projetees": 29.5,
+     "minutes_l5": 28.0,
+     "minutes_std_l5": 4.0,
+     "minutes_min_l5": 23.0,
+     "titulaire": true,
+     "adversaire": "CLE",
+     "adversaire_id": "5",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [],
+     "proba_modele": 0.649
+    },
+    {
+     "date": "2026-12-20",
+     "ticket": "fun",
+     "eid": "401910153",
+     "aid": "4066261",
+     "nom": "Bam Adebayo",
+     "eq": "MIA",
+     "m": "pra",
+     "k": 30,
+     "cote": 1.71,
+     "estim": false,
+     "p": 0.603,
+     "res": null,
+     "projection_moyenne": 33.53,
+     "minutes_projetees": 32.2,
+     "minutes_l5": 32.6,
+     "minutes_std_l5": 5.3,
+     "minutes_min_l5": 23.0,
+     "titulaire": true,
+     "adversaire": "SAC",
+     "adversaire_id": "23",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "risque blowout"
+     ],
+     "proba_modele": 0.628
+    },
+    {
+     "date": "2026-12-20",
+     "ticket": "fun",
+     "eid": "401910155",
+     "aid": "4395630",
+     "nom": "Devin Vassell",
+     "eq": "SA",
+     "m": "pts",
+     "k": 12,
+     "cote": 1.78,
+     "estim": false,
+     "p": 0.656,
+     "res": null,
+     "projection_moyenne": 15.27,
+     "minutes_projetees": 33.7,
+     "minutes_l5": 33.6,
+     "minutes_std_l5": 3.8,
+     "minutes_min_l5": 27.0,
+     "titulaire": true,
+     "adversaire": "NO",
+     "adversaire_id": "3",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "6440",
+       "nom": "Tobias Harris",
+       "statut": "Out",
+       "commentaire": "Harris (calf) has been ruled out for Sunday's game against the Pelicans, Carolina Teague reports."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "risque blowout",
+      "défense adverse faible",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.72
+    },
+    {
+     "date": "2026-12-20",
+     "ticket": "fun",
+     "eid": "401910157",
+     "aid": "5175737",
+     "nom": "Yaxel Lendeborg",
+     "eq": "GS",
+     "m": "reb",
+     "k": 8,
+     "cote": 2.05,
+     "estim": false,
+     "p": 0.559,
+     "res": null,
+     "projection_moyenne": 8.67,
+     "minutes_projetees": 34.2,
+     "minutes_l5": 32.0,
+     "minutes_std_l5": 2.7,
+     "minutes_min_l5": 29.0,
+     "titulaire": true,
+     "adversaire": "MIL",
+     "adversaire_id": "15",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "6589",
+       "nom": "Draymond Green",
+       "statut": "Out",
+       "commentaire": "Green (abdomen) has been ruled out for Sunday's game against the Bucks."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.611
+    },
+    {
+     "date": "2026-12-20",
+     "ticket": "fun",
+     "eid": "401910156",
+     "aid": "4684742",
+     "nom": "Ausar Thompson",
+     "eq": "DET",
+     "m": "pts",
+     "k": 11,
+     "cote": 1.81,
+     "estim": false,
+     "p": 0.543,
+     "res": null,
+     "projection_moyenne": 10.77,
+     "minutes_projetees": 30.2,
+     "minutes_l5": 30.0,
+     "minutes_std_l5": 1.4,
+     "minutes_min_l5": 28.0,
+     "titulaire": true,
+     "adversaire": "BOS",
+     "adversaire_id": "2",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "risque blowout",
+      "défense adverse solide"
+     ],
+     "proba_modele": 0.552
+    },
+    {
+     "date": "2026-12-20",
+     "ticket": "fun",
+     "eid": "401910158",
+     "aid": "4396909",
+     "nom": "Aaron Nesmith",
+     "eq": "IND",
+     "m": "pra",
+     "k": 20,
+     "cote": 1.65,
+     "estim": false,
+     "p": 0.622,
+     "res": null,
+     "projection_moyenne": 23.7,
+     "minutes_projetees": 32.4,
+     "minutes_l5": 30.6,
+     "minutes_std_l5": 4.0,
+     "minutes_min_l5": 23.0,
+     "titulaire": true,
+     "adversaire": "LAC",
+     "adversaire_id": "12",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "4396993",
+       "nom": "Tyrese Haliburton",
+       "statut": "Out",
+       "commentaire": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.645
+    }
+   ],
+   "res": null
+  },
+  {
+   "date": "2026-12-20",
+   "type": "safe",
+   "cote": 1.79,
+   "legs": [
+    {
+     "date": "2026-12-20",
+     "ticket": "safe",
+     "eid": "401910157",
+     "aid": "4709138",
+     "nom": "Brandin Podziemski",
+     "eq": "GS",
+     "m": "pra",
+     "k": 20,
+     "cote": 1.2,
+     "estim": false,
+     "p": 0.857,
+     "res": null,
+     "projection_moyenne": 30.12,
+     "minutes_projetees": 36.1,
+     "minutes_l5": 33.6,
+     "minutes_std_l5": 2.9,
+     "minutes_min_l5": 30.0,
+     "titulaire": true,
+     "adversaire": "MIL",
+     "adversaire_id": "15",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "6589",
+       "nom": "Draymond Green",
+       "statut": "Out",
+       "commentaire": "Green (abdomen) has been ruled out for Sunday's game against the Bucks."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.892
+    },
+    {
+     "date": "2026-12-20",
+     "ticket": "safe",
+     "eid": "401910152",
+     "aid": "3908809",
+     "nom": "Donovan Mitchell",
+     "eq": "CLE",
+     "m": "pts",
+     "k": 20,
+     "cote": 1.23,
+     "estim": false,
+     "p": 0.853,
+     "res": null,
+     "projection_moyenne": 30.35,
+     "minutes_projetees": 35.7,
+     "minutes_l5": 34.2,
+     "minutes_std_l5": 2.8,
+     "minutes_min_l5": 29.0,
+     "titulaire": true,
+     "adversaire": "UTAH",
+     "adversaire_id": "26",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "défense adverse faible"
+     ],
+     "proba_modele": 0.895
+    },
+    {
+     "date": "2026-12-20",
+     "ticket": "safe",
+     "eid": "401910155",
+     "aid": "4278104",
+     "nom": "Michael Porter Jr.",
+     "eq": "NO",
+     "m": "pts",
+     "k": 12,
+     "cote": 1.21,
+     "estim": false,
+     "p": 0.845,
+     "res": null,
+     "projection_moyenne": 18.96,
+     "minutes_projetees": 34.2,
+     "minutes_l5": 34.2,
+     "minutes_std_l5": 4.1,
+     "minutes_min_l5": 31.0,
+     "titulaire": true,
+     "adversaire": "SA",
+     "adversaire_id": "24",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "risque blowout",
+      "défense adverse solide"
+     ],
+     "proba_modele": 0.876
     }
    ],
    "res": null
