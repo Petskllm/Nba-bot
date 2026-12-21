@@ -3495,7 +3495,7 @@
    "cote": 1.67,
    "estim": false,
    "p": 0.712,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 55.82,
    "minutes_projetees": 34.5,
    "minutes_l5": 34.0,
@@ -3519,7 +3519,8 @@
     "risque blowout",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.789
+   "proba_modele": 0.789,
+   "val": 40
   },
   {
    "date": "2026-12-20",
@@ -3533,7 +3534,7 @@
    "cote": 1.48,
    "estim": false,
    "p": 0.774,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 22.36,
    "minutes_projetees": 35.1,
    "minutes_l5": 35.2,
@@ -3558,7 +3559,8 @@
     "défense adverse faible",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.845
+   "proba_modele": 0.845,
+   "val": 16
   },
   {
    "date": "2026-12-20",
@@ -3572,7 +3574,7 @@
    "cote": 1.31,
    "estim": false,
    "p": 0.816,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 40.82,
    "minutes_projetees": 35.7,
    "minutes_l5": 34.2,
@@ -3585,7 +3587,8 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.864
+   "proba_modele": 0.864,
+   "val": 34
   },
   {
    "date": "2026-12-20",
@@ -3599,7 +3602,7 @@
    "cote": 1.34,
    "estim": false,
    "p": 0.78,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 3.23,
    "minutes_projetees": 36.1,
    "minutes_l5": 33.6,
@@ -3623,7 +3626,8 @@
     "défense adverse faible",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.818
+   "proba_modele": 0.818,
+   "val": 3
   },
   {
    "date": "2026-12-20",
@@ -3637,7 +3641,7 @@
    "cote": 1.6,
    "estim": false,
    "p": 0.687,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 8.67,
    "minutes_projetees": 34.2,
    "minutes_l5": 32.0,
@@ -3660,7 +3664,8 @@
     "minutes boostées (absents)",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.736
+   "proba_modele": 0.736,
+   "val": 6
   },
   {
    "date": "2026-12-20",
@@ -3674,7 +3679,7 @@
    "cote": 1.38,
    "estim": false,
    "p": 0.754,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 47.4,
    "minutes_projetees": 31.1,
    "minutes_l5": 31.8,
@@ -3689,7 +3694,219 @@
    "notes_projection": [
     "risque blowout"
    ],
-   "proba_modele": 0.789
+   "proba_modele": 0.789,
+   "val": 49
+  },
+  {
+   "date": "2026-12-21",
+   "ticket": "solide",
+   "eid": "401910167",
+   "aid": "4592691",
+   "nom": "Jake LaRavia",
+   "eq": "LAL",
+   "m": "pra",
+   "k": 13,
+   "cote": 1.84,
+   "estim": false,
+   "p": 0.669,
+   "res": null,
+   "projection_moyenne": 16.72,
+   "minutes_projetees": 29.8,
+   "minutes_l5": 30.4,
+   "minutes_std_l5": 4.6,
+   "minutes_min_l5": 24.0,
+   "titulaire": true,
+   "adversaire": "IND",
+   "adversaire_id": "11",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.751
+  },
+  {
+   "date": "2026-12-21",
+   "ticket": "solide",
+   "eid": "401910159",
+   "aid": "5124612",
+   "nom": "VJ Edgecombe",
+   "eq": "PHI",
+   "m": "ast",
+   "k": 4,
+   "cote": 1.72,
+   "estim": false,
+   "p": 0.702,
+   "res": null,
+   "projection_moyenne": 5.37,
+   "minutes_projetees": 37.4,
+   "minutes_l5": 35.6,
+   "minutes_std_l5": 3.4,
+   "minutes_min_l5": 30.0,
+   "titulaire": true,
+   "adversaire": "CHA",
+   "adversaire_id": "30",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "3059318",
+     "nom": "Joel Embiid",
+     "statut": "Out",
+     "commentaire": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.781
+  },
+  {
+   "date": "2026-12-21",
+   "ticket": "solide",
+   "eid": "401910159",
+   "aid": "1966",
+   "nom": "LeBron James",
+   "eq": "PHI",
+   "m": "pts",
+   "k": 18,
+   "cote": 1.93,
+   "estim": false,
+   "p": 0.643,
+   "res": null,
+   "projection_moyenne": 21.62,
+   "minutes_projetees": 35.7,
+   "minutes_l5": 33.6,
+   "minutes_std_l5": 3.1,
+   "minutes_min_l5": 29.0,
+   "titulaire": true,
+   "adversaire": "CHA",
+   "adversaire_id": "30",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "3059318",
+     "nom": "Joel Embiid",
+     "statut": "Out",
+     "commentaire": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.723
+  },
+  {
+   "date": "2026-12-21",
+   "ticket": "solide",
+   "eid": "401910160",
+   "aid": "3136195",
+   "nom": "Karl-Anthony Towns",
+   "eq": "NY",
+   "m": "reb",
+   "k": 11,
+   "cote": 1.44,
+   "estim": false,
+   "p": 0.785,
+   "res": null,
+   "projection_moyenne": 16.06,
+   "minutes_projetees": 36.4,
+   "minutes_l5": 33.2,
+   "minutes_std_l5": 3.5,
+   "minutes_min_l5": 28.0,
+   "titulaire": true,
+   "adversaire": "CLE",
+   "adversaire_id": "5",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "3934672",
+     "nom": "Jalen Brunson",
+     "statut": "Out",
+     "commentaire": "Brunson received a cortisone shot to relieve the discomfort in his left wrist and is considered day-to-day, Stefan Bondy of The New York Post reports Monday."
+    },
+    {
+     "aid": "3914044",
+     "nom": "Landry Shamet",
+     "statut": "Out",
+     "commentaire": "Shamet (calf) is out for Monday's game against the Cavaliers."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.851
+  },
+  {
+   "date": "2026-12-21",
+   "ticket": "solide",
+   "eid": "401910167",
+   "aid": "4066457",
+   "nom": "Austin Reaves",
+   "eq": "LAL",
+   "m": "pts",
+   "k": 24,
+   "cote": 1.86,
+   "estim": false,
+   "p": 0.645,
+   "res": null,
+   "projection_moyenne": 28.39,
+   "minutes_projetees": 36.8,
+   "minutes_l5": 36.8,
+   "minutes_std_l5": 1.5,
+   "minutes_min_l5": 35.0,
+   "titulaire": true,
+   "adversaire": "IND",
+   "adversaire_id": "11",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [
+    "risque blowout"
+   ],
+   "proba_modele": 0.716
+  },
+  {
+   "date": "2026-12-21",
+   "ticket": "solide",
+   "eid": "401910161",
+   "aid": "4432165",
+   "nom": "Jalen Suggs",
+   "eq": "ORL",
+   "m": "reb",
+   "k": 5,
+   "cote": 1.51,
+   "estim": false,
+   "p": 0.734,
+   "res": null,
+   "projection_moyenne": 7.04,
+   "minutes_projetees": 30.2,
+   "minutes_l5": 30.4,
+   "minutes_std_l5": 3.6,
+   "minutes_min_l5": 26.0,
+   "titulaire": true,
+   "adversaire": "SAC",
+   "adversaire_id": "23",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "4348700",
+     "nom": "Goga Bitadze",
+     "statut": "Out",
+     "commentaire": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "risque blowout",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.79
   }
  ],
  "tickets": [
@@ -8064,7 +8281,7 @@
      "cote": 1.71,
      "estim": false,
      "p": 0.617,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 3.58,
      "minutes_projetees": 29.5,
      "minutes_l5": 28.0,
@@ -8077,7 +8294,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.649
+     "proba_modele": 0.649,
+     "val": 3
     },
     {
      "date": "2026-12-20",
@@ -8091,7 +8309,7 @@
      "cote": 1.71,
      "estim": false,
      "p": 0.603,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 33.53,
      "minutes_projetees": 32.2,
      "minutes_l5": 32.6,
@@ -8106,7 +8324,8 @@
      "notes_projection": [
       "risque blowout"
      ],
-     "proba_modele": 0.628
+     "proba_modele": 0.628,
+     "val": 47
     },
     {
      "date": "2026-12-20",
@@ -8120,7 +8339,7 @@
      "cote": 1.78,
      "estim": false,
      "p": 0.656,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 15.27,
      "minutes_projetees": 33.7,
      "minutes_l5": 33.6,
@@ -8145,7 +8364,8 @@
       "défense adverse faible",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.72
+     "proba_modele": 0.72,
+     "val": 21
     },
     {
      "date": "2026-12-20",
@@ -8159,7 +8379,7 @@
      "cote": 2.05,
      "estim": false,
      "p": 0.559,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 8.67,
      "minutes_projetees": 34.2,
      "minutes_l5": 32.0,
@@ -8182,7 +8402,8 @@
       "minutes boostées (absents)",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.611
+     "proba_modele": 0.611,
+     "val": 6
     },
     {
      "date": "2026-12-20",
@@ -8196,7 +8417,7 @@
      "cote": 1.81,
      "estim": false,
      "p": 0.543,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 10.77,
      "minutes_projetees": 30.2,
      "minutes_l5": 30.0,
@@ -8212,7 +8433,8 @@
       "risque blowout",
       "défense adverse solide"
      ],
-     "proba_modele": 0.552
+     "proba_modele": 0.552,
+     "val": 12
     },
     {
      "date": "2026-12-20",
@@ -8226,7 +8448,7 @@
      "cote": 1.65,
      "estim": false,
      "p": 0.622,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 23.7,
      "minutes_projetees": 32.4,
      "minutes_l5": 30.6,
@@ -8249,10 +8471,11 @@
       "minutes boostées (absents)",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.645
+     "proba_modele": 0.645,
+     "val": 22
     }
    ],
-   "res": null
+   "res": "perdu"
   },
   {
    "date": "2026-12-20",
@@ -8271,7 +8494,7 @@
      "cote": 1.2,
      "estim": false,
      "p": 0.857,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 30.12,
      "minutes_projetees": 36.1,
      "minutes_l5": 33.6,
@@ -8294,7 +8517,8 @@
       "minutes boostées (absents)",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.892
+     "proba_modele": 0.892,
+     "val": 23
     },
     {
      "date": "2026-12-20",
@@ -8308,7 +8532,7 @@
      "cote": 1.23,
      "estim": false,
      "p": 0.853,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 30.35,
      "minutes_projetees": 35.7,
      "minutes_l5": 34.2,
@@ -8323,7 +8547,8 @@
      "notes_projection": [
       "défense adverse faible"
      ],
-     "proba_modele": 0.895
+     "proba_modele": 0.895,
+     "val": 28
     },
     {
      "date": "2026-12-20",
@@ -8337,7 +8562,7 @@
      "cote": 1.21,
      "estim": false,
      "p": 0.845,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 18.96,
      "minutes_projetees": 34.2,
      "minutes_l5": 34.2,
@@ -8353,7 +8578,325 @@
       "risque blowout",
       "défense adverse solide"
      ],
-     "proba_modele": 0.876
+     "proba_modele": 0.876,
+     "val": 12
+    }
+   ],
+   "res": "gagne",
+   "cote_reelle": 1.79
+  },
+  {
+   "date": "2026-12-21",
+   "type": "fun",
+   "cote": 30.45,
+   "legs": [
+    {
+     "date": "2026-12-21",
+     "ticket": "fun",
+     "eid": "401910159",
+     "aid": "1966",
+     "nom": "LeBron James",
+     "eq": "PHI",
+     "m": "pts",
+     "k": 18,
+     "cote": 1.93,
+     "estim": false,
+     "p": 0.643,
+     "res": null,
+     "projection_moyenne": 21.62,
+     "minutes_projetees": 35.7,
+     "minutes_l5": 33.6,
+     "minutes_std_l5": 3.1,
+     "minutes_min_l5": 29.0,
+     "titulaire": true,
+     "adversaire": "CHA",
+     "adversaire_id": "30",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "3059318",
+       "nom": "Joel Embiid",
+       "statut": "Out",
+       "commentaire": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.723
+    },
+    {
+     "date": "2026-12-21",
+     "ticket": "fun",
+     "eid": "401910160",
+     "aid": "3147657",
+     "nom": "Mikal Bridges",
+     "eq": "NY",
+     "m": "pra",
+     "k": 22,
+     "cote": 1.82,
+     "estim": false,
+     "p": 0.64,
+     "res": null,
+     "projection_moyenne": 28.66,
+     "minutes_projetees": 37.3,
+     "minutes_l5": 35.8,
+     "minutes_std_l5": 3.3,
+     "minutes_min_l5": 32.0,
+     "titulaire": true,
+     "adversaire": "CLE",
+     "adversaire_id": "5",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "3934672",
+       "nom": "Jalen Brunson",
+       "statut": "Out",
+       "commentaire": "Brunson received a cortisone shot to relieve the discomfort in his left wrist and is considered day-to-day, Stefan Bondy of The New York Post reports Monday."
+      },
+      {
+       "aid": "3914044",
+       "nom": "Landry Shamet",
+       "statut": "Out",
+       "commentaire": "Shamet (calf) is out for Monday's game against the Cavaliers."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.703
+    },
+    {
+     "date": "2026-12-21",
+     "ticket": "fun",
+     "eid": "401910163",
+     "aid": "3032977",
+     "nom": "Giannis Antetokounmpo",
+     "eq": "MIA",
+     "m": "pra",
+     "k": 47,
+     "cote": 1.87,
+     "estim": false,
+     "p": 0.616,
+     "res": null,
+     "projection_moyenne": 51.67,
+     "minutes_projetees": 32.9,
+     "minutes_l5": 33.0,
+     "minutes_std_l5": 0.6,
+     "minutes_min_l5": 32.0,
+     "titulaire": true,
+     "adversaire": "CHI",
+     "adversaire_id": "4",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "back-to-back"
+     ],
+     "proba_modele": 0.674
+    },
+    {
+     "date": "2026-12-21",
+     "ticket": "fun",
+     "eid": "401910164",
+     "aid": "4431671",
+     "nom": "Jaden McDaniels",
+     "eq": "MIN",
+     "m": "reb",
+     "k": 7,
+     "cote": 2.25,
+     "estim": false,
+     "p": 0.558,
+     "res": null,
+     "projection_moyenne": 7.78,
+     "minutes_projetees": 38.3,
+     "minutes_l5": 37.2,
+     "minutes_std_l5": 3.6,
+     "minutes_min_l5": 30.0,
+     "titulaire": true,
+     "adversaire": "PHX",
+     "adversaire_id": "21",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "4592492",
+       "nom": "Bones Hyland",
+       "statut": "Out",
+       "commentaire": "Hyland (ankle) has been ruled out for Monday's game against the Suns."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "défense adverse solide",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.63
+    },
+    {
+     "date": "2026-12-21",
+     "ticket": "fun",
+     "eid": "401910167",
+     "aid": "4397014",
+     "nom": "Quentin Grimes",
+     "eq": "LAL",
+     "m": "pts",
+     "k": 12,
+     "cote": 2.06,
+     "estim": false,
+     "p": 0.598,
+     "res": null,
+     "projection_moyenne": 16.15,
+     "minutes_projetees": 32.6,
+     "minutes_l5": 35.8,
+     "minutes_std_l5": 3.7,
+     "minutes_min_l5": 31.0,
+     "titulaire": true,
+     "adversaire": "IND",
+     "adversaire_id": "11",
+     "statut_blessure": "Available",
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "risque blowout"
+     ],
+     "proba_modele": 0.671
+    }
+   ],
+   "res": null
+  },
+  {
+   "date": "2026-12-21",
+   "type": "safe",
+   "cote": 1.87,
+   "legs": [
+    {
+     "date": "2026-12-21",
+     "ticket": "safe",
+     "eid": "401910167",
+     "aid": "4066457",
+     "nom": "Austin Reaves",
+     "eq": "LAL",
+     "m": "pts",
+     "k": 18,
+     "cote": 1.22,
+     "estim": false,
+     "p": 0.873,
+     "res": null,
+     "projection_moyenne": 28.39,
+     "minutes_projetees": 36.8,
+     "minutes_l5": 36.8,
+     "minutes_std_l5": 1.5,
+     "minutes_min_l5": 35.0,
+     "titulaire": true,
+     "adversaire": "IND",
+     "adversaire_id": "11",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "risque blowout"
+     ],
+     "proba_modele": 0.922
+    },
+    {
+     "date": "2026-12-21",
+     "ticket": "safe",
+     "eid": "401910160",
+     "aid": "3136195",
+     "nom": "Karl-Anthony Towns",
+     "eq": "NY",
+     "m": "reb",
+     "k": 10,
+     "cote": 1.27,
+     "estim": false,
+     "p": 0.866,
+     "res": null,
+     "projection_moyenne": 16.06,
+     "minutes_projetees": 36.4,
+     "minutes_l5": 33.2,
+     "minutes_std_l5": 3.5,
+     "minutes_min_l5": 28.0,
+     "titulaire": true,
+     "adversaire": "CLE",
+     "adversaire_id": "5",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "3934672",
+       "nom": "Jalen Brunson",
+       "statut": "Out",
+       "commentaire": "Brunson received a cortisone shot to relieve the discomfort in his left wrist and is considered day-to-day, Stefan Bondy of The New York Post reports Monday."
+      },
+      {
+       "aid": "3914044",
+       "nom": "Landry Shamet",
+       "statut": "Out",
+       "commentaire": "Shamet (calf) is out for Monday's game against the Cavaliers."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.929
+    },
+    {
+     "date": "2026-12-21",
+     "ticket": "safe",
+     "eid": "401910162",
+     "aid": "3064514",
+     "nom": "Julius Randle",
+     "eq": "BKN",
+     "m": "pts",
+     "k": 18,
+     "cote": 1.21,
+     "estim": false,
+     "p": 0.855,
+     "res": null,
+     "projection_moyenne": 26.91,
+     "minutes_projetees": 37.1,
+     "minutes_l5": 35.4,
+     "minutes_std_l5": 2.1,
+     "minutes_min_l5": 32.0,
+     "titulaire": true,
+     "adversaire": "POR",
+     "adversaire_id": "22",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "4432194",
+       "nom": "Day'Ron Sharpe",
+       "statut": "Out",
+       "commentaire": "Sharpe (hip) has been ruled out for Monday's game against the Trail Blazers."
+      },
+      {
+       "aid": "5101761",
+       "nom": "Mikel Brown Jr.",
+       "statut": "Out",
+       "commentaire": "Brown (back/rest) has been ruled out for Monday's game against the Trail Blazers."
+      },
+      {
+       "aid": "4397688",
+       "nom": "Trey Murphy III",
+       "statut": "Out",
+       "commentaire": "Murphy (knees/rest) has been ruled out for Monday's game against the Trail Blazers."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "back-to-back",
+      "risque blowout",
+      "défense adverse solide",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.892
     }
    ],
    "res": null
