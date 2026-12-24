@@ -3926,7 +3926,7 @@
    "cote": 1.48,
    "estim": false,
    "p": 0.751,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 21.64,
    "minutes_projetees": 36.2,
    "minutes_l5": 33.8,
@@ -3949,7 +3949,8 @@
     "minutes boostées (absents)",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.809
+   "proba_modele": 0.809,
+   "val": 29
   },
   {
    "date": "2026-12-22",
@@ -3963,7 +3964,7 @@
    "cote": 1.3,
    "estim": false,
    "p": 0.804,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 6.78,
    "minutes_projetees": 37.2,
    "minutes_l5": 34.4,
@@ -3986,7 +3987,8 @@
     "minutes boostées (absents)",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.842
+   "proba_modele": 0.842,
+   "val": 4
   },
   {
    "date": "2026-12-22",
@@ -4000,7 +4002,7 @@
    "cote": 1.39,
    "estim": false,
    "p": 0.755,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 9.45,
    "minutes_projetees": 35.2,
    "minutes_l5": 34.2,
@@ -4013,7 +4015,8 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.793
+   "proba_modele": 0.793,
+   "val": 11
   },
   {
    "date": "2026-12-22",
@@ -4027,7 +4030,7 @@
    "cote": 1.39,
    "estim": false,
    "p": 0.753,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 7.6,
    "minutes_projetees": 38.3,
    "minutes_l5": 37.6,
@@ -4040,7 +4043,8 @@
    "commentaire_blessure": null,
    "absents_coequipiers": [],
    "notes_projection": [],
-   "proba_modele": 0.789
+   "proba_modele": 0.789,
+   "val": 8
   },
   {
    "date": "2026-12-22",
@@ -4054,7 +4058,7 @@
    "cote": 1.68,
    "estim": false,
    "p": 0.627,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 17.69,
    "minutes_projetees": 32.1,
    "minutes_l5": 30.8,
@@ -4078,7 +4082,8 @@
     "défense adverse solide",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.66
+   "proba_modele": 0.66,
+   "val": 15
   },
   {
    "date": "2026-12-22",
@@ -4092,7 +4097,7 @@
    "cote": 1.6,
    "estim": false,
    "p": 0.642,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 8.3,
    "minutes_projetees": 33.7,
    "minutes_l5": 32.0,
@@ -4107,7 +4112,8 @@
    "notes_projection": [
     "défense adverse faible"
    ],
-   "proba_modele": 0.668
+   "proba_modele": 0.668,
+   "val": 6
   }
  ],
  "tickets": [
@@ -9127,7 +9133,7 @@
      "cote": 1.98,
      "estim": false,
      "p": 0.538,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 1.86,
      "minutes_projetees": 27.4,
      "minutes_l5": 26.6,
@@ -9140,7 +9146,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.569
+     "proba_modele": 0.569,
+     "val": 1
     },
     {
      "date": "2026-12-22",
@@ -9154,7 +9161,7 @@
      "cote": 1.91,
      "estim": false,
      "p": 0.54,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 5.97,
      "minutes_projetees": 31.7,
      "minutes_l5": 30.2,
@@ -9167,7 +9174,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.562
+     "proba_modele": 0.562,
+     "val": 13
     },
     {
      "date": "2026-12-22",
@@ -9181,7 +9189,7 @@
      "cote": 1.84,
      "estim": false,
      "p": 0.56,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 9.54,
      "minutes_projetees": 38.3,
      "minutes_l5": 37.6,
@@ -9196,10 +9204,11 @@
      "notes_projection": [
       "défense adverse faible"
      ],
-     "proba_modele": 0.584
+     "proba_modele": 0.584,
+     "val": 7
     }
    ],
-   "res": null
+   "res": "perdu"
   },
   {
    "date": "2026-12-22",
@@ -9218,7 +9227,7 @@
      "cote": 1.2,
      "estim": false,
      "p": 0.869,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 21.64,
      "minutes_projetees": 36.2,
      "minutes_l5": 33.8,
@@ -9241,7 +9250,8 @@
       "minutes boostées (absents)",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.909
+     "proba_modele": 0.909,
+     "val": 29
     },
     {
      "date": "2026-12-22",
@@ -9255,7 +9265,7 @@
      "cote": 1.22,
      "estim": false,
      "p": 0.832,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 18.86,
      "minutes_projetees": 35.2,
      "minutes_l5": 34.2,
@@ -9268,10 +9278,12 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.86
+     "proba_modele": 0.86,
+     "val": 12
     }
    ],
-   "res": null
+   "res": "gagne",
+   "cote_reelle": 1.46
   }
  ]
 }
