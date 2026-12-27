@@ -4114,6 +4114,228 @@
    ],
    "proba_modele": 0.668,
    "val": 6
+  },
+  {
+   "date": "2026-12-27",
+   "ticket": "solide",
+   "eid": "401910199",
+   "aid": "5082206",
+   "nom": "Brayden Burries",
+   "eq": "MIL",
+   "m": "pra",
+   "k": 20,
+   "cote": 1.61,
+   "estim": false,
+   "p": 0.735,
+   "res": null,
+   "projection_moyenne": 29.97,
+   "minutes_projetees": 32.9,
+   "minutes_l5": 33.4,
+   "minutes_std_l5": 3.7,
+   "minutes_min_l5": 27.0,
+   "titulaire": true,
+   "adversaire": "ORL",
+   "adversaire_id": "19",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "3134907",
+     "nom": "Kyle Kuzma",
+     "statut": "Out",
+     "commentaire": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic."
+    },
+    {
+     "aid": "4997526",
+     "nom": "Ousmane Dieng",
+     "statut": "Out",
+     "commentaire": "Dieng (finger) won't play in Sunday's game against the Magic."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "défense adverse solide",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.812
+  },
+  {
+   "date": "2026-12-27",
+   "ticket": "solide",
+   "eid": "401910204",
+   "aid": "4709138",
+   "nom": "Brandin Podziemski",
+   "eq": "GS",
+   "m": "pts",
+   "k": 12,
+   "cote": 1.33,
+   "estim": false,
+   "p": 0.825,
+   "res": null,
+   "projection_moyenne": 20.0,
+   "minutes_projetees": 35.7,
+   "minutes_l5": 35.0,
+   "minutes_std_l5": 1.7,
+   "minutes_min_l5": 33.0,
+   "titulaire": true,
+   "adversaire": "MIN",
+   "adversaire_id": "16",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.884
+  },
+  {
+   "date": "2026-12-27",
+   "ticket": "solide",
+   "eid": "401910201",
+   "aid": "4684742",
+   "nom": "Ausar Thompson",
+   "eq": "DET",
+   "m": "reb",
+   "k": 8,
+   "cote": 1.86,
+   "estim": false,
+   "p": 0.641,
+   "res": null,
+   "projection_moyenne": 9.69,
+   "minutes_projetees": 29.8,
+   "minutes_l5": 27.8,
+   "minutes_std_l5": 3.5,
+   "minutes_min_l5": 23.0,
+   "titulaire": true,
+   "adversaire": "POR",
+   "adversaire_id": "22",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "3908845",
+     "nom": "John Collins",
+     "statut": "Out",
+     "commentaire": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "back-to-back",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.71
+  },
+  {
+   "date": "2026-12-27",
+   "ticket": "solide",
+   "eid": "401910200",
+   "aid": "4873138",
+   "nom": "Ace Bailey",
+   "eq": "UTAH",
+   "m": "pts",
+   "k": 12,
+   "cote": 1.41,
+   "estim": false,
+   "p": 0.78,
+   "res": null,
+   "projection_moyenne": 18.23,
+   "minutes_projetees": 32.6,
+   "minutes_l5": 31.6,
+   "minutes_std_l5": 1.6,
+   "minutes_min_l5": 30.0,
+   "titulaire": true,
+   "adversaire": "SAC",
+   "adversaire_id": "23",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "3102530",
+     "nom": "Jusuf Nurkic",
+     "statut": "Out",
+     "commentaire": "Nurkic (foot) has been ruled out for Sunday's game against the Kings."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "back-to-back"
+   ],
+   "proba_modele": 0.836
+  },
+  {
+   "date": "2026-12-27",
+   "ticket": "solide",
+   "eid": "401910201",
+   "aid": "3157465",
+   "nom": "Duncan Robinson",
+   "eq": "DET",
+   "m": "pts",
+   "k": 10,
+   "cote": 1.31,
+   "estim": false,
+   "p": 0.809,
+   "res": null,
+   "projection_moyenne": 15.58,
+   "minutes_projetees": 31.2,
+   "minutes_l5": 29.8,
+   "minutes_std_l5": 4.3,
+   "minutes_min_l5": 22.0,
+   "titulaire": true,
+   "adversaire": "POR",
+   "adversaire_id": "22",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "3908845",
+     "nom": "John Collins",
+     "statut": "Out",
+     "commentaire": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "back-to-back",
+    "défense adverse solide",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.852
+  },
+  {
+   "date": "2026-12-27",
+   "ticket": "solide",
+   "eid": "401910200",
+   "aid": "4066336",
+   "nom": "Lauri Markkanen",
+   "eq": "UTAH",
+   "m": "tpm",
+   "k": 3,
+   "cote": 1.61,
+   "estim": false,
+   "p": 0.694,
+   "res": null,
+   "projection_moyenne": 4.1,
+   "minutes_projetees": 33.7,
+   "minutes_l5": 33.0,
+   "minutes_std_l5": 5.5,
+   "minutes_min_l5": 26.0,
+   "titulaire": true,
+   "adversaire": "SAC",
+   "adversaire_id": "23",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "3102530",
+     "nom": "Jusuf Nurkic",
+     "statut": "Out",
+     "commentaire": "Nurkic (foot) has been ruled out for Sunday's game against the Kings."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "back-to-back"
+   ],
+   "proba_modele": 0.749
   }
  ],
  "tickets": [
@@ -9284,6 +9506,299 @@
    ],
    "res": "gagne",
    "cote_reelle": 1.46
+  },
+  {
+   "date": "2026-12-27",
+   "type": "fun",
+   "cote": 31.64,
+   "legs": [
+    {
+     "date": "2026-12-27",
+     "ticket": "fun",
+     "eid": "401910199",
+     "aid": "4066320",
+     "nom": "Desmond Bane",
+     "eq": "ORL",
+     "m": "tpm",
+     "k": 4,
+     "cote": 1.71,
+     "estim": false,
+     "p": 0.652,
+     "res": null,
+     "projection_moyenne": 4.93,
+     "minutes_projetees": 34.9,
+     "minutes_l5": 35.2,
+     "minutes_std_l5": 4.3,
+     "minutes_min_l5": 27.0,
+     "titulaire": true,
+     "adversaire": "MIL",
+     "adversaire_id": "15",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "back-to-back",
+      "défense adverse faible"
+     ],
+     "proba_modele": 0.703
+    },
+    {
+     "date": "2026-12-27",
+     "ticket": "fun",
+     "eid": "401910198",
+     "aid": "3136195",
+     "nom": "Karl-Anthony Towns",
+     "eq": "NY",
+     "m": "reb",
+     "k": 12,
+     "cote": 1.65,
+     "estim": false,
+     "p": 0.653,
+     "res": null,
+     "projection_moyenne": 13.69,
+     "minutes_projetees": 34.4,
+     "minutes_l5": 35.6,
+     "minutes_std_l5": 1.6,
+     "minutes_min_l5": 33.0,
+     "titulaire": true,
+     "adversaire": "BKN",
+     "adversaire_id": "17",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "risque blowout"
+     ],
+     "proba_modele": 0.694
+    },
+    {
+     "date": "2026-12-27",
+     "ticket": "fun",
+     "eid": "401910200",
+     "aid": "4433627",
+     "nom": "Keyonte George",
+     "eq": "UTAH",
+     "m": "ast",
+     "k": 8,
+     "cote": 1.83,
+     "estim": false,
+     "p": 0.605,
+     "res": null,
+     "projection_moyenne": 9.67,
+     "minutes_projetees": 34.9,
+     "minutes_l5": 32.6,
+     "minutes_std_l5": 4.2,
+     "minutes_min_l5": 27.0,
+     "titulaire": true,
+     "adversaire": "SAC",
+     "adversaire_id": "23",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "3102530",
+       "nom": "Jusuf Nurkic",
+       "statut": "Out",
+       "commentaire": "Nurkic (foot) has been ruled out for Sunday's game against the Kings."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "back-to-back",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.651
+    },
+    {
+     "date": "2026-12-27",
+     "ticket": "fun",
+     "eid": "401910201",
+     "aid": "4431736",
+     "nom": "Toumani Camara",
+     "eq": "POR",
+     "m": "tpm",
+     "k": 3,
+     "cote": 1.81,
+     "estim": false,
+     "p": 0.63,
+     "res": null,
+     "projection_moyenne": 3.63,
+     "minutes_projetees": 35.6,
+     "minutes_l5": 36.6,
+     "minutes_std_l5": 3.4,
+     "minutes_min_l5": 31.0,
+     "titulaire": true,
+     "adversaire": "DET",
+     "adversaire_id": "8",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "back-to-back"
+     ],
+     "proba_modele": 0.686
+    },
+    {
+     "date": "2026-12-27",
+     "ticket": "fun",
+     "eid": "401910202",
+     "aid": "4869342",
+     "nom": "Dyson Daniels",
+     "eq": "ATL",
+     "m": "reb",
+     "k": 9,
+     "cote": 1.83,
+     "estim": false,
+     "p": 0.606,
+     "res": null,
+     "projection_moyenne": 10.58,
+     "minutes_projetees": 34.6,
+     "minutes_l5": 33.6,
+     "minutes_std_l5": 1.5,
+     "minutes_min_l5": 31.0,
+     "titulaire": true,
+     "adversaire": "SA",
+     "adversaire_id": "24",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "4280151",
+       "nom": "Corey Kispert",
+       "statut": "Out",
+       "commentaire": "Kispert (personal) has been ruled out for Sunday's game against the Spurs."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "back-to-back",
+      "défense adverse faible",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.652
+    },
+    {
+     "date": "2026-12-27",
+     "ticket": "fun",
+     "eid": "401910204",
+     "aid": "4431671",
+     "nom": "Jaden McDaniels",
+     "eq": "MIN",
+     "m": "ast",
+     "k": 4,
+     "cote": 1.85,
+     "estim": false,
+     "p": 0.636,
+     "res": null,
+     "projection_moyenne": 5.12,
+     "minutes_projetees": 38.2,
+     "minutes_l5": 36.4,
+     "minutes_std_l5": 2.6,
+     "minutes_min_l5": 32.0,
+     "titulaire": true,
+     "adversaire": "GS",
+     "adversaire_id": "9",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "3934673",
+       "nom": "Donte DiVincenzo",
+       "statut": "Out",
+       "commentaire": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "défense adverse faible",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.702
+    }
+   ],
+   "res": null
+  },
+  {
+   "date": "2026-12-27",
+   "type": "safe",
+   "cote": 1.48,
+   "legs": [
+    {
+     "date": "2026-12-27",
+     "ticket": "safe",
+     "eid": "401910200",
+     "aid": "4873138",
+     "nom": "Ace Bailey",
+     "eq": "UTAH",
+     "m": "pts",
+     "k": 10,
+     "cote": 1.21,
+     "estim": false,
+     "p": 0.854,
+     "res": null,
+     "projection_moyenne": 18.23,
+     "minutes_projetees": 32.6,
+     "minutes_l5": 31.6,
+     "minutes_std_l5": 1.6,
+     "minutes_min_l5": 30.0,
+     "titulaire": true,
+     "adversaire": "SAC",
+     "adversaire_id": "23",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "3102530",
+       "nom": "Jusuf Nurkic",
+       "statut": "Out",
+       "commentaire": "Nurkic (foot) has been ruled out for Sunday's game against the Kings."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "back-to-back"
+     ],
+     "proba_modele": 0.89
+    },
+    {
+     "date": "2026-12-27",
+     "ticket": "safe",
+     "eid": "401910206",
+     "aid": "4433136",
+     "nom": "Walker Kessler",
+     "eq": "LAL",
+     "m": "pra",
+     "k": 20,
+     "cote": 1.22,
+     "estim": false,
+     "p": 0.852,
+     "res": null,
+     "projection_moyenne": 30.04,
+     "minutes_projetees": 33.4,
+     "minutes_l5": 30.4,
+     "minutes_std_l5": 3.7,
+     "minutes_min_l5": 25.0,
+     "titulaire": true,
+     "adversaire": "MEM",
+     "adversaire_id": "29",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "3945274",
+       "nom": "Luka Doncic",
+       "statut": "Doubtful",
+       "commentaire": "Doncic (quadriceps) is listed as doubtful for Sunday's game against Memphis."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.891
+    }
+   ],
+   "res": null
   }
  ]
 }
