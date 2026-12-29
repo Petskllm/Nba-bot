@@ -4355,7 +4355,7 @@
    "cote": 1.36,
    "estim": false,
    "p": 0.785,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 7.62,
    "minutes_projetees": 36.6,
    "minutes_l5": 35.2,
@@ -4379,7 +4379,8 @@
     "back-to-back",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.831
+   "proba_modele": 0.831,
+   "val": 4
   },
   {
    "date": "2026-12-28",
@@ -4393,7 +4394,7 @@
    "cote": 1.43,
    "estim": false,
    "p": 0.758,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 14.54,
    "minutes_projetees": 36.0,
    "minutes_l5": 37.0,
@@ -4417,7 +4418,8 @@
     "back-to-back",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.807
+   "proba_modele": 0.807,
+   "val": 20
   },
   {
    "date": "2026-12-28",
@@ -4431,7 +4433,7 @@
    "cote": 1.3,
    "estim": false,
    "p": 0.799,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 3.43,
    "minutes_projetees": 35.2,
    "minutes_l5": 34.8,
@@ -4462,7 +4464,8 @@
     "risque blowout",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.835
+   "proba_modele": 0.835,
+   "val": 3
   },
   {
    "date": "2026-12-28",
@@ -4476,7 +4479,7 @@
    "cote": 1.57,
    "estim": false,
    "p": 0.693,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 30.01,
    "minutes_projetees": 35.7,
    "minutes_l5": 35.4,
@@ -4491,7 +4494,8 @@
    "notes_projection": [
     "risque blowout"
    ],
-   "proba_modele": 0.739
+   "proba_modele": 0.739,
+   "val": 22
   },
   {
    "date": "2026-12-28",
@@ -4505,7 +4509,7 @@
    "cote": 1.42,
    "estim": false,
    "p": 0.739,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 8.3,
    "minutes_projetees": 34.2,
    "minutes_l5": 34.2,
@@ -4537,7 +4541,8 @@
     "défense adverse solide",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.775
+   "proba_modele": 0.775,
+   "val": 4
   },
   {
    "date": "2026-12-28",
@@ -4551,7 +4556,7 @@
    "cote": 1.53,
    "estim": false,
    "p": 0.686,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 2.45,
    "minutes_projetees": 28.2,
    "minutes_l5": 29.4,
@@ -4566,7 +4571,183 @@
    "notes_projection": [
     "back-to-back"
    ],
-   "proba_modele": 0.721
+   "proba_modele": 0.721,
+   "val": 3
+  },
+  {
+   "date": "2026-12-29",
+   "ticket": "solide",
+   "eid": "401910217",
+   "aid": "4431736",
+   "nom": "Toumani Camara",
+   "eq": "POR",
+   "m": "pts",
+   "k": 13,
+   "cote": 1.9,
+   "estim": false,
+   "p": 0.652,
+   "res": null,
+   "projection_moyenne": 16.68,
+   "minutes_projetees": 35.3,
+   "minutes_l5": 36.6,
+   "minutes_std_l5": 3.4,
+   "minutes_min_l5": 31.0,
+   "titulaire": true,
+   "adversaire": "BKN",
+   "adversaire_id": "17",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [
+    "risque blowout"
+   ],
+   "proba_modele": 0.733
+  },
+  {
+   "date": "2026-12-29",
+   "ticket": "solide",
+   "eid": "401910212",
+   "aid": "4432165",
+   "nom": "Jalen Suggs",
+   "eq": "ORL",
+   "m": "reb",
+   "k": 5,
+   "cote": 1.86,
+   "estim": false,
+   "p": 0.628,
+   "res": null,
+   "projection_moyenne": 6.09,
+   "minutes_projetees": 31.4,
+   "minutes_l5": 31.2,
+   "minutes_std_l5": 3.4,
+   "minutes_min_l5": 25.0,
+   "titulaire": true,
+   "adversaire": "CHA",
+   "adversaire_id": "30",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.69
+  },
+  {
+   "date": "2026-12-29",
+   "ticket": "solide",
+   "eid": "401910211",
+   "aid": "4711294",
+   "nom": "Matas Buzelis",
+   "eq": "CHI",
+   "m": "pts",
+   "k": 12,
+   "cote": 1.46,
+   "estim": false,
+   "p": 0.741,
+   "res": null,
+   "projection_moyenne": 16.64,
+   "minutes_projetees": 28.5,
+   "minutes_l5": 26.0,
+   "minutes_std_l5": 3.0,
+   "minutes_min_l5": 22.0,
+   "titulaire": true,
+   "adversaire": "ATL",
+   "adversaire_id": "1",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "4898010",
+     "nom": "Jaylin Sellers",
+     "statut": "Out",
+     "commentaire": null
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)"
+   ],
+   "proba_modele": 0.788
+  },
+  {
+   "date": "2026-12-29",
+   "ticket": "solide",
+   "eid": "401910214",
+   "aid": "5041939",
+   "nom": "Cooper Flagg",
+   "eq": "DAL",
+   "m": "reb",
+   "k": 6,
+   "cote": 1.34,
+   "estim": false,
+   "p": 0.784,
+   "res": null,
+   "projection_moyenne": 8.08,
+   "minutes_projetees": 38.7,
+   "minutes_l5": 37.4,
+   "minutes_std_l5": 2.4,
+   "minutes_min_l5": 33.0,
+   "titulaire": true,
+   "adversaire": "MIA",
+   "adversaire_id": "14",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [
+    "défense adverse faible"
+   ],
+   "proba_modele": 0.823
+  },
+  {
+   "date": "2026-12-29",
+   "ticket": "solide",
+   "eid": "401910219",
+   "aid": "4066457",
+   "nom": "Austin Reaves",
+   "eq": "LAL",
+   "m": "pts",
+   "k": 20,
+   "cote": 1.3,
+   "estim": false,
+   "p": 0.8,
+   "res": null,
+   "projection_moyenne": 28.05,
+   "minutes_projetees": 36.4,
+   "minutes_l5": 34.0,
+   "minutes_std_l5": 3.6,
+   "minutes_min_l5": 27.0,
+   "titulaire": true,
+   "adversaire": "HOU",
+   "adversaire_id": "10",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.836
+  },
+  {
+   "date": "2026-12-29",
+   "ticket": "solide",
+   "eid": "401910219",
+   "aid": "3202",
+   "nom": "Kevin Durant",
+   "eq": "HOU",
+   "m": "pts",
+   "k": 18,
+   "cote": 1.4,
+   "estim": false,
+   "p": 0.751,
+   "res": null,
+   "projection_moyenne": 22.64,
+   "minutes_projetees": 34.2,
+   "minutes_l5": 32.0,
+   "minutes_std_l5": 2.9,
+   "minutes_min_l5": 29.0,
+   "titulaire": true,
+   "adversaire": "LAL",
+   "adversaire_id": "13",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.79
   }
  ],
  "tickets": [
@@ -10056,7 +10237,7 @@
      "cote": 2.06,
      "estim": false,
      "p": 0.526,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 7.22,
      "minutes_projetees": 33.0,
      "minutes_l5": 30.4,
@@ -10069,7 +10250,8 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.561
+     "proba_modele": 0.561,
+     "val": 0
     },
     {
      "date": "2026-12-28",
@@ -10083,7 +10265,7 @@
      "cote": 1.86,
      "estim": false,
      "p": 0.602,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 30.01,
      "minutes_projetees": 35.7,
      "minutes_l5": 35.4,
@@ -10098,7 +10280,8 @@
      "notes_projection": [
       "risque blowout"
      ],
-     "proba_modele": 0.65
+     "proba_modele": 0.65,
+     "val": 22
     },
     {
      "date": "2026-12-28",
@@ -10112,7 +10295,7 @@
      "cote": 1.93,
      "estim": false,
      "p": 0.51,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 37.36,
      "minutes_projetees": 34.7,
      "minutes_l5": 33.8,
@@ -10127,10 +10310,11 @@
      "notes_projection": [
       "back-to-back"
      ],
-     "proba_modele": 0.519
+     "proba_modele": 0.519,
+     "val": 32
     }
    ],
-   "res": null
+   "res": "perdu"
   },
   {
    "date": "2026-12-28",
@@ -10149,7 +10333,7 @@
      "cote": 1.21,
      "estim": false,
      "p": 0.832,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 8.3,
      "minutes_projetees": 34.2,
      "minutes_l5": 34.2,
@@ -10181,7 +10365,8 @@
       "défense adverse solide",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.855
+     "proba_modele": 0.855,
+     "val": 4
     },
     {
      "date": "2026-12-28",
@@ -10195,7 +10380,7 @@
      "cote": 1.25,
      "estim": false,
      "p": 0.829,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 31.47,
      "minutes_projetees": 36.0,
      "minutes_l5": 37.0,
@@ -10219,7 +10404,235 @@
       "back-to-back",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.865
+     "proba_modele": 0.865,
+     "val": 43
+    }
+   ],
+   "res": "perdu"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "fun",
+   "cote": 30.27,
+   "legs": [
+    {
+     "date": "2026-12-29",
+     "ticket": "fun",
+     "eid": "401910211",
+     "aid": "4432822",
+     "nom": "Isaac Okoro",
+     "eq": "CHI",
+     "m": "pts",
+     "k": 8,
+     "cote": 2.26,
+     "estim": false,
+     "p": 0.534,
+     "res": null,
+     "projection_moyenne": 9.6,
+     "minutes_projetees": 28.0,
+     "minutes_l5": 26.4,
+     "minutes_std_l5": 4.7,
+     "minutes_min_l5": 21.0,
+     "titulaire": true,
+     "adversaire": "ATL",
+     "adversaire_id": "1",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "4898010",
+       "nom": "Jaylin Sellers",
+       "statut": "Out",
+       "commentaire": null
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)"
+     ],
+     "proba_modele": 0.595
+    },
+    {
+     "date": "2026-12-29",
+     "ticket": "fun",
+     "eid": "401910215",
+     "aid": "4903027",
+     "nom": "Cedric Coward",
+     "eq": "MEM",
+     "m": "pra",
+     "k": 28,
+     "cote": 1.84,
+     "estim": false,
+     "p": 0.607,
+     "res": null,
+     "projection_moyenne": 31.69,
+     "minutes_projetees": 31.7,
+     "minutes_l5": 30.6,
+     "minutes_std_l5": 3.8,
+     "minutes_min_l5": 25.0,
+     "titulaire": true,
+     "adversaire": "SA",
+     "adversaire_id": "24",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [],
+     "proba_modele": 0.654
+    },
+    {
+     "date": "2026-12-29",
+     "ticket": "fun",
+     "eid": "401910216",
+     "aid": "5241364",
+     "nom": "Bennett Stirtz",
+     "eq": "OKC",
+     "m": "pts",
+     "k": 10,
+     "cote": 2.06,
+     "estim": false,
+     "p": 0.533,
+     "res": null,
+     "projection_moyenne": 11.4,
+     "minutes_projetees": 25.3,
+     "minutes_l5": 26.4,
+     "minutes_std_l5": 6.0,
+     "minutes_min_l5": 18.0,
+     "titulaire": true,
+     "adversaire": "MIL",
+     "adversaire_id": "15",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [],
+     "proba_modele": 0.57
+    },
+    {
+     "date": "2026-12-29",
+     "ticket": "fun",
+     "eid": "401910217",
+     "aid": "4431736",
+     "nom": "Toumani Camara",
+     "eq": "POR",
+     "m": "pts",
+     "k": 13,
+     "cote": 1.9,
+     "estim": false,
+     "p": 0.652,
+     "res": null,
+     "projection_moyenne": 16.68,
+     "minutes_projetees": 35.3,
+     "minutes_l5": 36.6,
+     "minutes_std_l5": 3.4,
+     "minutes_min_l5": 31.0,
+     "titulaire": true,
+     "adversaire": "BKN",
+     "adversaire_id": "17",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "risque blowout"
+     ],
+     "proba_modele": 0.733
+    },
+    {
+     "date": "2026-12-29",
+     "ticket": "fun",
+     "eid": "401910219",
+     "aid": "4871144",
+     "nom": "Alperen Sengun",
+     "eq": "HOU",
+     "m": "ast",
+     "k": 7,
+     "cote": 1.86,
+     "estim": false,
+     "p": 0.599,
+     "res": null,
+     "projection_moyenne": 7.57,
+     "minutes_projetees": 35.2,
+     "minutes_l5": 33.6,
+     "minutes_std_l5": 4.6,
+     "minutes_min_l5": 26.0,
+     "titulaire": true,
+     "adversaire": "LAL",
+     "adversaire_id": "13",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [],
+     "proba_modele": 0.646
+    }
+   ],
+   "res": null
+  },
+  {
+   "date": "2026-12-29",
+   "type": "safe",
+   "cote": 1.51,
+   "legs": [
+    {
+     "date": "2026-12-29",
+     "ticket": "safe",
+     "eid": "401910217",
+     "aid": "4683021",
+     "nom": "Deni Avdija",
+     "eq": "POR",
+     "m": "ast",
+     "k": 4,
+     "cote": 1.21,
+     "estim": false,
+     "p": 0.841,
+     "res": null,
+     "projection_moyenne": 6.89,
+     "minutes_projetees": 36.0,
+     "minutes_l5": 37.0,
+     "minutes_std_l5": 4.4,
+     "minutes_min_l5": 32.0,
+     "titulaire": true,
+     "adversaire": "BKN",
+     "adversaire_id": "17",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "risque blowout"
+     ],
+     "proba_modele": 0.87
+    },
+    {
+     "date": "2026-12-29",
+     "ticket": "safe",
+     "eid": "401910211",
+     "aid": "4711294",
+     "nom": "Matas Buzelis",
+     "eq": "CHI",
+     "m": "pts",
+     "k": 10,
+     "cote": 1.25,
+     "estim": false,
+     "p": 0.836,
+     "res": null,
+     "projection_moyenne": 16.64,
+     "minutes_projetees": 28.5,
+     "minutes_l5": 26.0,
+     "minutes_std_l5": 3.0,
+     "minutes_min_l5": 22.0,
+     "titulaire": true,
+     "adversaire": "ATL",
+     "adversaire_id": "1",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "4898010",
+       "nom": "Jaylin Sellers",
+       "statut": "Out",
+       "commentaire": null
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)"
+     ],
+     "proba_modele": 0.876
     }
    ],
    "res": null
