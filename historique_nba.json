@@ -4796,7 +4796,8 @@
     "minutes boostées (absents)",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.841
+   "proba_modele": 0.841,
+   "proba_marche_approx": 0.627
   },
   {
    "date": "2026-12-30",
@@ -4807,11 +4808,11 @@
    "eq": "WSH",
    "m": "ast",
    "k": 9,
-   "cote": 1.91,
+   "cote": 1.9,
    "estim": false,
-   "p": 0.632,
+   "p": 0.634,
    "res": null,
-   "projection_moyenne": 10.61,
+   "projection_moyenne": 10.64,
    "minutes_projetees": 37.7,
    "minutes_l5": 34.4,
    "minutes_std_l5": 1.4,
@@ -4839,34 +4840,8 @@
     "minutes boostées (absents)",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.704
-  },
-  {
-   "date": "2026-12-30",
-   "ticket": "solide",
-   "eid": "401910224",
-   "aid": "3136195",
-   "nom": "Karl-Anthony Towns",
-   "eq": "NY",
-   "m": "reb",
-   "k": 11,
-   "cote": 1.33,
-   "estim": false,
-   "p": 0.788,
-   "res": null,
-   "projection_moyenne": 14.32,
-   "minutes_projetees": 35.9,
-   "minutes_l5": 35.4,
-   "minutes_std_l5": 1.6,
-   "minutes_min_l5": 33.0,
-   "titulaire": true,
-   "adversaire": "UTAH",
-   "adversaire_id": "26",
-   "statut_blessure": null,
-   "commentaire_blessure": null,
-   "absents_coequipiers": [],
-   "notes_projection": [],
-   "proba_modele": 0.827
+   "proba_modele": 0.706,
+   "proba_marche_approx": 0.501
   },
   {
    "date": "2026-12-30",
@@ -4877,9 +4852,9 @@
    "eq": "DET",
    "m": "reb",
    "k": 8,
-   "cote": 1.77,
+   "cote": 1.79,
    "estim": false,
-   "p": 0.645,
+   "p": 0.643,
    "res": null,
    "projection_moyenne": 9.65,
    "minutes_projetees": 30.2,
@@ -4904,36 +4879,36 @@
     "risque blowout",
     "coéquipier(s) absent(s)"
    ],
-   "proba_modele": 0.703
+   "proba_modele": 0.703,
+   "proba_marche_approx": 0.532
   },
   {
    "date": "2026-12-30",
    "ticket": "solide",
-   "eid": "401910222",
-   "aid": "4711294",
-   "nom": "Matas Buzelis",
-   "eq": "CHI",
-   "m": "pts",
-   "k": 10,
-   "cote": 1.3,
+   "eid": "401910224",
+   "aid": "3136195",
+   "nom": "Karl-Anthony Towns",
+   "eq": "NY",
+   "m": "reb",
+   "k": 11,
+   "cote": 1.32,
    "estim": false,
-   "p": 0.792,
+   "p": 0.79,
    "res": null,
-   "projection_moyenne": 14.21,
-   "minutes_projetees": 27.9,
-   "minutes_l5": 27.4,
-   "minutes_std_l5": 3.7,
-   "minutes_min_l5": 22.0,
+   "projection_moyenne": 14.32,
+   "minutes_projetees": 35.9,
+   "minutes_l5": 35.4,
+   "minutes_std_l5": 1.6,
+   "minutes_min_l5": 33.0,
    "titulaire": true,
-   "adversaire": "BOS",
-   "adversaire_id": "2",
+   "adversaire": "UTAH",
+   "adversaire_id": "26",
    "statut_blessure": null,
    "commentaire_blessure": null,
    "absents_coequipiers": [],
-   "notes_projection": [
-    "back-to-back"
-   ],
-   "proba_modele": 0.824
+   "notes_projection": [],
+   "proba_modele": 0.827,
+   "proba_marche_approx": 0.722
   },
   {
    "date": "2026-12-30",
@@ -4962,7 +4937,48 @@
    "notes_projection": [
     "risque blowout"
    ],
-   "proba_modele": 0.762
+   "proba_modele": 0.762,
+   "proba_marche_approx": 0.671
+  },
+  {
+   "date": "2026-12-30",
+   "ticket": "solide",
+   "eid": "401910220",
+   "aid": "5107199",
+   "nom": "Daniss Jenkins",
+   "eq": "DET",
+   "m": "pts",
+   "k": 12,
+   "cote": 1.42,
+   "estim": false,
+   "p": 0.729,
+   "res": null,
+   "projection_moyenne": 17.89,
+   "minutes_projetees": 32.1,
+   "minutes_l5": 30.8,
+   "minutes_std_l5": 5.7,
+   "minutes_min_l5": 21.0,
+   "titulaire": true,
+   "adversaire": "NO",
+   "adversaire_id": "3",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "3908845",
+     "nom": "John Collins",
+     "statut": "Out",
+     "commentaire": "Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Athletic reports."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "risque blowout",
+    "défense adverse faible",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.76,
+   "proba_marche_approx": 0.671
   }
  ],
  "tickets": [
@@ -10862,183 +10878,8 @@
   },
   {
    "date": "2026-12-30",
-   "type": "fun",
-   "cote": 30.83,
-   "legs": [
-    {
-     "date": "2026-12-30",
-     "ticket": "fun",
-     "eid": "401910220",
-     "aid": "5107199",
-     "nom": "Daniss Jenkins",
-     "eq": "DET",
-     "m": "tpm",
-     "k": 3,
-     "cote": 2.23,
-     "estim": false,
-     "p": 0.524,
-     "res": null,
-     "projection_moyenne": 3.14,
-     "minutes_projetees": 32.1,
-     "minutes_l5": 30.8,
-     "minutes_std_l5": 5.7,
-     "minutes_min_l5": 21.0,
-     "titulaire": true,
-     "adversaire": "NO",
-     "adversaire_id": "3",
-     "statut_blessure": null,
-     "commentaire_blessure": null,
-     "absents_coequipiers": [
-      {
-       "aid": "3908845",
-       "nom": "John Collins",
-       "statut": "Out",
-       "commentaire": "Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Athletic reports."
-      }
-     ],
-     "notes_projection": [
-      "minutes boostées (absents)",
-      "risque blowout",
-      "défense adverse faible",
-      "coéquipier(s) absent(s)"
-     ],
-     "proba_modele": 0.576
-    },
-    {
-     "date": "2026-12-30",
-     "ticket": "fun",
-     "eid": "401910221",
-     "aid": "5160992",
-     "nom": "Alex Sarr",
-     "eq": "WSH",
-     "m": "tpm",
-     "k": 2,
-     "cote": 2.03,
-     "estim": false,
-     "p": 0.563,
-     "res": null,
-     "projection_moyenne": 2.08,
-     "minutes_projetees": 31.5,
-     "minutes_l5": 29.8,
-     "minutes_std_l5": 1.9,
-     "minutes_min_l5": 27.0,
-     "titulaire": true,
-     "adversaire": "TOR",
-     "adversaire_id": "28",
-     "statut_blessure": null,
-     "commentaire_blessure": null,
-     "absents_coequipiers": [
-      {
-       "aid": "6583",
-       "nom": "Anthony Davis",
-       "statut": "Out",
-       "commentaire": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports."
-      },
-      {
-       "aid": "5144126",
-       "nom": "Will Riley",
-       "statut": "Out",
-       "commentaire": "Riley (migraine) has been ruled out for Wednesday's game at Toronto."
-      }
-     ],
-     "notes_projection": [
-      "minutes boostées (absents)",
-      "défense adverse faible",
-      "coéquipier(s) absent(s)"
-     ],
-     "proba_modele": 0.614
-    },
-    {
-     "date": "2026-12-30",
-     "ticket": "fun",
-     "eid": "401910222",
-     "aid": "4065648",
-     "nom": "Jayson Tatum",
-     "eq": "BOS",
-     "m": "pts",
-     "k": 27,
-     "cote": 1.87,
-     "estim": false,
-     "p": 0.581,
-     "res": null,
-     "projection_moyenne": 29.14,
-     "minutes_projetees": 34.0,
-     "minutes_l5": 34.2,
-     "minutes_std_l5": 4.1,
-     "minutes_min_l5": 30.0,
-     "titulaire": true,
-     "adversaire": "CHI",
-     "adversaire_id": "4",
-     "statut_blessure": null,
-     "commentaire_blessure": null,
-     "absents_coequipiers": [],
-     "notes_projection": [
-      "risque blowout",
-      "défense adverse faible"
-     ],
-     "proba_modele": 0.619
-    },
-    {
-     "date": "2026-12-30",
-     "ticket": "fun",
-     "eid": "401910224",
-     "aid": "3147657",
-     "nom": "Mikal Bridges",
-     "eq": "NY",
-     "m": "pra",
-     "k": 22,
-     "cote": 1.83,
-     "estim": false,
-     "p": 0.59,
-     "res": null,
-     "projection_moyenne": 25.33,
-     "minutes_projetees": 36.5,
-     "minutes_l5": 37.0,
-     "minutes_std_l5": 1.8,
-     "minutes_min_l5": 35.0,
-     "titulaire": true,
-     "adversaire": "UTAH",
-     "adversaire_id": "26",
-     "statut_blessure": null,
-     "commentaire_blessure": null,
-     "absents_coequipiers": [],
-     "notes_projection": [],
-     "proba_modele": 0.628
-    },
-    {
-     "date": "2026-12-30",
-     "ticket": "fun",
-     "eid": "401910223",
-     "aid": "4066383",
-     "nom": "Miles Bridges",
-     "eq": "PHX",
-     "m": "pts",
-     "k": 18,
-     "cote": 1.99,
-     "estim": false,
-     "p": 0.539,
-     "res": null,
-     "projection_moyenne": 19.1,
-     "minutes_projetees": 34.4,
-     "minutes_l5": 35.2,
-     "minutes_std_l5": 4.3,
-     "minutes_min_l5": 27.0,
-     "titulaire": true,
-     "adversaire": "PHI",
-     "adversaire_id": "20",
-     "statut_blessure": null,
-     "commentaire_blessure": null,
-     "absents_coequipiers": [],
-     "notes_projection": [],
-     "proba_modele": 0.572
-    }
-   ],
-   "res": null
-  },
-  {
-   "date": "2026-12-30",
    "type": "safe",
-   "cote": 1.46,
+   "cote": 1.74,
    "legs": [
     {
      "date": "2026-12-30",
@@ -11081,7 +10922,8 @@
       "minutes boostées (absents)",
       "coéquipier(s) absent(s)"
      ],
-     "proba_modele": 0.922
+     "proba_modele": 0.922,
+     "proba_marche_approx": 0.787
     },
     {
      "date": "2026-12-30",
@@ -11092,9 +10934,9 @@
      "eq": "NY",
      "m": "pts",
      "k": 15,
-     "cote": 1.21,
+     "cote": 1.2,
      "estim": false,
-     "p": 0.864,
+     "p": 0.866,
      "res": null,
      "projection_moyenne": 22.28,
      "minutes_projetees": 35.9,
@@ -11108,7 +10950,38 @@
      "commentaire_blessure": null,
      "absents_coequipiers": [],
      "notes_projection": [],
-     "proba_modele": 0.905
+     "proba_modele": 0.905,
+     "proba_marche_approx": 0.794
+    },
+    {
+     "date": "2026-12-30",
+     "ticket": "safe",
+     "eid": "401910222",
+     "aid": "4711294",
+     "nom": "Matas Buzelis",
+     "eq": "CHI",
+     "m": "pra",
+     "k": 15,
+     "cote": 1.2,
+     "estim": false,
+     "p": 0.842,
+     "res": null,
+     "projection_moyenne": 21.56,
+     "minutes_projetees": 27.9,
+     "minutes_l5": 27.4,
+     "minutes_std_l5": 3.7,
+     "minutes_min_l5": 22.0,
+     "titulaire": true,
+     "adversaire": "BOS",
+     "adversaire_id": "2",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "back-to-back"
+     ],
+     "proba_modele": 0.868,
+     "proba_marche_approx": 0.794
     }
    ],
    "res": null
