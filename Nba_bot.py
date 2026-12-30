@@ -48,9 +48,9 @@ SOLIDES_COTE_MIN = 1.30
 SOLIDES_VALUE_MIN = 0.02        # proba x cote >= 1.02
 SOLIDES_MAX_PAR_MATCH = 2
 
-FUN_COTE_CIBLE = 30.0           # v1.2 : cote totale visée (30 minimum, plus de cible 50 ni 8)
-FUN_LEGS = (4, 5, 6, 7)         # jusqu'à 7 sélections, 1 par match ; un soir à 6-7 matchs peut viser 30
-FUN_LEGS_REPLI = 3              # s'il n'y a que 3 matchs propres, on publie un ticket court plutôt que rien
+FUN_COTE_CIBLE = 250.0          # plancher strict : aucun ticket Fun sous cette cote totale
+FUN_LEGS = (4, 5, 6, 7, 8)      # jusqu'à 8 sélections, une par match
+FUN_LEGS_REPLI = 3              # trois jambes possibles seulement si le plancher strict est atteint
 FUN_COTE_LEG = (1.65, 8.0)      # lignes un peu plus hautes (souvent 1.80-2.50) pour construire la cote
 FUN_PROBA_LEG_MIN = 0.50        # v1.2 : 50 % (plus de pile-ou-face à 22 %) ; 45 % trop fragile
 FUN_VALUE_MIN = -0.04           # le modèle ne doit pas être (beaucoup) moins optimiste que le book
@@ -84,10 +84,9 @@ MOTS_MINUTES_LIMITEES = (
     "returning from", "return from injury", "re-evaluation",
 )
 
-CALIBRATION = 0.92              # mesuré : 94 % annoncés -> 89 % réels avant correction
-POIDS_MODELE = 0.65             # proba finale = 65 % modèle + 35 % marché (cote DK sans marge)
-MARGE_BOOK = 0.05               # marge moyenne DK sur les paliers
-MARGE_ESTIM = 0.07              # marge ajoutée pour une cote estimée
+CALIBRATION = 0.92              # retrait provisoire de surconfiance, à valider hors échantillon
+POIDS_MODELE = 0.65             # proba affichée = 65 % modèle + 35 % estimation implicite du marché
+MARGE_BOOK = 0.05               # approximation forfaitaire; prix over/under appariés indisponibles
 ECART_MAX_MARCHE = 0.25         # modèle et cote DK en désaccord de plus de 25 pts : sélection écartée
                                 # (ligne douteuse ou info que le modèle n'a pas : blessure, minutes…)
 
@@ -107,6 +106,7 @@ HISTORIQUE = "historique_nba.json"
 DOSSIER = "data_nba"
 CACHE_BOX = os.path.join(DOSSIER, "box_nba.json")
 WORKERS = 6
+CACHE_SCHEMA = 2                 # invalide une fois les dates cachees par l'ancien bug de résumés manquants
 # ======================================================
 
 ESPN_SITE = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba"
@@ -126,7 +126,6 @@ TYPES_LIGNE = {"1": "pts", "3": "reb", "2": "ast", "90": "pra", "4": "tpm"}   # 
 NOM_MARCHE = {"pts": "points", "reb": "rebonds", "ast": "passes", "pra": "PRA (pts+reb+pas)", "tpm": "paniers à 3 pts"}
 COURT_MARCHE = {"pts": "pts", "reb": "reb", "ast": "pas", "pra": "PRA", "tpm": "3pts"}
 EMOJI_MARCHE = {"pts": "🎯", "reb": "🧱", "ast": "🤝", "pra": "📦", "tpm": "👌"}
-PLANCHER_ESTIM = {"pts": 8, "reb": 4, "ast": 3, "tpm": 1, "pra": 15}
 STATUTS_EXCLUS = ("out", "doubtful", "questionable", "suspension", "suspended")
 JOURS = ["LUNDI", "MARDI", "MERCREDI", "JEUDI", "VENDREDI", "SAMEDI", "DIMANCHE"]
 MOIS = ["", "JANVIER", "FÉVRIER", "MARS", "AVRIL", "MAI", "JUIN", "JUILLET", "AOÛT",
@@ -186,9 +185,12 @@ def charger_cache():
         c.setdefault("games", {})
         c.setdefault("noms", {})
         c.setdefault("dates_ok", [])
+        if c.get("schema") != CACHE_SCHEMA:
+            c["dates_ok"] = []
+            c["schema"] = CACHE_SCHEMA
         return c
     except Exception:
-        return {"saison": None, "games": {}, "noms": {}, "dates_ok": []}
+        return {"schema": CACHE_SCHEMA, "saison": None, "games": {}, "noms": {}, "dates_ok": []}
 
 
 def sauver_cache(c):
@@ -267,8 +269,12 @@ def compacter_resume(gid, d):
 
 def maj_cache(cache, aujourdhui_et, debut_saison):
     """Ajoute au cache tous les matchs terminés de la saison (seulement les nouveaux)."""
+    if cache.get("schema") != CACHE_SCHEMA:
+        cache["schema"] = CACHE_SCHEMA
+        cache["dates_ok"] = []
     if cache.get("saison") != debut_saison.isoformat():
-        cache.update({"saison": debut_saison.isoformat(), "games": {}, "noms": {}, "dates_ok": []})
+        cache.update({"schema": CACHE_SCHEMA, "saison": debut_saison.isoformat(),
+                      "games": {}, "noms": {}, "dates_ok": []})
     faits = set(cache["dates_ok"])
     jour = debut_saison
     a_charger = []
@@ -283,21 +289,24 @@ def maj_cache(cache, aujourdhui_et, debut_saison):
         sb = scoreboard(j)
         return j, sb.get("events") if sb else None
 
+    dates_candidats = {}
     with ThreadPoolExecutor(WORKERS) as ex:
         for j, evs in ex.map(scan, jours_scannes):
             if evs is None:
                 continue
             tous_finis = True
+            matchs_jour = set()
             for e in evs:
                 if (e.get("season") or {}).get("type") not in (2, 3, 5):
                     continue
                 if not e["competitions"][0]["status"]["type"].get("completed"):
                     tous_finis = False
                     continue
+                matchs_jour.add(e["id"])
                 if e["id"] not in cache["games"]:
                     a_charger.append(e["id"])
             if tous_finis:
-                faits.add(j.isoformat())
+                dates_candidats[j.isoformat()] = matchs_jour
 
     def charge(gid):
         return gid, get_json(f"{ESPN_SITE}/summary", {"event": gid}, timeout=30)
@@ -312,6 +321,9 @@ def maj_cache(cache, aujourdhui_et, debut_saison):
             if rec:
                 cache["games"][gid] = rec
                 cache["noms"].update(noms)
+    for iso, matchs_jour in dates_candidats.items():
+        if matchs_jour.issubset(cache["games"]):
+            faits.add(iso)
     cache["dates_ok"] = sorted(faits)
     return cache
 
@@ -910,25 +922,14 @@ def implicite(cote):
     return min(1 / cote / (1 + MARGE_BOOK + (0.03 if cote >= 3 else 0)), 0.99)
 
 
-def proba_finale(k, mu, disp, vals10, cote, estimee):
+def proba_finale(k, mu, disp, vals10, cote):
     p_nb = proba_au_moins(k, mu, disp)
     hits = sum(1 for v in vals10 if v >= k)
     p_emp = (hits + 3 * p_nb) / (len(vals10) + 3) if vals10 else p_nb
     p_mod = 0.75 * p_nb + 0.25 * p_emp
-    p_mod = 0.5 + (p_mod - 0.5) * CALIBRATION        # calibré sur la saison (le brut était trop sûr de lui)
-    if estimee or not cote:
-        return p_mod, p_mod
-    return POIDS_MODELE * p_mod + (1 - POIDS_MODELE) * implicite(cote), p_mod
-
-
-def paliers_estimes(mu, disp, m):
-    """Sans ligne DK : paliers type Stake (≈ 55-90 % et 25-50 %) avec cote estimée."""
-    res = {}
-    for k in range(max(1, PLANCHER_ESTIM[m]), int(mu * 2.2) + 2):
-        p = proba_au_moins(k, mu, disp)
-        if 0.25 <= p <= 0.90:
-            res[k] = round(max(1.01, 1 / p / (1 + MARGE_ESTIM)), 2)
-    return res
+    p_mod = 0.5 + (p_mod - 0.5) * CALIBRATION        # retrait provisoire de surconfiance, non validé hors échantillon
+    p_marche = implicite(cote)
+    return POIDS_MODELE * p_mod + (1 - POIDS_MODELE) * p_marche, p_mod, p_marche
 
 
 # ---------------------------------------------------------------- CANDIDATS
@@ -981,7 +982,9 @@ def candidats(idx, matchs, props, statuts, commentaires=None):
     res = []
     for mt in matchs:
         pm = props.get(mt["id"]) or {}
-        estime_match = not pm
+        if not pm:
+            print(f"Aucune cote réelle DraftKings pour {mt['ext']['abr']}@{mt['dom']['abr']} : match ignoré")
+            continue
         for cote_eq in ("dom", "ext"):
             tid = mt[cote_eq]["id"]
             adv = mt["ext" if cote_eq == "dom" else "dom"]
@@ -992,30 +995,28 @@ def candidats(idx, matchs, props, statuts, commentaires=None):
                 if not pr:
                     continue
                 lignes = pm.get(aid)
-                if not lignes and not estime_match:
-                    continue                    # DK n'a pas de ligne : joueur pas assez sûr
+                if not lignes:
+                    continue                    # aucune ligne réelle pour ce joueur
                 for m in ("pts", "reb", "ast", "pra", "tpm"):
                     mu, disp, mp, notes = projeter(idx, pr, m, mt, cote_eq == "dom", ctx)
                     if mp < MINUTES_MIN:
                         break
                     paliers = (lignes or {}).get(m)
-                    estimee = paliers is None
-                    if estimee:
-                        if not estime_match:
-                            continue
-                        paliers = paliers_estimes(mu, disp, m)
+                    if not paliers:
+                        continue                # aucun palier réel pour ce marché
                     for k, cote in paliers.items():
                         if cote < COTE_MIN:
                             continue
-                        p, p_mod = proba_finale(k, mu, disp, pr[m]["vals10"], cote, estimee)
-                        if not estimee and abs(p_mod - implicite(cote)) > ECART_MAX_MARCHE:
+                        p, p_mod, p_marche = proba_finale(k, mu, disp, pr[m]["vals10"], cote)
+                        if abs(p_mod - implicite(cote)) > ECART_MAX_MARCHE:
                             continue
                         res.append({
                             "eid": mt["id"], "aid": aid, "nom": noms.get(aid, [aid])[0],
                             "eq": mt[cote_eq]["abr"], "adv": adv["abr"], "adv_id": adv["id"],
                             "dom": cote_eq == "dom",
-                            "m": m, "k": int(k), "cote": cote, "estim": estimee,
-                            "p": p, "p_mod": p_mod, "value": p * cote - 1, "mu": mu, "mp": mp,
+                            "m": m, "k": int(k), "cote": cote, "estim": False,
+                            "p": p, "p_mod": p_mod, "p_marche": p_marche,
+                            "value": p * cote - 1, "mu": mu, "mp": mp,
                             "moy10": pr[m]["10"], "hits10": sum(1 for v in pr[m]["vals10"] if v >= k),
                             "n10": len(pr[m]["vals10"]), "notes": notes, "statut": st,
                             "commentaire": commentaires.get(aid, ""),
@@ -1071,7 +1072,7 @@ def combine_fun(cands, exclure=(), prefer_exclure=()):
     exclure : joueurs interdits (déjà sur le ticket safe).
     prefer_exclure : joueurs déjà en solides, écartés s'il reste une autre option dans le match.
     Si un match n'a aucune autre jambe recevable, on les garde (ticket plus long, pas de jambe faible).
-    S'il n'y a pas assez de matchs solides pour viser 30, on rend le meilleur ticket propre (3+) ou rien.
+    Tous les marchés disponibles sont permis. Si aucune combinaison admissible n'atteint le plancher, aucun ticket n'est rendu.
     """
     interdits = set(exclure)
     ok = [c for c in cands if FUN_COTE_LEG[0] <= c["cote"] <= FUN_COTE_LEG[1]
@@ -1116,20 +1117,18 @@ def combine_fun(cands, exclure=(), prefer_exclure=()):
         tailles = {n_matchs}          # ticket plus court, la cible 30 ne sera en général pas atteinte
     else:
         tailles = set()               # pas assez de matchs propres : on ne comble pas avec une jambe faible
-    meilleur, repli = None, None
+    meilleur = None
     for (n, b), (lp, lc, legs) in etats.items():
         if n not in tailles:
             continue
-        if lc >= cible - 1e-9:
-            if meilleur is None or lp > meilleur[0]:
-                meilleur = (lp, lc, legs)
-        elif repli is None or lc > repli[1]:
-            repli = (lp, lc, legs)
-    choix = meilleur or repli
-    if not choix:
+        if lc < cible - 1e-9:
+            continue
+        if meilleur is None or lp > meilleur[0]:
+            meilleur = (lp, lc, legs)
+    if not meilleur:
         return [], False
-    legs = sorted(choix[2], key=lambda c: c["debut"])
-    return legs, meilleur is not None
+    legs = sorted(meilleur[2], key=lambda c: c["debut"])
+    return legs, True
 
 
 def cote_totale(legs):
@@ -1164,7 +1163,8 @@ def bloc_leg(i, c, numero=True):
     puce = (f"{i}\ufe0f\u20e3" if i < 10 else f"{i}.") if numero else "▫️"
     lieu = "vs" if c["dom"] else "@"
     l1 = f"{puce} <b>{esc(c['nom'])}</b> ({c['eq']}) · {EMOJI_MARCHE[c['m']]} {libelle(c)}"
-    l2 = (f"   {lieu} {c['adv']} · {heure_paris(c['debut'])} · 📊 {round(c['p'] * 100)} % · 💰 {fmt_cote(c)}")
+    l2 = (f"   {lieu} {c['adv']} · {heure_paris(c['debut'])} · 📊 {round(c['p'] * 100)} % affiché "
+          f"(modèle {round(c.get('p_mod', c['p']) * 100)} %) · 💰 {fmt_cote(c)}")
     l3 = f"   📈 moy. 10 derniers : {c['moy10']:.1f} · {c['hits10']}/{c['n10']} au-dessus"
     if c["notes"]:
         l3 += " · " + ", ".join(c["notes"][:2])
@@ -1197,7 +1197,7 @@ def message_principal(jour_et, nb_matchs, solides, fun, fun_ok, safe, bilan, sou
                   f"(pas de jambe faible juste pour gonfler la cote).</i>"]
         L += ["<i>Ticket fun : petite mise.</i>"]
     else:
-        L += ["Pas assez de matchs / sélections pour un combiné cohérent."]
+        L += [f"Aucun ticket Fun : pas de combinaison admissible à la cote minimale de {FUN_COTE_CIBLE:g}."]
     L += ["", f"🛡️ <b>TICKET SAFE</b> ({len(safe)} sélections)" if safe else "🛡️ <b>TICKET SAFE</b>"]
     if safe:
         for i, c in enumerate(safe, 1):
@@ -1246,10 +1246,21 @@ def texte_x(fun, fun_ok):
 
 
 # ---------------------------------------------------------------- TELEGRAM
-def envoyer_telegram(textes):
+def dry_run_actif(value=None):
+    """Mode sans envoi ni persistance; actif par défaut, désactivé explicitement avec NBA_DRY_RUN=false."""
+    if value is None:
+        value = os.environ.get("NBA_DRY_RUN")
+    if value is None or not str(value).strip():
+        return True
+    return str(value).strip().lower() in {"1", "true", "yes", "on"}
+
+
+def envoyer_telegram(textes, dry_run=None):
     token = os.environ.get("TELEGRAM_TOKEN", "").strip()
     chat = (os.environ.get("TELEGRAM_CHAT_ID") or os.environ.get("CHAT_ID") or "").strip()
-    if not token or not chat or os.environ.get("NBA_DRY_RUN"):
+    if dry_run is None:
+        dry_run = dry_run_actif()
+    if not token or not chat or dry_run:
         for t in textes:
             print(t)
             print("-" * 40)
@@ -1322,7 +1333,8 @@ def pick_dict(c, jour, ticket):
             "commentaire_blessure": c.get("commentaire") or None,
             "absents_coequipiers": c.get("absents_coequipiers", []),
             "notes_projection": c.get("notes", []),
-            "proba_modele": round(c["p_mod"], 3) if c.get("p_mod") is not None else None}
+            "proba_modele": round(c["p_mod"], 3) if c.get("p_mod") is not None else None,
+            "proba_marche_approx": round(c["p_marche"], 3) if c.get("p_marche") is not None else None}
 
 
 def journaliser(h, jour, solides, fun, safe):
@@ -1414,8 +1426,10 @@ def faire_bilan(h, aujourdhui):
 
 
 # ---------------------------------------------------------------- MAIN
-def main():
+def main(dry_run=None):
+    dry_run = dry_run_actif(dry_run)
     t0 = time.time()
+    print("Mode simulation : aucun message ni fichier sauvegardé" if dry_run else "Mode réel activé")
     maintenant = datetime.now(timezone.utc)
     jour_et = maintenant.astimezone(TZ_ET).date()
     matchs, debut_saison = matchs_du_soir(maintenant)
@@ -1425,7 +1439,8 @@ def main():
 
     cache = charger_cache()
     cache = maj_cache(cache, jour_et, debut_saison)
-    sauver_cache(cache)
+    if not dry_run:
+        sauver_cache(cache)
     idx = construire_index(cache)
     print(f"Box scores en cache : {len(cache['games'])} matchs · pace ligue {idx['ligue_pace']:.1f}")
 
@@ -1440,8 +1455,8 @@ def main():
         if bilan:
             msgs.append(bilan)
         msgs.append("🏀 <b>NBA</b> : pas de match cette nuit. Repos 😴")
-        envoyer_telegram(msgs)
-        if historique is not None:
+        envoyer_telegram(msgs, dry_run=dry_run)
+        if historique is not None and not dry_run:
             sauver_historique(historique)
         return
 
@@ -1479,9 +1494,9 @@ def main():
     tx = texte_x(fun, fun_ok)
     if tx:
         textes.append("📲 <b>TEXTE X</b> (appuie dessus pour copier)\n\n<code>" + esc(tx) + "</code>")
-    envoyer_telegram(textes)
+    envoyer_telegram(textes, dry_run=dry_run)
 
-    if historique is not None:
+    if historique is not None and not dry_run:
         journaliser(historique, matchs[0]["jour_et"].isoformat(), solides, fun, safe)
         sauver_historique(historique)
     print(f"Terminé en {time.time() - t0:.0f} s")

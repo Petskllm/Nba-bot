@@ -16,6 +16,7 @@ class HistoryContextTests(unittest.TestCase):
             "estim": False,
             "p": 0.6824,
             "p_mod": 0.6617,
+            "p_marche": 0.5432,
             "mu": 22.456,
             "mp": 34.56,
             "min_5": 32.24,
@@ -47,6 +48,7 @@ class HistoryContextTests(unittest.TestCase):
             self.assertEqual(record["absents_coequipiers"][0]["nom"], "Teammate")
             self.assertEqual(record["projection_moyenne"], 22.46)
             self.assertEqual(record["proba_modele"], 0.662)
+            self.assertEqual(record["proba_marche_approx"], 0.543)
 
 
     def test_legacy_candidate_without_context_fields_is_still_supported(self):
@@ -67,6 +69,7 @@ class HistoryContextTests(unittest.TestCase):
         self.assertIsNone(record["minutes_projetees"])
         self.assertIsNone(record["adversaire"])
         self.assertIsNone(record["statut_blessure"])
+        self.assertIsNone(record["proba_marche_approx"])
         self.assertEqual(record["absents_coequipiers"], [])
         self.assertEqual(record["notes_projection"], [])
 

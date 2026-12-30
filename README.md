@@ -1,6 +1,12 @@
 # NBA bot
 
-Bot de pronostics NBA : analyses et sélections publiées sur Telegram/X.
+Bot de pronostics NBA : analyses envoyées sur Telegram en mode réel, avec texte X à copier.
+
+## Exécution sûre
+
+Le mode simulation est activé par défaut. Il calcule les analyses et imprime les messages, sans envoyer de Telegram ni écrire le cache ou l’historique. Dans GitHub Actions, l’entrée `dry_run` est cochée par défaut. Pour une exécution réelle, décoche-la explicitement; cette exécution peut envoyer Telegram et mettre à jour le dépôt.
+
+Le bot ne fabrique pas de cote lorsque DraftKings/ESPN ne fournit pas de ligne réelle : le marché ou le match concerné est ignoré. Le texte distingue la probabilité affichée (mélange modèle/marché) de la probabilité propre au modèle.
 
 ## Mesurer les performances
 
@@ -10,16 +16,16 @@ python backtest.py --min 30            # minimum de sélections tranchées par g
 python backtest.py --json              # sortie JSON (pour un suivi automatisé)
 ```
 
-Le backtest lit les pronostics solides dans `historique_nba.json['picks']` et ajoute séparément les jambes des tickets safe/fun depuis `historique_nba.json['tickets'][].legs`. Les groupes global, par ticket et par marché portent sur ces **sélections individuelles**; chaque sélection n'est comptée qu'une fois, même si elle apparaît dans les deux sources. Le hit-rate, la calibration, le Brier score et le ROI à mise fixe sont donc des métriques de jambes/sélections, pas de combinés.
+Le backtest lit les pronostics solides dans `historique_nba.json['picks']` et les jambes safe/fun depuis `historique_nba.json['tickets'][].legs`. Un même pari n'est compté qu'une fois dans le global, tout en restant attribué à chacun des tickets où il apparaît. Les résultats incluent un intervalle de Wilson à 95 %, les métriques de la probabilité affichée, de `proba_modele` et de la probabilité marché approximative quand elles existent. Cette dernière utilise une marge forfaitaire, faute de prix over/under appariés; ce n'est pas un vrai retrait de marge bookmaker. Les groupes et ROI portent sur des **sélections individuelles**, pas sur des combinés.
 
 Le résultat d'un combiné et son ROI ne sont pas calculés. Un backtest fiable de combinés doit exploiter les résultats observés du ticket et les cotes réellement jouées, et ne peut pas être déduit du simple bilan de ses jambes. Si ces données ne sont pas disponibles ou suffisantes, aucun ROI de combinaison n'est rapporté.
 
 ## Roadmap
 
-- Modèle de **minutes projetées** (titulaire, retours de coéquipiers) au lieu des minutes moyennes L5
-- Défense adverse par poste précis plutôt que par groupe G/F/C
+- Validation chronologique hors échantillon pour calibrer les probabilités sans surajustement
+- Meilleure mesure de la qualité des cotes et de la marge bookmaker à partir de prix over/under appariés
 - Rotation de l'historique (90 jours glissants) pour éviter l'inflation du dépôt
-- Backtest hebdomadaire automatique en Actions (`nba-backtest.yml`), disponible comme artefact pendant 30 jours
+- Déclenchement hebdomadaire du backtest Actions (`nba-backtest.yml`), actuellement manuel; artefact conservé 30 jours
 
 ## Avertissement
 

@@ -2,6 +2,12 @@ name: Bot NBA props
 
 on:
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Simuler sans Telegram ni sauvegarde; décocher pour une exécution réelle"
+        required: false
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -32,40 +38,49 @@ jobs:
           command -v pdftotext || { echo "ERREUR : pdftotext manquant"; exit 1; }
 
       - name: Tester le backtest et l’historique des pronostics
-        run: python -m unittest -v test_backtest.py test_history_context.py
+        run: python -m unittest discover -v
+
+      - name: Vérifier les secrets Telegram en mode réel
+        if: inputs.dry_run != true
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID || secrets.CHAT_ID }}
+        run: |
+          test -n "$TELEGRAM_TOKEN" || { echo "ERREUR : secret TELEGRAM_TOKEN manquant"; exit 1; }
+          test -n "$TELEGRAM_CHAT_ID" || { echo "ERREUR : secret TELEGRAM_CHAT_ID ou CHAT_ID manquant"; exit 1; }
 
       - name: Lancer le bot NBA
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID || secrets.CHAT_ID }}
+          NBA_DRY_RUN: ${{ inputs.dry_run }}
         run: python -u Nba_bot.py
 
-      - name: Verifier les picks du soir
+      - name: Vérifier la structure de l’historique
+        if: inputs.dry_run != true
         run: |
           python - <<'PY'
-          import json, sys, datetime
+          import json, sys
           with open("historique_nba.json", encoding="utf-8") as f:
-              picks = json.load(f)["picks"]
-          seuil = (datetime.datetime.utcnow().date() - datetime.timedelta(days=1)).isoformat()
-          recents = [p for p in picks if p.get("date", "") >= seuil]
-          if not recents:
-              print("ALERTE : aucun pick produit récemment.")
+              historique = json.load(f)
+          if not isinstance(historique, dict) or not isinstance(historique.get("picks"), list) or not isinstance(historique.get("tickets"), list):
+              print("ERREUR : structure de l’historique NBA invalide.")
               sys.exit(1)
-          print("OK : %d pick(s) récent(s) trouvé(s)." % len(recents))
+          print("OK : historique JSON lisible (%d picks, %d tickets)." % (len(historique["picks"]), len(historique["tickets"])))
           PY
 
       - name: Sauvegarder historique
-        if: always()
+        if: success() && inputs.dry_run != true
         run: |
           git config user.name "bot-nba"
           git config user.email "bot-nba@users.noreply.github.com"
-          git pull --rebase --autostash || true
-          git add historique_nba.json data_nba/ 2>/dev/null || true
+          git pull --rebase --autostash
+          git add historique_nba.json data_nba/
           git diff --cached --quiet || git commit -m "Suivi NBA $(date +%F)"
-          git push
+          git push origin "HEAD:${GITHUB_REF_NAME}"
 
       - name: Alerte Telegram en cas d'echec
-        if: failure()
+        if: failure() && inputs.dry_run != true
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID || secrets.CHAT_ID }}
