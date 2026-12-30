@@ -48,10 +48,9 @@ SOLIDES_COTE_MIN = 1.30
 SOLIDES_VALUE_MIN = 0.02        # proba x cote >= 1.02
 SOLIDES_MAX_PAR_MATCH = 2
 
-FUN_COTE_CIBLE = 250.0          # plancher strict : aucun ticket Fun sous cette cote totale
 FUN_LEGS = (4, 5, 6, 7, 8)      # jusqu'à 8 sélections, une par match
-FUN_LEGS_REPLI = 3              # trois jambes possibles seulement si le plancher strict est atteint
-FUN_COTE_LEG = (1.65, 8.0)      # lignes un peu plus hautes (souvent 1.80-2.50) pour construire la cote
+FUN_LEGS_REPLI = 3              # ticket possible à 3 jambes si moins de 4 matchs sont recevables
+FUN_COTE_LEG = (2.0, 8.0)       # cote individuelle réelle comprise entre 2.00 et 8.00
 FUN_PROBA_LEG_MIN = 0.50        # v1.2 : 50 % (plus de pile-ou-face à 22 %) ; 45 % trop fragile
 FUN_VALUE_MIN = -0.04           # le modèle ne doit pas être (beaucoup) moins optimiste que le book
 FUN_CHOIX_PAR_MATCH = 12
@@ -1067,12 +1066,13 @@ def ticket_safe(cands, exclure=()):
 
 
 def combine_fun(cands, exclure=(), prefer_exclure=()):
-    """Combinaison la plus probable (1 sélection par match) qui atteint FUN_COTE_CIBLE.
+    """Meilleure combinaison admissible, sans cote totale minimale.
 
     exclure : joueurs interdits (déjà sur le ticket safe).
     prefer_exclure : joueurs déjà en solides, écartés s'il reste une autre option dans le match.
     Si un match n'a aucune autre jambe recevable, on les garde (ticket plus long, pas de jambe faible).
-    Tous les marchés disponibles sont permis. Si aucune combinaison admissible n'atteint le plancher, aucun ticket n'est rendu.
+    Chaque cote individuelle doit être comprise entre 2.00 et 8.00. Une jambe par match,
+    jusqu'à 8; un ticket de 3 jambes reste possible si seulement 3 matchs sont recevables.
     """
     interdits = set(exclure)
     ok = [c for c in cands if FUN_COTE_LEG[0] <= c["cote"] <= FUN_COTE_LEG[1]
@@ -1093,41 +1093,31 @@ def combine_fun(cands, exclure=(), prefer_exclure=()):
         par_match[eid] = sans if sans else options
         if not par_match[eid]:
             del par_match[eid]
-    cible = math.log(FUN_COTE_CIBLE)
-    pas = 0.04
-    # état : (nb, case_cote) -> (log_p, log_cote, legs)
-    etats = {(0, 0): (0.0, 0.0, [])}
+    # état : nombre de jambes -> (log_p, jambes); maximise la probabilité pour la taille retenue.
+    etats = {0: (0.0, [])}
     nmax = max(FUN_LEGS)
     for eid, options in par_match.items():
         nouveaux = dict(etats)
-        for (n, b), (lp, lc, legs) in etats.items():
+        for n, (lp, legs) in etats.items():
             if n >= nmax:
                 continue
             for c in options:
-                nlc = lc + math.log(c["cote"])
-                cle = (n + 1, min(int(nlc / pas), int(cible / pas) + 1))
                 nlp = lp + math.log(c["p"])
-                if cle not in nouveaux or nouveaux[cle][0] < nlp:
-                    nouveaux[cle] = (nlp, nlc, legs + [c])
+                taille = n + 1
+                if taille not in nouveaux or nouveaux[taille][0] < nlp:
+                    nouveaux[taille] = (nlp, legs + [c])
         etats = nouveaux
     n_matchs = len(par_match)
     if n_matchs >= min(FUN_LEGS):
-        tailles = {n for n in FUN_LEGS if n <= n_matchs}
+        taille_retenue = min(n_matchs, nmax)
     elif n_matchs >= FUN_LEGS_REPLI:
-        tailles = {n_matchs}          # ticket plus court, la cible 30 ne sera en général pas atteinte
+        taille_retenue = n_matchs
     else:
-        tailles = set()               # pas assez de matchs propres : on ne comble pas avec une jambe faible
-    meilleur = None
-    for (n, b), (lp, lc, legs) in etats.items():
-        if n not in tailles:
-            continue
-        if lc < cible - 1e-9:
-            continue
-        if meilleur is None or lp > meilleur[0]:
-            meilleur = (lp, lc, legs)
+        return [], False             # moins de 3 matchs recevables : pas de ticket
+    meilleur = etats.get(taille_retenue)
     if not meilleur:
         return [], False
-    legs = sorted(meilleur[2], key=lambda c: c["debut"])
+    legs = sorted(meilleur[1], key=lambda c: c["debut"])
     return legs, True
 
 
@@ -1192,12 +1182,9 @@ def message_principal(jour_et, nb_matchs, solides, fun, fun_ok, safe, bilan, sou
         for i, c in enumerate(fun, 1):
             L += [bloc_leg(i, c)]
         L += ["", f"💰 Cote totale : <b>{cote_totale(fun):.2f}</b> · 📊 chance estimée ≈ {chance_totale(fun) * 100:.1f} %"]
-        if not fun_ok:
-            L += [f"<i>Pas de combinaison cohérente à {FUN_COTE_CIBLE:g}+ ce soir : voici la meilleure possible "
-                  f"(pas de jambe faible juste pour gonfler la cote).</i>"]
         L += ["<i>Ticket fun : petite mise.</i>"]
     else:
-        L += [f"Aucun ticket Fun : pas de combinaison admissible à la cote minimale de {FUN_COTE_CIBLE:g}."]
+        L += [f"Aucun ticket Fun : pas assez de sélections admissibles avec une cote individuelle de {FUN_COTE_LEG[0]:.2f} ou plus."]
     L += ["", f"🛡️ <b>TICKET SAFE</b> ({len(safe)} sélections)" if safe else "🛡️ <b>TICKET SAFE</b>"]
     if safe:
         for i, c in enumerate(safe, 1):

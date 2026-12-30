@@ -8,6 +8,10 @@ Le mode simulation est activé par défaut. Il calcule les analyses et imprime l
 
 Le bot ne fabrique pas de cote lorsque DraftKings/ESPN ne fournit pas de ligne réelle : le marché ou le match concerné est ignoré. Le texte distingue la probabilité affichée (mélange modèle/marché) de la probabilité propre au modèle.
 
+## Ticket Fun NBA
+
+Le Fun n'a pas de cote totale minimale : la cote combinée est affichée à titre informatif. Chaque jambe doit toutefois avoir une cote réelle comprise entre 2.00 et 8.00, avec une sélection par match et un maximum de 8 jambes. Un ticket de 3 jambes est possible si seulement 3 matchs sont admissibles; en dessous, aucun ticket n'est forcé. Les autres filtres d'analyse restent actifs.
+
 ## Mesurer les performances
 
 ```bash
