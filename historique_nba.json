@@ -4767,7 +4767,7 @@
    "cote": 1.52,
    "estim": false,
    "p": 0.766,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 23.29,
    "minutes_projetees": 37.4,
    "minutes_l5": 34.2,
@@ -4797,7 +4797,8 @@
     "coéquipier(s) absent(s)"
    ],
    "proba_modele": 0.841,
-   "proba_marche_approx": 0.627
+   "proba_marche_approx": 0.627,
+   "val": 26
   },
   {
    "date": "2026-12-30",
@@ -4811,7 +4812,7 @@
    "cote": 1.86,
    "estim": false,
    "p": 0.638,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 10.64,
    "minutes_projetees": 37.7,
    "minutes_l5": 34.4,
@@ -4841,7 +4842,8 @@
     "coéquipier(s) absent(s)"
    ],
    "proba_modele": 0.706,
-   "proba_marche_approx": 0.512
+   "proba_marche_approx": 0.512,
+   "val": 9
   },
   {
    "date": "2026-12-30",
@@ -4855,7 +4857,7 @@
    "cote": 1.33,
    "estim": false,
    "p": 0.788,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 14.32,
    "minutes_projetees": 35.9,
    "minutes_l5": 35.4,
@@ -4869,7 +4871,8 @@
    "absents_coequipiers": [],
    "notes_projection": [],
    "proba_modele": 0.827,
-   "proba_marche_approx": 0.716
+   "proba_marche_approx": 0.716,
+   "val": 13
   },
   {
    "date": "2026-12-30",
@@ -4883,7 +4886,7 @@
    "cote": 1.77,
    "estim": false,
    "p": 0.639,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 9.51,
    "minutes_projetees": 30.2,
    "minutes_l5": 29.0,
@@ -4908,7 +4911,8 @@
     "coéquipier(s) absent(s)"
    ],
    "proba_modele": 0.693,
-   "proba_marche_approx": 0.538
+   "proba_marche_approx": 0.538,
+   "val": 6
   },
   {
    "date": "2026-12-30",
@@ -4922,7 +4926,7 @@
    "cote": 1.5,
    "estim": false,
    "p": 0.703,
-   "res": null,
+   "res": "perdu",
    "projection_moyenne": 14.9,
    "minutes_projetees": 30.5,
    "minutes_l5": 31.4,
@@ -4938,7 +4942,8 @@
     "risque blowout"
    ],
    "proba_modele": 0.739,
-   "proba_marche_approx": 0.635
+   "proba_marche_approx": 0.635,
+   "val": 5
   },
   {
    "date": "2026-12-30",
@@ -4952,7 +4957,7 @@
    "cote": 1.47,
    "estim": false,
    "p": 0.71,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 4.03,
    "minutes_projetees": 34.9,
    "minutes_l5": 35.4,
@@ -4966,7 +4971,195 @@
    "absents_coequipiers": [],
    "notes_projection": [],
    "proba_modele": 0.743,
+   "proba_marche_approx": 0.648,
+   "val": 5
+  },
+  {
+   "date": "2026-12-31",
+   "ticket": "solide",
+   "eid": "401910232",
+   "aid": "4066457",
+   "nom": "Austin Reaves",
+   "eq": "LAL",
+   "m": "pts",
+   "k": 24,
+   "cote": 1.9,
+   "estim": false,
+   "p": 0.632,
+   "res": null,
+   "projection_moyenne": 28.27,
+   "minutes_projetees": 34.7,
+   "minutes_l5": 33.8,
+   "minutes_std_l5": 3.5,
+   "minutes_min_l5": 27.0,
+   "titulaire": true,
+   "adversaire": "NO",
+   "adversaire_id": "3",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [
+    "risque blowout",
+    "défense adverse faible"
+   ],
+   "proba_modele": 0.702,
+   "proba_marche_approx": 0.501
+  },
+  {
+   "date": "2026-12-31",
+   "ticket": "solide",
+   "eid": "401910234",
+   "aid": "3136195",
+   "nom": "Karl-Anthony Towns",
+   "eq": "NY",
+   "m": "reb",
+   "k": 11,
+   "cote": 1.33,
+   "estim": false,
+   "p": 0.792,
+   "res": null,
+   "projection_moyenne": 14.46,
+   "minutes_projetees": 35.3,
+   "minutes_l5": 36.2,
+   "minutes_std_l5": 1.2,
+   "minutes_min_l5": 35.0,
+   "titulaire": true,
+   "adversaire": "PHX",
+   "adversaire_id": "21",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [
+    "back-to-back"
+   ],
+   "proba_modele": 0.833,
+   "proba_marche_approx": 0.716
+  },
+  {
+   "date": "2026-12-31",
+   "ticket": "solide",
+   "eid": "401910227",
+   "aid": "4431680",
+   "nom": "Onyeka Okongwu",
+   "eq": "ATL",
+   "m": "pts",
+   "k": 12,
+   "cote": 1.31,
+   "estim": false,
+   "p": 0.798,
+   "res": null,
+   "projection_moyenne": 18.95,
+   "minutes_projetees": 29.8,
+   "minutes_l5": 29.8,
+   "minutes_std_l5": 4.2,
+   "minutes_min_l5": 25.0,
+   "titulaire": true,
+   "adversaire": "MIL",
+   "adversaire_id": "15",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [
+    "risque blowout"
+   ],
+   "proba_modele": 0.836,
+   "proba_marche_approx": 0.727
+  },
+  {
+   "date": "2026-12-31",
+   "ticket": "solide",
+   "eid": "401910230",
+   "aid": "4431671",
+   "nom": "Jaden McDaniels",
+   "eq": "MIN",
+   "m": "ast",
+   "k": 3,
+   "cote": 1.47,
+   "estim": false,
+   "p": 0.736,
+   "res": null,
+   "projection_moyenne": 4.36,
+   "minutes_projetees": 37.1,
+   "minutes_l5": 34.2,
+   "minutes_std_l5": 1.6,
+   "minutes_min_l5": 32.0,
+   "titulaire": true,
+   "adversaire": "DEN",
+   "adversaire_id": "7",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "4433247",
+     "nom": "Jonathan Kuminga",
+     "statut": "Out",
+     "commentaire": "Kuminga (right shoulder AC joint sprain) is expected to miss three to four weeks, per Shams Charania of ESPN."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.784,
    "proba_marche_approx": 0.648
+  },
+  {
+   "date": "2026-12-31",
+   "ticket": "solide",
+   "eid": "401910229",
+   "aid": "4702382",
+   "nom": "Tristan da Silva",
+   "eq": "ORL",
+   "m": "pts",
+   "k": 10,
+   "cote": 1.3,
+   "estim": false,
+   "p": 0.794,
+   "res": null,
+   "projection_moyenne": 14.79,
+   "minutes_projetees": 33.9,
+   "minutes_l5": 33.6,
+   "minutes_std_l5": 3.8,
+   "minutes_min_l5": 28.0,
+   "titulaire": true,
+   "adversaire": "IND",
+   "adversaire_id": "11",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.827,
+   "proba_marche_approx": 0.733
+  },
+  {
+   "date": "2026-12-31",
+   "ticket": "solide",
+   "eid": "401910233",
+   "aid": "4683778",
+   "nom": "Jared McCain",
+   "eq": "OKC",
+   "m": "pts",
+   "k": 15,
+   "cote": 1.38,
+   "estim": false,
+   "p": 0.763,
+   "res": null,
+   "projection_moyenne": 20.38,
+   "minutes_projetees": 32.6,
+   "minutes_l5": 32.4,
+   "minutes_std_l5": 1.4,
+   "minutes_min_l5": 31.0,
+   "titulaire": true,
+   "adversaire": "MIA",
+   "adversaire_id": "14",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [
+    "défense adverse faible"
+   ],
+   "proba_modele": 0.801,
+   "proba_marche_approx": 0.69
   }
  ],
  "tickets": [
@@ -10881,7 +11074,7 @@
      "cote": 2.21,
      "estim": false,
      "p": 0.524,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 3.13,
      "minutes_projetees": 32.1,
      "minutes_l5": 30.8,
@@ -10907,7 +11100,8 @@
       "coéquipier(s) absent(s)"
      ],
      "proba_modele": 0.575,
-     "proba_marche_approx": 0.431
+     "proba_marche_approx": 0.431,
+     "val": 3
     },
     {
      "date": "2026-12-30",
@@ -10921,7 +11115,7 @@
      "cote": 2.07,
      "estim": false,
      "p": 0.519,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 0.79,
      "minutes_projetees": 29.5,
      "minutes_l5": 29.6,
@@ -10946,7 +11140,8 @@
       "coéquipier(s) absent(s)"
      ],
      "proba_modele": 0.551,
-     "proba_marche_approx": 0.46
+     "proba_marche_approx": 0.46,
+     "val": 1
     },
     {
      "date": "2026-12-30",
@@ -10960,7 +11155,7 @@
      "cote": 2.09,
      "estim": false,
      "p": 0.506,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 14.9,
      "minutes_projetees": 30.5,
      "minutes_l5": 31.4,
@@ -10976,7 +11171,8 @@
       "risque blowout"
      ],
      "proba_modele": 0.533,
-     "proba_marche_approx": 0.456
+     "proba_marche_approx": 0.456,
+     "val": 5
     },
     {
      "date": "2026-12-30",
@@ -10990,7 +11186,7 @@
      "cote": 2.02,
      "estim": false,
      "p": 0.515,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 15.48,
      "minutes_projetees": 32.6,
      "minutes_l5": 32.0,
@@ -11006,7 +11202,8 @@
       "défense adverse solide"
      ],
      "proba_modele": 0.538,
-     "proba_marche_approx": 0.471
+     "proba_marche_approx": 0.471,
+     "val": 12
     },
     {
      "date": "2026-12-30",
@@ -11020,7 +11217,7 @@
      "cote": 2.02,
      "estim": false,
      "p": 0.535,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 0.93,
      "minutes_projetees": 34.6,
      "minutes_l5": 32.4,
@@ -11051,10 +11248,11 @@
       "coéquipier(s) absent(s)"
      ],
      "proba_modele": 0.569,
-     "proba_marche_approx": 0.471
+     "proba_marche_approx": 0.471,
+     "val": 0
     }
    ],
-   "res": null
+   "res": "perdu"
   },
   {
    "date": "2026-12-30",
@@ -11073,7 +11271,7 @@
      "cote": 1.21,
      "estim": false,
      "p": 0.875,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 23.29,
      "minutes_projetees": 37.4,
      "minutes_l5": 34.2,
@@ -11103,7 +11301,8 @@
       "coéquipier(s) absent(s)"
      ],
      "proba_modele": 0.922,
-     "proba_marche_approx": 0.787
+     "proba_marche_approx": 0.787,
+     "val": 26
     },
     {
      "date": "2026-12-30",
@@ -11117,7 +11316,7 @@
      "cote": 1.21,
      "estim": false,
      "p": 0.864,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 22.28,
      "minutes_projetees": 35.9,
      "minutes_l5": 35.4,
@@ -11131,7 +11330,8 @@
      "absents_coequipiers": [],
      "notes_projection": [],
      "proba_modele": 0.905,
-     "proba_marche_approx": 0.787
+     "proba_marche_approx": 0.787,
+     "val": 20
     },
     {
      "date": "2026-12-30",
@@ -11145,7 +11345,7 @@
      "cote": 1.22,
      "estim": false,
      "p": 0.84,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 36.13,
      "minutes_projetees": 37.7,
      "minutes_l5": 34.4,
@@ -11175,7 +11375,257 @@
       "coéquipier(s) absent(s)"
      ],
      "proba_modele": 0.872,
-     "proba_marche_approx": 0.781
+     "proba_marche_approx": 0.781,
+     "val": 27
+    }
+   ],
+   "res": "gagne",
+   "cote_reelle": 1.79
+  },
+  {
+   "date": "2026-12-31",
+   "type": "fun",
+   "cote": 39.83,
+   "legs": [
+    {
+     "date": "2026-12-31",
+     "ticket": "fun",
+     "eid": "401910226",
+     "aid": "4433287",
+     "nom": "Brandon Miller",
+     "eq": "CHA",
+     "m": "ast",
+     "k": 4,
+     "cote": 2.13,
+     "estim": false,
+     "p": 0.527,
+     "res": null,
+     "projection_moyenne": 3.92,
+     "minutes_projetees": 35.1,
+     "minutes_l5": 33.6,
+     "minutes_std_l5": 4.6,
+     "minutes_min_l5": 26.0,
+     "titulaire": true,
+     "adversaire": "SA",
+     "adversaire_id": "24",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "4066218",
+       "nom": "Grant Williams",
+       "statut": "Out",
+       "commentaire": "Williams (personal) has been ruled out for Thursday's game against the Spurs."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)"
+     ],
+     "proba_modele": 0.571,
+     "proba_marche_approx": 0.447
+    },
+    {
+     "date": "2026-12-31",
+     "ticket": "fun",
+     "eid": "401910229",
+     "aid": "4017837",
+     "nom": "Ivica Zubac",
+     "eq": "IND",
+     "m": "pts",
+     "k": 13,
+     "cote": 2.0,
+     "estim": false,
+     "p": 0.529,
+     "res": null,
+     "projection_moyenne": 13.63,
+     "minutes_projetees": 28.4,
+     "minutes_l5": 27.2,
+     "minutes_std_l5": 3.5,
+     "minutes_min_l5": 25.0,
+     "titulaire": true,
+     "adversaire": "ORL",
+     "adversaire_id": "19",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [],
+     "proba_modele": 0.557,
+     "proba_marche_approx": 0.476
+    },
+    {
+     "date": "2026-12-31",
+     "ticket": "fun",
+     "eid": "401910230",
+     "aid": "3032976",
+     "nom": "Rudy Gobert",
+     "eq": "MIN",
+     "m": "reb",
+     "k": 13,
+     "cote": 2.1,
+     "estim": false,
+     "p": 0.559,
+     "res": null,
+     "projection_moyenne": 14.43,
+     "minutes_projetees": 36.9,
+     "minutes_l5": 36.2,
+     "minutes_std_l5": 2.2,
+     "minutes_min_l5": 33.0,
+     "titulaire": true,
+     "adversaire": "DEN",
+     "adversaire_id": "7",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "4433247",
+       "nom": "Jonathan Kuminga",
+       "statut": "Out",
+       "commentaire": "Kuminga (right shoulder AC joint sprain) is expected to miss three to four weeks, per Shams Charania of ESPN."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.616,
+     "proba_marche_approx": 0.454
+    },
+    {
+     "date": "2026-12-31",
+     "ticket": "fun",
+     "eid": "401910232",
+     "aid": "4066457",
+     "nom": "Austin Reaves",
+     "eq": "LAL",
+     "m": "pts",
+     "k": 25,
+     "cote": 2.11,
+     "estim": false,
+     "p": 0.59,
+     "res": null,
+     "projection_moyenne": 28.27,
+     "minutes_projetees": 34.7,
+     "minutes_l5": 33.8,
+     "minutes_std_l5": 3.5,
+     "minutes_min_l5": 27.0,
+     "titulaire": true,
+     "adversaire": "NO",
+     "adversaire_id": "3",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "risque blowout",
+      "défense adverse faible"
+     ],
+     "proba_modele": 0.665,
+     "proba_marche_approx": 0.451
+    },
+    {
+     "date": "2026-12-31",
+     "ticket": "fun",
+     "eid": "401910234",
+     "aid": "4066383",
+     "nom": "Miles Bridges",
+     "eq": "PHX",
+     "m": "pts",
+     "k": 18,
+     "cote": 2.11,
+     "estim": false,
+     "p": 0.54,
+     "res": null,
+     "projection_moyenne": 19.27,
+     "minutes_projetees": 34.0,
+     "minutes_l5": 35.6,
+     "minutes_std_l5": 4.6,
+     "minutes_min_l5": 27.0,
+     "titulaire": true,
+     "adversaire": "NY",
+     "adversaire_id": "18",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "back-to-back"
+     ],
+     "proba_modele": 0.588,
+     "proba_marche_approx": 0.451
+    }
+   ],
+   "res": null
+  },
+  {
+   "date": "2026-12-31",
+   "type": "safe",
+   "cote": 1.49,
+   "legs": [
+    {
+     "date": "2026-12-31",
+     "ticket": "safe",
+     "eid": "401910234",
+     "aid": "3136195",
+     "nom": "Karl-Anthony Towns",
+     "eq": "NY",
+     "m": "reb",
+     "k": 10,
+     "cote": 1.21,
+     "estim": false,
+     "p": 0.856,
+     "res": null,
+     "projection_moyenne": 14.46,
+     "minutes_projetees": 35.3,
+     "minutes_l5": 36.2,
+     "minutes_std_l5": 1.2,
+     "minutes_min_l5": 35.0,
+     "titulaire": true,
+     "adversaire": "PHX",
+     "adversaire_id": "21",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "back-to-back"
+     ],
+     "proba_modele": 0.894,
+     "proba_marche_approx": 0.787
+    },
+    {
+     "date": "2026-12-31",
+     "ticket": "safe",
+     "eid": "401910230",
+     "aid": "4432816",
+     "nom": "LaMelo Ball",
+     "eq": "MIN",
+     "m": "pts",
+     "k": 15,
+     "cote": 1.23,
+     "estim": false,
+     "p": 0.826,
+     "res": null,
+     "projection_moyenne": 24.74,
+     "minutes_projetees": 33.7,
+     "minutes_l5": 32.0,
+     "minutes_std_l5": 3.0,
+     "minutes_min_l5": 27.0,
+     "titulaire": true,
+     "adversaire": "DEN",
+     "adversaire_id": "7",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [
+      {
+       "aid": "4433247",
+       "nom": "Jonathan Kuminga",
+       "statut": "Out",
+       "commentaire": "Kuminga (right shoulder AC joint sprain) is expected to miss three to four weeks, per Shams Charania of ESPN."
+      }
+     ],
+     "notes_projection": [
+      "minutes boostées (absents)",
+      "coéquipier(s) absent(s)"
+     ],
+     "proba_modele": 0.854,
+     "proba_marche_approx": 0.774
     }
    ],
    "res": null
