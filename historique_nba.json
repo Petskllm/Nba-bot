@@ -4986,7 +4986,7 @@
    "cote": 1.9,
    "estim": false,
    "p": 0.632,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 28.27,
    "minutes_projetees": 34.7,
    "minutes_l5": 33.8,
@@ -5003,7 +5003,8 @@
     "défense adverse faible"
    ],
    "proba_modele": 0.702,
-   "proba_marche_approx": 0.501
+   "proba_marche_approx": 0.501,
+   "val": 33
   },
   {
    "date": "2026-12-31",
@@ -5017,7 +5018,7 @@
    "cote": 1.33,
    "estim": false,
    "p": 0.792,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 14.46,
    "minutes_projetees": 35.3,
    "minutes_l5": 36.2,
@@ -5033,7 +5034,8 @@
     "back-to-back"
    ],
    "proba_modele": 0.833,
-   "proba_marche_approx": 0.716
+   "proba_marche_approx": 0.716,
+   "val": 20
   },
   {
    "date": "2026-12-31",
@@ -5047,7 +5049,7 @@
    "cote": 1.31,
    "estim": false,
    "p": 0.798,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 18.95,
    "minutes_projetees": 29.8,
    "minutes_l5": 29.8,
@@ -5063,7 +5065,8 @@
     "risque blowout"
    ],
    "proba_modele": 0.836,
-   "proba_marche_approx": 0.727
+   "proba_marche_approx": 0.727,
+   "val": 13
   },
   {
    "date": "2026-12-31",
@@ -5077,7 +5080,7 @@
    "cote": 1.47,
    "estim": false,
    "p": 0.736,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 4.36,
    "minutes_projetees": 37.1,
    "minutes_l5": 34.2,
@@ -5101,7 +5104,8 @@
     "coéquipier(s) absent(s)"
    ],
    "proba_modele": 0.784,
-   "proba_marche_approx": 0.648
+   "proba_marche_approx": 0.648,
+   "val": 5
   },
   {
    "date": "2026-12-31",
@@ -5115,7 +5119,7 @@
    "cote": 1.3,
    "estim": false,
    "p": 0.794,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 14.79,
    "minutes_projetees": 33.9,
    "minutes_l5": 33.6,
@@ -5129,7 +5133,8 @@
    "absents_coequipiers": [],
    "notes_projection": [],
    "proba_modele": 0.827,
-   "proba_marche_approx": 0.733
+   "proba_marche_approx": 0.733,
+   "val": 11
   },
   {
    "date": "2026-12-31",
@@ -5143,7 +5148,7 @@
    "cote": 1.38,
    "estim": false,
    "p": 0.763,
-   "res": null,
+   "res": "gagne",
    "projection_moyenne": 20.38,
    "minutes_projetees": 32.6,
    "minutes_l5": 32.4,
@@ -5159,7 +5164,182 @@
     "défense adverse faible"
    ],
    "proba_modele": 0.801,
-   "proba_marche_approx": 0.69
+   "proba_marche_approx": 0.69,
+   "val": 24
+  },
+  {
+   "date": "2027-01-01",
+   "ticket": "solide",
+   "eid": "401910240",
+   "aid": "4433627",
+   "nom": "Keyonte George",
+   "eq": "UTAH",
+   "m": "ast",
+   "k": 8,
+   "cote": 1.87,
+   "estim": false,
+   "p": 0.625,
+   "res": null,
+   "projection_moyenne": 9.73,
+   "minutes_projetees": 39.0,
+   "minutes_l5": 36.6,
+   "minutes_std_l5": 1.0,
+   "minutes_min_l5": 35.0,
+   "titulaire": true,
+   "adversaire": "BOS",
+   "adversaire_id": "2",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "4397077",
+     "nom": "Jaxson Hayes",
+     "statut": "Out",
+     "commentaire": "Hayes (knee) has been ruled out for Friday's game against the Celtics."
+    },
+    {
+     "aid": "4873138",
+     "nom": "Ace Bailey",
+     "statut": "Out",
+     "commentaire": "Bailey (hip) won't play in Friday's game against the Celtics."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.687,
+   "proba_marche_approx": 0.509
+  },
+  {
+   "date": "2027-01-01",
+   "ticket": "solide",
+   "eid": "401910240",
+   "aid": "4066336",
+   "nom": "Lauri Markkanen",
+   "eq": "UTAH",
+   "m": "pts",
+   "k": 18,
+   "cote": 1.58,
+   "estim": false,
+   "p": 0.705,
+   "res": null,
+   "projection_moyenne": 23.96,
+   "minutes_projetees": 37.9,
+   "minutes_l5": 37.0,
+   "minutes_std_l5": 1.9,
+   "minutes_min_l5": 35.0,
+   "titulaire": true,
+   "adversaire": "BOS",
+   "adversaire_id": "2",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [
+    {
+     "aid": "4397077",
+     "nom": "Jaxson Hayes",
+     "statut": "Out",
+     "commentaire": "Hayes (knee) has been ruled out for Friday's game against the Celtics."
+    },
+    {
+     "aid": "4873138",
+     "nom": "Ace Bailey",
+     "statut": "Out",
+     "commentaire": "Bailey (hip) won't play in Friday's game against the Celtics."
+    }
+   ],
+   "notes_projection": [
+    "minutes boostées (absents)",
+    "coéquipier(s) absent(s)"
+   ],
+   "proba_modele": 0.759,
+   "proba_marche_approx": 0.603
+  },
+  {
+   "date": "2027-01-01",
+   "ticket": "solide",
+   "eid": "401910236",
+   "aid": "5107199",
+   "nom": "Daniss Jenkins",
+   "eq": "DET",
+   "m": "tpm",
+   "k": 2,
+   "cote": 1.68,
+   "estim": false,
+   "p": 0.668,
+   "res": null,
+   "projection_moyenne": 2.76,
+   "minutes_projetees": 32.8,
+   "minutes_l5": 31.2,
+   "minutes_std_l5": 5.8,
+   "minutes_min_l5": 21.0,
+   "titulaire": true,
+   "adversaire": "ORL",
+   "adversaire_id": "19",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.723,
+   "proba_marche_approx": 0.567
+  },
+  {
+   "date": "2027-01-01",
+   "ticket": "solide",
+   "eid": "401910236",
+   "aid": "3157465",
+   "nom": "Duncan Robinson",
+   "eq": "DET",
+   "m": "pts",
+   "k": 10,
+   "cote": 1.31,
+   "estim": false,
+   "p": 0.792,
+   "res": null,
+   "projection_moyenne": 14.71,
+   "minutes_projetees": 30.5,
+   "minutes_l5": 28.6,
+   "minutes_std_l5": 4.0,
+   "minutes_min_l5": 22.0,
+   "titulaire": true,
+   "adversaire": "ORL",
+   "adversaire_id": "19",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [],
+   "proba_modele": 0.827,
+   "proba_marche_approx": 0.727
+  },
+  {
+   "date": "2027-01-01",
+   "ticket": "solide",
+   "eid": "401910239",
+   "aid": "4871144",
+   "nom": "Alperen Sengun",
+   "eq": "HOU",
+   "m": "pra",
+   "k": 35,
+   "cote": 1.49,
+   "estim": false,
+   "p": 0.707,
+   "res": null,
+   "projection_moyenne": 40.59,
+   "minutes_projetees": 33.7,
+   "minutes_l5": 36.0,
+   "minutes_std_l5": 2.8,
+   "minutes_min_l5": 32.0,
+   "titulaire": true,
+   "adversaire": "DAL",
+   "adversaire_id": "6",
+   "statut_blessure": null,
+   "commentaire_blessure": null,
+   "absents_coequipiers": [],
+   "notes_projection": [
+    "risque blowout"
+   ],
+   "proba_modele": 0.743,
+   "proba_marche_approx": 0.639
   }
  ],
  "tickets": [
@@ -11399,7 +11579,7 @@
      "cote": 2.13,
      "estim": false,
      "p": 0.527,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 3.92,
      "minutes_projetees": 35.1,
      "minutes_l5": 33.6,
@@ -11422,7 +11602,8 @@
       "minutes boostées (absents)"
      ],
      "proba_modele": 0.571,
-     "proba_marche_approx": 0.447
+     "proba_marche_approx": 0.447,
+     "val": 2
     },
     {
      "date": "2026-12-31",
@@ -11436,7 +11617,7 @@
      "cote": 2.0,
      "estim": false,
      "p": 0.529,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 13.63,
      "minutes_projetees": 28.4,
      "minutes_l5": 27.2,
@@ -11450,7 +11631,8 @@
      "absents_coequipiers": [],
      "notes_projection": [],
      "proba_modele": 0.557,
-     "proba_marche_approx": 0.476
+     "proba_marche_approx": 0.476,
+     "val": 13
     },
     {
      "date": "2026-12-31",
@@ -11464,7 +11646,7 @@
      "cote": 2.1,
      "estim": false,
      "p": 0.559,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 14.43,
      "minutes_projetees": 36.9,
      "minutes_l5": 36.2,
@@ -11488,7 +11670,8 @@
       "coéquipier(s) absent(s)"
      ],
      "proba_modele": 0.616,
-     "proba_marche_approx": 0.454
+     "proba_marche_approx": 0.454,
+     "val": 16
     },
     {
      "date": "2026-12-31",
@@ -11502,7 +11685,7 @@
      "cote": 2.11,
      "estim": false,
      "p": 0.59,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 28.27,
      "minutes_projetees": 34.7,
      "minutes_l5": 33.8,
@@ -11519,7 +11702,8 @@
       "défense adverse faible"
      ],
      "proba_modele": 0.665,
-     "proba_marche_approx": 0.451
+     "proba_marche_approx": 0.451,
+     "val": 33
     },
     {
      "date": "2026-12-31",
@@ -11533,7 +11717,7 @@
      "cote": 2.11,
      "estim": false,
      "p": 0.54,
-     "res": null,
+     "res": "perdu",
      "projection_moyenne": 19.27,
      "minutes_projetees": 34.0,
      "minutes_l5": 35.6,
@@ -11549,10 +11733,11 @@
       "back-to-back"
      ],
      "proba_modele": 0.588,
-     "proba_marche_approx": 0.451
+     "proba_marche_approx": 0.451,
+     "val": 12
     }
    ],
-   "res": null
+   "res": "perdu"
   },
   {
    "date": "2026-12-31",
@@ -11571,7 +11756,7 @@
      "cote": 1.21,
      "estim": false,
      "p": 0.856,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 14.46,
      "minutes_projetees": 35.3,
      "minutes_l5": 36.2,
@@ -11587,7 +11772,8 @@
       "back-to-back"
      ],
      "proba_modele": 0.894,
-     "proba_marche_approx": 0.787
+     "proba_marche_approx": 0.787,
+     "val": 20
     },
     {
      "date": "2026-12-31",
@@ -11601,7 +11787,7 @@
      "cote": 1.23,
      "estim": false,
      "p": 0.826,
-     "res": null,
+     "res": "gagne",
      "projection_moyenne": 24.74,
      "minutes_projetees": 33.7,
      "minutes_l5": 32.0,
@@ -11625,7 +11811,77 @@
       "coéquipier(s) absent(s)"
      ],
      "proba_modele": 0.854,
-     "proba_marche_approx": 0.774
+     "proba_marche_approx": 0.774,
+     "val": 23
+    }
+   ],
+   "res": "gagne",
+   "cote_reelle": 1.49
+  },
+  {
+   "date": "2027-01-01",
+   "type": "safe",
+   "cote": 1.48,
+   "legs": [
+    {
+     "date": "2027-01-01",
+     "ticket": "safe",
+     "eid": "401910236",
+     "aid": "4702382",
+     "nom": "Tristan da Silva",
+     "eq": "ORL",
+     "m": "pts",
+     "k": 8,
+     "cote": 1.21,
+     "estim": false,
+     "p": 0.843,
+     "res": null,
+     "projection_moyenne": 13.82,
+     "minutes_projetees": 32.3,
+     "minutes_l5": 32.8,
+     "minutes_std_l5": 4.6,
+     "minutes_min_l5": 27.0,
+     "titulaire": true,
+     "adversaire": "DET",
+     "adversaire_id": "8",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "back-to-back"
+     ],
+     "proba_modele": 0.874,
+     "proba_marche_approx": 0.787
+    },
+    {
+     "date": "2027-01-01",
+     "ticket": "safe",
+     "eid": "401910235",
+     "aid": "4277905",
+     "nom": "Trae Young",
+     "eq": "WSH",
+     "m": "ast",
+     "k": 6,
+     "cote": 1.22,
+     "estim": false,
+     "p": 0.808,
+     "res": null,
+     "projection_moyenne": 8.35,
+     "minutes_projetees": 32.6,
+     "minutes_l5": 33.4,
+     "minutes_std_l5": 0.8,
+     "minutes_min_l5": 32.0,
+     "titulaire": true,
+     "adversaire": "SA",
+     "adversaire_id": "24",
+     "statut_blessure": null,
+     "commentaire_blessure": null,
+     "absents_coequipiers": [],
+     "notes_projection": [
+      "risque blowout"
+     ],
+     "proba_modele": 0.822,
+     "proba_marche_approx": 0.781
     }
    ],
    "res": null
